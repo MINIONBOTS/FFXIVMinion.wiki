@@ -18,7 +18,7 @@ myNewClass = inheritsFrom(myOldClass)
 ```
 The inheritsFrom function assigns the metatable for myOldClass to myNewClass; this means that myNewClass now has function pointers for the functions defined in myOldClass. It does NOT inherit myOldClass data members (table values).
 
-**Create**
+**Create()**
 ```lua
   myNewClass = inheritsFrom(myOldClass)
    
