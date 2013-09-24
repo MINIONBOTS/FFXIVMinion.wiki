@@ -2,9 +2,9 @@
 
 ***
 
-** - Getting Started**  
+- Getting Started
   - [[AI Framework]]
   
-** - API Contents**  
+- API Contents  
   - [[Order of Operations]]
  
