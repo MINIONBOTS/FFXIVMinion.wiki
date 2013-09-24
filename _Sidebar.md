@@ -5,6 +5,8 @@
 - Getting Started
   - [[AI Framework]]
   
-- API Contents  
+- API Samples
   - [[Sample #1]]
- 
+
+- API Contents
+  - [[Player Management]] 
