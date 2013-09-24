@@ -1,7 +1,7 @@
 # Welcome to the FFXIVMinion wiki!
 ## Where can I ask questions?
 
-- **[FFXIVMinion Forums](http://stackoverflow.com/search?q=servicestack)** - Get in touch with our Community!
+- **[FFXIVMinion Forums](http://mmominion.com/index.php)** - Get in touch with our Community!
 - **[MMOMinion Live Chat](http://mmominion.com/irc.php)** 
 
 ## Resources
