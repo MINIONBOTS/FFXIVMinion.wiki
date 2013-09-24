@@ -109,7 +109,7 @@ function ml_task:ProcessOverWatch()
 ```
 This function is your mechanism for doing emergency checks on the game state data that the current task or subtask is using and should be utilized to remove redundant checks and perform high level reactive decision making. Two examples of checks that should be done primarily in ProcessOverWatch() are NewAggro and NoTarget. Generally, if the ProcessOverWatch() effect that is executed adds a new task (such as KillTarget for NewAggro) this task will go into a higher priority queue (the REACTIVE_GOAL or IMMEDIATE_GOAL queue).
 
-**Process()** 
+**Process()**  
 The Process() functions is essentially the same as the ProcessOverWatch() function.
 ```lua
    function ml_task:Process()
