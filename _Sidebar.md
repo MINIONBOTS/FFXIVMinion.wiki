@@ -9,6 +9,7 @@
   - [[Sample #1]]
 
 - API Contents
+ - [[Buffs]]
  - [[Enumerations]]
  - [[EntityList]] 
   - [[Entity]]
