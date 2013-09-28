@@ -64,7 +64,7 @@ end
   <dd>Returns the Entity with the shortest path (navigation path, not direct distance!).</dd>
 
   <dt>type=number</dt>
-  <dd>Returns Entities with the enum <a href="https://github.com/MMOMinion/FFXIVMinion/wiki/Enumerations#entitytype">entitytype</a> "number"</dd>
+  <dd>Returns Entities with the enum <a href="Enumerations#entitytype">entitytype</a> "number"</dd>
 
   <dt>chartype=number</dt>
   <dd>Returns Entities with the enum chartype "number"</dd>
