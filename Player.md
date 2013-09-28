@@ -113,7 +113,7 @@ Negative Values:
   <dt>Player:Gather(EntityID)</dt>
   <dd>Gathers the passed Entity. Returns (boolean)</dd>
 
-  <dt>Player:GetGatheringSlotList()</dt>
+  <dt>Player:GetGatherableSlotList()</dt>
   <dd>Returns a lua table which contains a list of all  <a href="GatherableList">Gatherable Items</a>  you can select from (The usual 8 Items you can select from). Returns (boolean)</dd>
 
 </dl>
