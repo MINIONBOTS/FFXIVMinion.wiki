@@ -9,4 +9,5 @@
   - [[Sample #1]]
 
 - API Contents
-  - [[Player Management]] 
+- [[Enumerations]]
+- [[EntityList]] 
