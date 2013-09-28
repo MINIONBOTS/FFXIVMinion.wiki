@@ -1,6 +1,6 @@
 # EntityList
 - The EntityList is a lua metatable.
-- The EntityList returns a lua table, where the index of each entry represents the EntityID and the value at this index is an objects of type <a href="Entity">ENTITY</a>.
+- The EntityList returns a lua table, where the index of each entry represents the **EntityID** and the value at this index is an objects of type **<a href="Entity">ENTITY</a>**.
 
 ---
 ## Accessing the EntityList
