@@ -50,5 +50,11 @@ d(e.distance)
 
   <dt>hp</dt>
   <dd>Returns a lua table which holds health values (table).</dd>
-
+```lua
+-- the 'd' command is a global command for printing out information into the console
+local hptable = Player.hp
+d(hptable.current) -- current Health 
+d(hptable.max) -- max Health 
+d(hptable.percent) -- Health percent
+```
 </dl>
