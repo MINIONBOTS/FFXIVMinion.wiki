@@ -10,6 +10,3 @@
 
 - API Contents
   - [[Player Management]] 
-
-- TODO
-  - [[shit we desperately need1]]
