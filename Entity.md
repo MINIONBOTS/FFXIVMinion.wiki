@@ -50,11 +50,7 @@ d(e.distance)
 
   <dt>hp</dt>
   <dd>Returns a lua table which holds health values (table).</dd>
-```lua
-= { [current] = currenthealth,  
-[max] = maxhealth,  
-[percent] = healthpercent,  
-}
-```
+  <dd>hp.current</dd>
 
-</dl
+
+</dl>
