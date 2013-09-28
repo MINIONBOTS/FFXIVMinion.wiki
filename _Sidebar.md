@@ -8,8 +8,9 @@
 - API Samples
   - [[Sample #1]]
 
-- API Contents
+- API Documentation
  - [[Buffs]]
  - [[Enumerations]]
  - [[EntityList]] 
   - [[Entity]]
+ - [[Player]]
