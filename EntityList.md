@@ -64,10 +64,10 @@ end
   <dd>Returns the Entity with the shortest path (navigation path, not direct distance!).</dd>
 
   <dt>type=number</dt>
-  <dd>Returns Entities with the enum <a href="Enumerations#entitytype">entitytype</a> "number"</dd>
+  <dd>Returns Entities with the enum <a href="Enumerations#entitytype">ENTITYTYPE</a> "number"</dd>
 
   <dt>chartype=number</dt>
-  <dd>Returns Entities with the enum chartype "number"</dd>
+  <dd>Returns Entities with the enum <a href="Enumerations#charactertype">CHARACTERTYPE</a>"number"</dd>
 
   <dt>exclude=number</dt>
   <dd>Returns Entities without the one with the entityID "number"</dd>
