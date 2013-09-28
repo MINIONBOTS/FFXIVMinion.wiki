@@ -1,9 +1,8 @@
 # EntityList
 - The EntityList is a lua metatable.
-
+- The EntityList returns a lua table, where the index of each entry represents the EntityID and the value at this index is an objects of type <a href="Entity">ENTITY</a>
 ---
 ## Accessing the EntityList
-- The EntityList holds objects of type <a href="Entity">ENTITY</a> 
 - The EntityList can be called with several **filters**, seperated by comma, which can be combined to get the entity(-ies) wanted. Make sure you use a combination of filters which can logically combined, meaning, using "nearest,lowesthealth" wont work, since each of it excludes the usage of the other.
 - Example:
 ```lua
@@ -12,7 +11,7 @@ if ( el ) then
    local i,e = next(el)
    while (i~=nil and e~=nil) do
       -- the 'd' command is a global command for printing out information into the console
-      d("EntityIndex: ".. tostring(i).. " Entity : "..tostring(e))  
+      d("EntityID: ".. tostring(i).. " Entity : "..tostring(e))  
       local i,e = next(el)  
    end  
 end
