@@ -1,4 +1,4 @@
-# Buffs & Debuffs
+# Buffs
 - Each [[Entity]] has a buff-lua-table attached which holds all buffs of that entity.
 
 ---
