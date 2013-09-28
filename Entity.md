@@ -57,4 +57,71 @@ d(hptable.current) -- current Health
 d(hptable.max) -- max Health 
 d(hptable.percent) -- Health percent
 ```
+
+  <dt>mp</dt>
+  <dd>Returns a lua table which holds MP / TP values (table).</dd>
+```lua
+-- the 'd' command is a global command for printing out information into the console
+local mptable = Player.mp
+d(mptable.current) -- current MP/TP
+d(mptable.max) -- max MP/TP
+d(mptable.percent) -- MP/TP percent
+```
+
+  <dt>tp</dt>
+  <dd>Returns TP of that Entity (number).</dd>
+
+  <dt>pos</dt>
+  <dd>Returns a lua table which holds the position of that Entity (table).</dd>
+
+```lua
+-- the 'd' command is a global command for printing out information into the console
+local postable = Player.pos
+d(postable.x) -- x position
+d(postable.y) -- y position
+d(postable.z) -- z position
+d(postable.h) -- current heading in radians
+```
+  <dt>distance</dt>
+  <dd>Returns distance to that Entity (number).</dd>
+
+  <dt>job</dt>
+  <dd>Returns Entity <a href="Enumerations#job">JOB</a>(number).</dd>
+
+  <dt>level</dt>
+  <dd>Returns Entity level (number).</dd>
+
+  <dt>aggro</dt>
+  <dd>Returns if Entity is aggro towards the player. (boolean).</dd>
+
+  <dt>attackable</dt>
+  <dd>Returns if the player can attack this Entity (boolean).</dd>
+
+  <dt>alive</dt>
+  <dd>Returns if the health of that Entity is larger 0 (boolean).</dd>
+
+  <dt>los</dt>
+  <dd>Returns if that Entity is in line of sight to the player (boolean).</dd>
+
+  <dt>cangather</dt>
+  <dd>Returns if the player can gather/harvest this Entity (boolean).</dd>
+
+  <dt>fateid</dt>
+  <dd>Returns the fateID this entity belongs to (number).</dd>
+
+  <dt>action</dt>
+  <dd>Returns an identifier of the action this Entity is currently doing (number).</dd>
+
+  <dt>lastaction</dt>
+  <dd>Returns an identifier of the last action this Entity was doing (number).</dd>
+
+  <dt>onmesh</dt>
+  <dd>Returns if this Entity is on the currently loaded navmesh (boolean).</dd>
+
+  <dt>hitradius</dt>
+  <dd>Returns a value that represents the "size" of this Entity, aka how FAT it is ;) (number).</dd>
+
+  <dt>buffs</dt>
+  <dd>Returns a lua table with all <a href="Buffs">BUFFS & DEBUFFS</a> of that Entity (number).</dd>
+
 </dl>
