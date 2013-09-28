@@ -11,3 +11,4 @@
 - API Contents
  - [[Enumerations]]
  - [[EntityList]] 
+  - [[Entity]]
