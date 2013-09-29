@@ -32,6 +32,15 @@ d(experiencetable.max) -- max Experience
 d(experiencetable.percent) -- Experience percent
 d(experiencetable.required) -- Required Experience to level
 ```
+
+  <dt>currency</dt>
+  <dd>Returns a lua table which holds currency values (table).</dd>
+```lua
+-- the 'd' command is a global command for printing out information into the console
+local currencytable = Player.currency
+d(currencytable.gil) -- gil value
+d(currencytable.gilstring) -- gil UI string
+```
 </dl>
 
 ---
