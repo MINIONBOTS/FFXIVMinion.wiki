@@ -94,7 +94,10 @@ d(postable.h) -- current heading in radians
   <dd>Returns if Entity is aggro towards the player. (boolean).</dd>
 
   <dt>attackable</dt>
-  <dd>Returns if the player can attack this Entity (boolean).</dd>
+  <dd>Returns if the player can attack this Entity (includes a targetable check already) (boolean).</dd>
+
+  <dt>targetable</dt>
+  <dd>Returns if the player can target this Entity (boolean).</dd>
 
   <dt>alive</dt>
   <dd>Returns if the health of that Entity is larger 0 (boolean).</dd>
