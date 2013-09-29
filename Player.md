@@ -21,6 +21,17 @@ d(Player.pos)
 
   <dt>localmapid</dt>
   <dd>Returns a <a href="Enumerations#revivestate">MAPID</a> of the local map you are in (number).</dd>
+
+  <dt>experience</dt>
+  <dd>Returns a lua table which holds experience values (table).</dd>
+```lua
+-- the 'd' command is a global command for printing out information into the console
+local experiencetable = Player.experience
+d(experiencetable.current) -- current Experience
+d(experiencetable.max) -- max Experience
+d(experiencetable.percent) -- Experience percent
+d(experiencetable.required) -- Required Experience to level
+```
 </dl>
 
 ---
