@@ -15,3 +15,10 @@
   <dt>Radar.ObjectRightClick</dt>
   <dd>Event that gets triggered when someone performs a right-mouse click on a object shown on the 2D radar.</dd>
 </dl>
+
+```lua
+function wt_radar.ObjectLeftClick(event, id)
+	d("Clicked on " .. id)
+end
+RegisterEventHandler("Radar.ObjectLeftClick",wt_radar.ObjectLeftClick)
+```
