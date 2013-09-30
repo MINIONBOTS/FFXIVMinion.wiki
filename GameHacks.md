@@ -5,3 +5,13 @@
 <dl>
   <dt>GameHacks:TeleportToXYZ(X,Y,Z)</dt>
   <dd>Teleports you towards the position X,Y,Z.</dd>
+</dl>
+
+### Events
+<dl>
+  <dt>Radar.ObjectLeftClick</dt>
+  <dd>Event that gets triggered when someone performs a left-mouse click on a object shown on the 2D radar./dd>
+
+  <dt>Radar.ObjectRightClick</dt>
+  <dd>Event that gets triggered when someone performs a right-mouse click on a object shown on the 2D radar./dd>
+</dl>
