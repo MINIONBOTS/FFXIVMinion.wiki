@@ -93,6 +93,9 @@ d(postable.h) -- current heading in radians
   <dt>aggro</dt>
   <dd>Returns if Entity is aggro towards the player. (boolean).</dd>
 
+  <dt>aggropercentage</dt>
+  <dd>Returns a numeric value 0-100 which represents the amount of aggro the Entity has towards the player. (number).</dd>
+
   <dt>attackable</dt>
   <dd>Returns if the player can attack this Entity (includes a targetable check already) (boolean).</dd>
 
