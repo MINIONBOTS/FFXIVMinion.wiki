@@ -1,10 +1,19 @@
 # GameHacks
 - Here you will be able to find any hacks that are included in the API.
 
+### Attributes
+<dl>
+  <dt>permasprint</dt>
+  <dd>Returns the status of permasprint (bool).</dd>
+</dl>
+
 ### Functions
 <dl>
   <dt>GameHacks:TeleportToXYZ(X,Y,Z)</dt>
   <dd>Teleports you towards the position X,Y,Z.</dd>
+
+  <dt>GameHacks:SetPermaSprint(boolean)</dt>
+  <dd>Toggles permasprint.</dd>
 </dl>
 
 ### Events
