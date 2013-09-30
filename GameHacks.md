@@ -10,8 +10,8 @@
 ### Events
 <dl>
   <dt>Radar.ObjectLeftClick</dt>
-  <dd>Event that gets triggered when someone performs a left-mouse click on a object shown on the 2D radar./dd>
+  <dd>Event that gets triggered when someone performs a left-mouse click on a object shown on the 2D radar.</dd>
 
   <dt>Radar.ObjectRightClick</dt>
-  <dd>Event that gets triggered when someone performs a right-mouse click on a object shown on the 2D radar./dd>
+  <dd>Event that gets triggered when someone performs a right-mouse click on a object shown on the 2D radar.</dd>
 </dl>
