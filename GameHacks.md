@@ -4,7 +4,7 @@
 ### Attributes
 <dl>
   <dt>permasprint</dt>
-  <dd>Returns the status of permasprint (bool).</dd>
+  <dd>Returns the status of permasprint (boolean).</dd>
 </dl>
 
 ### Functions
