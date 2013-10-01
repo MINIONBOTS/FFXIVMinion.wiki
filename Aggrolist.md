@@ -8,7 +8,7 @@ if ( aggrolist ) then
    local i,entity = next(aggrolist)
    while (i~=nil and entity ~=nil) do
       -- the 'd' command is a global command for printing out information into the console
-      d("Index: ".. tostring(i).. " EntityID : "..tostring(entity .id).. " EntityAggro : "..tostring(entity .aggropercentage))  
+      d("Index: ".. tostring(i).. " EntityID : "..tostring(entity.id).. " EntityAggro : "..tostring(entity.aggropercentage))  
       local i,entity  = next(aggrolist,i)  
    end  
 end
