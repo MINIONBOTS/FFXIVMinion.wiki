@@ -111,6 +111,9 @@ d(postable.h) -- current heading in radians
   <dt>cangather</dt>
   <dd>Returns if the player can gather/harvest this Entity (boolean).</dd>
 
+  <dt>ownerid</dt>
+  <dd>Returns the EntityID this entity belongs to (number) (usable for a Pet).</dd>
+
   <dt>fateid</dt>
   <dd>Returns the fateID this entity belongs to (number).</dd>
 
