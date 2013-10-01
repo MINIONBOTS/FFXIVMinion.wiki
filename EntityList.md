@@ -1,7 +1,7 @@
 # EntityList
 - The EntityList is a lua metatable.
 - The EntityList returns a lua table, where the index of each entry represents the **EntityID** and the value at this index is an objects of type **<a href="Entity">ENTITY</a>**.
-- On the Index of this table you can find the [[AggroList]] and the [[PartyList]]
+- On the Index of this table you can find the [[AggroList]] and the [[PartyList]].
 ---
 ## Accessing the EntityList
 - The EntityList can be called with several **filters**, seperated by comma, which can be combined to get the entity(-ies) wanted. Make sure you use a combination of filters which can logically combined, meaning, using "nearest,lowesthealth" wont work, since each of it excludes the usage of the other.
