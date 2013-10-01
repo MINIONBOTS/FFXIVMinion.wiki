@@ -14,5 +14,7 @@
  - [[EntityList]] 
   - [[Entity]]
  - [[GameHacks]]
+ - [[Pet]]
  - [[Player]]
+
  
