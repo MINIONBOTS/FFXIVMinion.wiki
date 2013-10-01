@@ -79,6 +79,9 @@ end
   <dt>attackable</dt>
   <dd>Returns Entities which you can attack.</dd>
 
+  <dt>ownerid=number</dt>
+  <dd>Returns the Entity which has an owner with the ID "number". This can be used to get for ex. the Pet from the Player</dd>
+
   <dt>fateid=number</dt>
   <dd>Returns Entities which belong to the fate with the ID "number".</dd>
 
