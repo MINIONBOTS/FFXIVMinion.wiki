@@ -1,7 +1,7 @@
 # Partymemberlist
 - This list holds all partymembers. Since the data of your partymembers is not available when they are not in your local map or in range, you can use this Partymemberlist to still aquire limited data about your party.
 - Alternative way to get all partymembers is by using the [[EntityList]] with the filter **"myparty"**.
-- The Partymemberlist sits on the Index of the [[EntityList]] and can be directly accessed by:
+- The Partymemberlist sits in the Index of the [[EntityList]] and can be directly accessed by:
 
 ```lua
 local partymemberlist= EntityList.myparty
