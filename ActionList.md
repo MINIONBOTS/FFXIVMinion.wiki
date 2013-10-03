@@ -22,7 +22,7 @@ end
 
 ### ActionList Filters
 <dl>
-  <dt>name=actionid=number</dt>
+  <dt>actionid=number</dt>
   <dd>Returns the [[Action]] with the ID of "number".</dd>
 
   <dt>type=number</dt>
