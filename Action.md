@@ -1,6 +1,6 @@
 # Action
 - An Action is the central word we use for any kind of action your player can do, this includes skills/spells, usage of mounts, items, minions as well as interaction, some movement (jump etc) and all kinds of things you can see in your ingame Action and Traits menu. Actions are returned by the ActionList or by some functions like ActionList:Get(actionID) for directly accessing it.
-- The Action object is a lua table itself.
+- The Action object is a lua metatable itself, meaning it has attributes as well as functions.
 
 ---
 ## Accessing an Action
@@ -79,3 +79,23 @@ d(action.range)
 
   <dt>iscasting</dt>
   <dd>Returns if that Action is currently be cast (boolean).</dd>
+</dl>
+
+### Action Functions
+- Each Action has functions that can be used directly. In this example we are getting the action with the unique ID "190", which is the summoner's physick spell, and we are just casting it on the EntityID given to the castspell.
+```lua
+local mytarget = Player:GetTarget()
+local myspell = ActionList("actionid=190")
+if ( mytarget and  myspell ) then
+   myspell:Cast(mytarget.id)
+end
+```
+<dl>
+  <dt>:Cast()</dt>
+  <dd>Casts this Action onto the currently selected target or on yourself if it is not an attack action. /dd>
+
+  <dt>:Cast(EntityID)</dt>
+  <dd>Casts this Action onto the EntityID or on yourself if the EntityID is not valid for this action./dd>
+/dd>
+
+</dl>
