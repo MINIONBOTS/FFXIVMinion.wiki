@@ -1,7 +1,7 @@
 # EntityList
 - The EntityList is a lua metatable.
 - The EntityList returns a lua table, where the index of each entry represents the **EntityID** and the value at this index is an objects of type <a href="Entity">ENTITY</a>.
-- On the Index of this table you can find the [[AGGROLIST]] and the [[PARTYMEMBERLIST]].
+- At the Index of this table you can find the [[AGGROLIST]] and the [[PARTYMEMBERLIST]] as well as functions to call.
 
 ---
 ## Accessing the EntityList
@@ -92,4 +92,19 @@ end
   <dt>myparty</dt>
   <dd>Returns Entities which belong to your party. Works only when they are close enough and on the same map!.</dd>
 
+</dl>
+
+
+### EntityList Functions
+- The EntityList has Functions that can be used, in this example we are accessing a specific Entity by doing a lookup in the EntityList by EntityID.
+```lua
+local entity = EntityList:Get(EntityID)
+if ( entity ) then   
+   d("EntityID: ".. tostring(entity.id).. " EntityName : "..tostring(entity.name))  
+end
+```
+
+<dl>
+  <dt>:Get(number)</dt>
+  <dd>Returns Entity from the EntityList which has the EntityID "number". If that Entity does not exist, an empty table will be returned.</dd>
 </dl>
