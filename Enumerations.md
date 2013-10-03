@@ -13,6 +13,18 @@ d(FFXIV.JOBS.SUMMONER)
 
 ---
 
+#### ACTIONTYPE
+```lua
+ACTIONS = 1,
+ITEM = 2,
+GENERAL = 5,
+MINIONS = 8,
+CRAFT = 9,
+MAINCOMMANDS = 10,
+PET = 11,
+MOUNT = 13,
+```
+
 #### CHARACTERTYPE
 ```lua
 PET = 2,
