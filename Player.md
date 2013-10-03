@@ -85,11 +85,13 @@ end
 -- Returned Values:
 Positive Values:
 0 to 9999999: Successfully created a navigation path on the Navmesh towards the goal.
-The number returned represents the points along the path.
+The number returned represents the remaining points along the path.
 
 Negative Values:
--1 to -8: Different errorcodes, a path could not be created towards the goal.
-
+-1 to -10: Different errorcodes, a path could not be created towards the goal.
+-7: Distance to Goal is smaller than the passed stoppingdistance
+-8: No Navmesh loaded / Navmesh is beeing build or not ready yet 
+-10: The passed MoveTo coordinates are invalid
 ```
   <dt>Player:MoveToStraight(X,Y,Z,stoppingdistance)</dt>
   <dd>Moves the Player to the position X,Y,Z and stops before reaching that position at **stoppingdistance**. This stoppingdistance argument is optional. This function does NOT use any mesh navigation. Returns (boolean).</dd>
