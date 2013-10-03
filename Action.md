@@ -79,6 +79,9 @@ d(action.range)
 
   <dt>iscasting</dt>
   <dd>Returns if that Action is currently be cast (boolean).</dd>
+
+  <dt>isready</dt>
+  <dd>Returns if that Action is ready to be cast (boolean).</dd>
 </dl>
 
 ### Action Functions
