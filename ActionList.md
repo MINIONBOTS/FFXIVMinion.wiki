@@ -26,10 +26,10 @@ end
   <dd>Returns the [[Action]] with the ID of "number".</dd>
 
   <dt>type=number</dt>
-  <dd>Returns all [[Action]]s of [[Actiontype]] "number".</dd>
+  <dd>Returns all [[Action]]s of <a href="Enumerations#actiontype">ACTIONTYPE</a> "number".</dd>
 
   <dt>job=number</dt>
-  <dd>Returns all [[Action]]s that belong to the <a href="Enumeration#Job">JOB</a> of "number". NOTE: This excludes all crossclass actions as well as general actions incl limitbreakers!</dd>
+  <dd>Returns all [[Action]]s that belong to the <a href="Enumerations#job">JOB</a> of "number". NOTE: This excludes all crossclass actions as well as general actions incl limitbreakers!</dd>
 
   <dt>level=number</dt>
   <dd>Returns Entities which are targeting the player.</dd>
