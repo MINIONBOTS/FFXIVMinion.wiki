@@ -31,9 +31,6 @@ end
   <dt>job=number</dt>
   <dd>Returns all [[Action]]s that belong to the <a href="Enumerations#job">JOB</a> of "number". NOTE: This excludes all crossclass actions as well as general actions incl limitbreakers!</dd>
 
-  <dt>level=number</dt>
-  <dd>Returns Entities which are targeting the player.</dd>
-
   <dt>minlevel=number</dt>
   <dd>Returns all [[Aciton]]s with a level larger than "number".</dd>
 
