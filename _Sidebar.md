@@ -9,6 +9,8 @@
   - [[Sample #1]]
 
 - API Documentation
+ - [[Action]]
+ - [[ActionList]]
  - [[AggroList]]
  - [[Buffs]]
  - [[Enumerations]]
