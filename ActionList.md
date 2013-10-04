@@ -1,6 +1,7 @@
 # ActionList
 - The ActionList is a lua metatable and holds all the Spell/Skill/Action/Itemusage/Trait data there is.
 - The ActionList returns a lua table, where the index of each entry represents the **ActionID** (aka. SpellID or SkillID) and the value is an object of type <a href="Action">ACTION</a>.
+- IMPORTANT: Some Actions have the same ActionID, therefore you NEED to use the **type** filter when accessing the ActionList, else you may get weird results.
 
 ---
 ## Accessing the ActionList
@@ -51,8 +52,8 @@ end
 ```
 
 <dl>
-  <dt>:Get(number)</dt>
-  <dd>Returns Action from the ActionList which has the unique ActionID "number". If that Action does not exist, an empty table will be returned.</dd>
+  <dt>:Get(number,actiontype)</dt>
+  <dd>Returns Action from the ActionList which has the unique ActionID "number". If that Action does not exist, an empty table will be returned. The argument <a href="Enumerations#actiontype">ActionType</a> is optional, if not used, the default ActionType "ACTION" is beeing used (which are basicly all your attack and healing skills).</dd>
 
   <dt>:Cast(actionID,TargetID,ActionType)</dt>
   <dd>Casts the Action which has the actionID onto the Entity with the TargetID. For TargetID a 0 can be used, then the action will be cast onto the Player. The argument <a href="Enumerations#actiontype">ActionType</a> is optional, if not used, the default ActionType "ACTION" is beeing used (which are basicly all your attack and healing skills).
