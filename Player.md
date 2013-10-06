@@ -24,6 +24,17 @@ d(Player.pos)
 
   <dt>experience</dt>
   <dd>Returns a lua table which holds experience values (table).</dd>
+
+<dt>cp</dt>
+  <dd>Returns a lua table which holds craftingpoint values (table).</dd>
+```lua
+-- the 'd' command is a global command for printing out information into the console
+local cptable = Player.cp
+d(cptable.current) -- current Health 
+d(cptable.max) -- max Health 
+d(cptable.percent) -- Health percent
+```
+
 ```lua
 -- the 'd' command is a global command for printing out information into the console
 local experiencetable = Player.experience
