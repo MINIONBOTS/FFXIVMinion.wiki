@@ -71,6 +71,9 @@ end
   <dt>chartype=number</dt>
   <dd>Returns Entities with the enum <a href="Enumerations#charactertype">CHARACTERTYPE</a>"number"</dd>
 
+  <dt>contentid=number</dt>
+  <dd>Returns Entities which have the given contentID, this can be used to search for specific NPCs/Enemies/Targets.</dd>
+
   <dt>exclude=number</dt>
   <dd>Returns Entities without the one with the entityID "number"</dd>
 
