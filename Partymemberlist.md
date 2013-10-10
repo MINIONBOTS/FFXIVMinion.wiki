@@ -26,6 +26,9 @@ end
   <dt>name</dt>
   <dd>Returns Entity name "string".</dd>
 
+  <dt>isleader</dt>
+  <dd>Returns if the Entity is the partyleader (boolean).</dd>
+
   <dt>pos</dt>
   <dd>Returns Entity position table. Beware, this data is returning wrong values when you are not in the same map! "number".</dd>
 
