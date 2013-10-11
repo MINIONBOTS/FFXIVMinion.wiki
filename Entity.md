@@ -105,6 +105,15 @@ d(postable.h) -- current heading in radians
   <dt>alive</dt>
   <dd>Returns if the health of that Entity is larger 0 (boolean).</dd>
 
+  <dt>aggressive</dt>
+  <dd>Returns if the Entity is aggressive (boolean).</dd>
+
+  <dt>friendly</dt>
+  <dd>Returns if the Entity is friendly(boolean).</dd>
+
+  <dt>incombat</dt>
+  <dd>Returns if the Entity is incombat(boolean).</dd>
+
   <dt>los</dt>
   <dd>Returns if that Entity is in line of sight to the player (boolean).</dd>
 
