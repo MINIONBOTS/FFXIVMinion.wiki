@@ -47,6 +47,15 @@ end
   <dt>dead</dt>
   <dd>Returns Entities with health == 0.</dd>
 
+  <dt>aggressive</dt>
+  <dd>Returns aggressive Entities</dd>
+
+  <dt>friendly</dt>
+  <dd>Returns friendly Entities</dd>
+
+  <dt>incombat</dt>
+  <dd>Returns Entities which are incombat</dd>
+
   <dt>onmesh</dt>
   <dd>Returns Entities which are on the navigation mesh.</dd>
 
