@@ -110,6 +110,9 @@ Negative Values:
   <dt>Player:Move(MOVEMENTSTATE)</dt>
   <dd>Moves the Player into the direction of <a href="Enumerations#movementstate">MOVEMENTSTATE</a>. This function does NOT use any mesh navigation. Returns (boolean).</dd>
 
+  <dt>Player:FollowTarget(EntityID)</dt>
+  <dd>Uses the ingame "/follow " command on the passed EntityID. Returns (boolean).</dd>
+
   <dt>Player:Stop()</dt>
   <dd>Stops the Player from any active movement or navigation. Returns (boolean).</dd>
 
