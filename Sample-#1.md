@@ -23,8 +23,8 @@ Dependencies=minionlib   -- optional parameter, to include functions from other 
 -- Create a new table for our code:
 mymodule= { }
 -- Some local variables we use in our module:
-local mymodule.running = false
-local mymodule.lastticks = 0
+mymodule.running = false
+mymodule.lastticks = 0
 
 -- Initializing function, we create a new Window for our module that has 1 button and 1 field to display data:
 function mymodule.ModuleInit()
