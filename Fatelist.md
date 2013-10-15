@@ -16,6 +16,7 @@ if ( fl ) then
       local i,fate = next(fl,i)  
    end  
 end
+```
 
 ---
 ### Fate Object Attributes 
