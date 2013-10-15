@@ -19,7 +19,7 @@
   - [[Entity]]
  - [[FateList]]
  - [[GameHacks]]
- - [[MapObject]]
+ - [[MapObjects]]
  - [[NavigationManager]]
  - [[Partymemberlist]]
  - [[Pet]]
