@@ -39,9 +39,19 @@ d(experiencetable.required) -- Required Experience to level
 ```lua
 -- the 'd' command is a global command for printing out information into the console
 local cptable = Player.cp
-d(cptable.current) -- current Health 
-d(cptable.max) -- max Health 
-d(cptable.percent) -- Health percent
+d(cptable.current) -- current Crafting Points 
+d(cptable.max) -- max Crafting Points
+d(cptable.percent) -- Crafting Points percent
+```
+
+<dt>gp</dt>
+  <dd>Returns a lua table which holds gatheringpoint values (table).</dd>
+```lua
+-- the 'd' command is a global command for printing out information into the console
+local gptable = Player.gp
+d(gptable.current) -- current Gathering Points 
+d(gptable.max) -- max Gathering Points
+d(gptable.percent) -- Gathering Points percent
 ```
 
   <dt>currency</dt>
