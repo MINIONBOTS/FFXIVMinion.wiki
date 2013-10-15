@@ -13,6 +13,7 @@
  - [[ActionList]]
  - [[AggroList]]
  - [[Buffs]]
+ - [[Crafting]]
  - [[Enumerations]]
  - [[EntityList]] 
   - [[Entity]]
