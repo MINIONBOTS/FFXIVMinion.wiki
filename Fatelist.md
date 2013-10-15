@@ -5,6 +5,7 @@
 ---
 ## Accessing the FateList
 - Example:
+
 ```lua
 local fl = MapObject:FateList()
 if ( fl ) then
