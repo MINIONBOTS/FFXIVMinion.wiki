@@ -20,6 +20,7 @@
  - [[FateList]]
  - [[GameHacks]]
  - [[MapObject]]
+ - [[NavigationManager]]
  - [[Partymemberlist]]
  - [[Pet]]
  - [[Player]]
