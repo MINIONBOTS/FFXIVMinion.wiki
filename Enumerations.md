@@ -51,6 +51,14 @@ PREPARING = 7,
 COMPLETED = 8,
 ```
 
+#### FATESTATUS
+```lua
+ACTIVE = 2,
+NOTACTIVE = 4,
+PREPARING = 7,
+COMPLETET = 8,
+```
+
 #### FISHINGSTATE
 ```lua
 NONE = 0,
