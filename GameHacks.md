@@ -12,6 +12,9 @@
   <dt>GameHacks:TeleportToXYZ(X,Y,Z)</dt>
   <dd>Teleports you towards the position X,Y,Z.</dd>
 
+  <dt>GameHacks:TeleportToCursorPosition()</dt>
+  <dd>Teleports you to the "world-position" where your mouse is hovering above.</dd>
+
   <dt>GameHacks:SetPermaSprint(boolean)</dt>
   <dd>Toggles permasprint.</dd>
 </dl>
