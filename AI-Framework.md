@@ -53,7 +53,7 @@ The ml_task object contains two lists of elements, process_elements and overwatc
 
 ###Important Functions
 **Update()**  
-he Update() function is responsible for passing each pulse to the lowest level current task via the subtask mechanism and calling it's ProcessOverWatch() and Process() functions.  
+The Update() function is responsible for passing each pulse to the lowest level current task via the subtask mechanism and calling it's ProcessOverWatch() and Process() functions.  
 ```lua
  function ml_task:Update()
        local continueUpdate = true
