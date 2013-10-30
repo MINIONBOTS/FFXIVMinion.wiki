@@ -119,6 +119,12 @@ d(postable.h) -- current heading in radians
 
   <dt>cangather</dt>
   <dd>Returns if the player can gather/harvest this Entity (boolean).</dd>
+  
+  <dt>gatherattemptsmax</dt>
+  <dd>Returns the maximum number of gatherattempts of this Entity (number).</dd>
+ 
+  <dt>gatherattempts</dt>
+  <dd>Returns the remaining number of gatherattempts of this Entity (number).</dd>
 
   <dt>ownerid</dt>
   <dd>Returns the EntityID this entity belongs to (number) (usable for a Pet).</dd>
