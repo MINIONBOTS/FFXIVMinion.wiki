@@ -10,7 +10,7 @@ if ( partymemberlist) then
    while (i~=nil and entity ~=nil) do
       -- the 'd' command is a global command for printing out information into the console
       d("EntityID : ".. tostring(i).. " Name : "..tostring(entity.name))  
-      local i,entity  = next(partymemberlist,i)  
+      i,entity  = next(partymemberlist,i)  
    end  
 end
 ```
