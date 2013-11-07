@@ -79,12 +79,10 @@ end
   <dt>:Use()</dt>
   <dd>Use the item on yourself /dd>
 
-  <dt>:Cast(EntityID)</dt>
+  <dt>:Use(EntityID)</dt>
   <dd>Attempts to use the item on the specified entity id/dd>
-  <dt>:Use()</dt>
-  <dd>Use the item on yourself /dd>
 
   <dt>:Repair()</dt>
-  <dd>Repairs the item/dd>
+  <dd>Repairs the item</dd>
 
 </dl>
