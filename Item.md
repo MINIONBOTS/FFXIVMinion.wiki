@@ -17,7 +17,7 @@ if ( item) then
    while (i~=nil and item ~=nil) do
       -- the 'd' command is a global command for printing out information into the console
       d("item: ".. tostring(item.id).. " ItemName: "..item.name)
-      i,action = next (itm,i)
+      i,action = next (item,i)
    end  
 end
 ```
