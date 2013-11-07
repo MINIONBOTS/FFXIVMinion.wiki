@@ -20,6 +20,7 @@
  - [[FateList]]
  - [[GameHacks]]
  - [[Inventory]]
+ - [[Item]]
  - [[MapObjects]]
  - [[NavigationManager]]
  - [[Partymemberlist]]
