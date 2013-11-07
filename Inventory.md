@@ -7,12 +7,12 @@
 ```lua
 -- this will return all currently equipped items
 local inv= Inventory("type=FFXIV.INVENTORYTYPE.INV_EQUIPPED")
-if ( inv) then
+if ( inv ) then
    local i,item= next(inv)
    while (i~=nil and item~=nil) do
       -- the 'd' command is a global command for printing out information into the console
-      d("itemid: ".. tostring(item.id).. " Entity : "..item.name)  
-      local i,item= next(item,i)  
+      d("itemid: ".. tostring(item.id).. " ItemName: "..item.name)  
+      local i,item= next(inv,i)  
    end  
 end
 ```
