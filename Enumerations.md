@@ -120,7 +120,7 @@ REVIVING = 3,
 ```
 
 #### ITEMCATEGORY
-
+```lua
 WEAPON = 1
 ARCANA = 2
 SHIELD = 3
@@ -138,3 +138,4 @@ FURNISHING = 14
 DYE = 15
 MISC = 16
 BAIT = 17
+```
