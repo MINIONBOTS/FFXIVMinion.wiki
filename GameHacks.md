@@ -17,6 +17,10 @@
 
   <dt>GameHacks:SetPermaSprint(boolean)</dt>
   <dd>Toggles permasprint.</dd>
+
+  <dt>GameHacks:PlaySound(xxx)</dt>
+  <dd>Plays an ingame sound. xxx can be any number from 0 to 71 for different sounds</dd>
+
 </dl>
 
 ### Events
