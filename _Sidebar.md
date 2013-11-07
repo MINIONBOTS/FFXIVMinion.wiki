@@ -19,7 +19,7 @@
   - [[Entity]]
  - [[FateList]]
  - [[GameHacks]]
--[[Inventory]]
+ -[[Inventory]]
  - [[MapObjects]]
  - [[NavigationManager]]
  - [[Partymemberlist]]
