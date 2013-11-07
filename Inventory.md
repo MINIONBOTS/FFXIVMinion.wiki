@@ -11,7 +11,7 @@ if ( inv) then
    local i,item= next(inv)
    while (i~=nil and item~=nil) do
       -- the 'd' command is a global command for printing out information into the console
-      d("itemid: ".. tostring(i).. " Entity : "..item.name)  
+      d("itemid: ".. tostring(item.id).. " Entity : "..item.name)  
       local i,item= next(item,i)  
    end  
 end
