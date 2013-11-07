@@ -20,13 +20,13 @@ end
 
 ### Inventory Filters
 <dl>
-  <dt>=type</dt>
+  <dt>type=INVENTORYTYPE</dt>
   <dd>Returns all items with the type <a href="Enumerations#inventorytype">INVENTORYTYPE</a>.</dd>
 
   <dt>itemid=number</dt>
   <dd>Returns items with the given id.</dd>
 
-  <dt>category</dt>
+  <dt>category=ITEMCATEGORY</dt>
   <dd>Returns items of <a href="Enumerations#itemcategory">ITEMCATEGORY</a>.</dd>
 
 </dl>
