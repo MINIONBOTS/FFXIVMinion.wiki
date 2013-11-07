@@ -37,7 +37,7 @@ d(item.bagid)
 
 ---
 
-### Action Attributes
+### Item Attributes
 <dl>
   <dt>name</dt>
   <dd>Returns Name (string).</dd>
