@@ -5,7 +5,8 @@
 - The Inventory can be called with several **filters**, seperated by comma, which can be combined to get the entity(-ies) wanted. Make sure you use a combination of filters which can logically combined.
 - Example:
 ```lua
-local inv= Iventory("nearest,onmesh,gatherable,maxdistance=20")
+-- this will return all currently equipped items
+local inv= Inventory("type=FFXIV.INVENTORYTYPE.INV_EQUIPPED")
 if ( inv) then
    local i,item= next(inv)
    while (i~=nil and item~=nil) do
