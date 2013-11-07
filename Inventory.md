@@ -3,6 +3,7 @@
 
 ## Accessing the Inventory
 - The Inventory can be called with several **filters**, seperated by comma, which can be combined to get the [[Item]]s wanted. Make sure you use a combination of filters which can be logically combined.
+- NOTE: The index value of items in a returned result-table is just a random counter and is unlike the EntityList NOT representing the itemID!
 - Example:
 ```lua
 -- this will return all currently equipped items
