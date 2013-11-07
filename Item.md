@@ -51,6 +51,9 @@ d(item.bagid)
   <dt>slot</dt>
   <dd>Returns the slot-index of the bag where the item is in(number).</dd>
 
+  <dt>type</dt>
+  <dd>Returns the <a href="Enumerations#inventorytype">INVENTORYTYPE</a> the item is in.</dd>
+
   <dt>condition</dt>
   <dd>Returns the condition of the item </dd>
 
