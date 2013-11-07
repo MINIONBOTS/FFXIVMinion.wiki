@@ -1,6 +1,6 @@
 #Item
 
-- An Item is the central word we use for objects the Inventory. Items are returned by the Inventory("") or by Inventory:Get(itemid) for directly accessing it.
+- An Item is the central word we use for objects the Inventory. Items are returned by the [[Inventory]]("") or by Inventory:Get(itemid) for directly accessing it.
 - The Item object is a lua metatable itself, meaning it has attributes as well as functions.
 
 ---
