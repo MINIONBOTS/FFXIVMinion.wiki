@@ -77,10 +77,10 @@ end
 ```
 <dl>
   <dt>:Use()</dt>
-  <dd>Use the item on yourself /dd>
+  <dd>Use the item on yourself</dd>
 
   <dt>:Use(EntityID)</dt>
-  <dd>Attempts to use the item on the specified entity id/dd>
+  <dd>Attempts to use the item on the specified entity id</dd>
 
   <dt>:Repair()</dt>
   <dd>Repairs the item</dd>
