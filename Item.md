@@ -11,8 +11,8 @@ Available filters are type, and category
 - Example:
 ```lua
 -- type 1000 is your equiped inventory, refer to the InventoryBag enum
-local itm = Inventory("type=1000")
-if ( itm) then
+local item = Inventory("type=1000")
+if ( item) then
    local i,item= next(item)
    while (i~=nil and item ~=nil) do
       -- the 'd' command is a global command for printing out information into the console
