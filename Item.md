@@ -49,7 +49,7 @@ d(item.bagid)
   <dd>Returns the <a href="Enumerations#itemcategory">ITEMCATEGORY</a>(number).</dd>
  
   <dt>slot</dt>
-  <dd>Returns the Returns the <a href="Enumerations#inventorytype">INVENTORYTYPE</a>(number).</dd>
+  <dd>Returns the slot-index of the bag where the item is in(number).</dd>
 
   <dt>condition</dt>
   <dd>Returns the condition of the item </dd>
