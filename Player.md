@@ -162,4 +162,9 @@ Negative Values:
   <dt>Player:GetGatherableSlotList()</dt>
   <dd>Returns a lua table which contains a list of all  <a href="GatherableList">Gatherable Items</a>  you can select from (The usual 8 Items you can select from). Returns (boolean)</dd>
 
+  <dt>Player:GetSyncLevel()</dt>
+  <dd>Returns the currently synced playerlevel for fates, if not synced, returns 0. (number)</dd>
+
+  <dt>Player:SyncLevel()</dt>
+  <dd>Syncs the Playerlevel to the current Fatelevel.</dd>
 </dl>
