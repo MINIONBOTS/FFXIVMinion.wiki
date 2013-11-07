@@ -67,7 +67,7 @@ d(item.bagid)
 </dl>
 
 ### Item Functions
-- Each Item has functions that can be used directly. In this example we are getting the item with the unique ID "4451", which is generic potion, and we are just use it.
+- Each Item has functions that can be used directly. In this example we are getting the item with the unique ID "4551", which is generic potion, and we are just use it.
 ```lua
 
 local item= Inventory:Get(4551)
