@@ -1,9 +1,8 @@
 # Inventory
-- The Inventory is a lua metatable.
-- Inventory returns a lua table, that contains a table of [[Items]]s
----
+ Inventory returns a lua table, that contains a table of [[Items]]s
+
 ## Accessing the Iventory
-- The Iventorycan be called with several **filters**, seperated by comma, which can be combined to get the entity(-ies) wanted. Make sure you use a combination of filters which can logically combined.
+- The Inventory can be called with several **filters**, seperated by comma, which can be combined to get the entity(-ies) wanted. Make sure you use a combination of filters which can logically combined.
 - Example:
 ```lua
 local inv= Iventory("nearest,onmesh,gatherable,maxdistance=20")
