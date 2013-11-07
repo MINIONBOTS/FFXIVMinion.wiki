@@ -2,7 +2,7 @@
  Inventory returns a lua table, that contains a table of [[Item]]s
 
 ## Accessing the Inventory
-- The Inventory can be called with several **filters**, seperated by comma, which can be combined to get the [[Item]]s wanted. Make sure you use a combination of filters which can logically combined.
+- The Inventory can be called with several **filters**, seperated by comma, which can be combined to get the [[Item]]s wanted. Make sure you use a combination of filters which can be logically combined.
 - Example:
 ```lua
 -- this will return all currently equipped items
