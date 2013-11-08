@@ -34,8 +34,23 @@ end
 </dl>
 
 
-### Item Functions
+### Inventory Functions
 <dl>
   <dt>:Get(itemid)</dt>
   <dd>Returns the [[Item]] from the Inventory which has the !itemid". If that [[Item]] does not exist, an empty table will be returned.</dd>
+</dl>
+
+<dl>
+  <dt>:MaxSlots()</dt>
+  <dd>Returns the maximum slots of your main inventory</dd>
+</dl>
+
+<dl>
+  <dt>:FreeSlots()</dt>
+  <dd>Returns the amount of free slots in your main inventory</dd>
+</dl>
+
+<dl>
+  <dt>:UsedSlots</dt>
+  <dd>Returns the amount of used slots in your main inventory.</dd>
 </dl>
