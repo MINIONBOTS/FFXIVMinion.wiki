@@ -101,6 +101,9 @@ end
   <dt>distanceto=number</dt>
   <dd>Calculates every distance-filter towards the entityID passed as "number" instead of the player.</dd>
   
+  <dt>clustered=number</dt>
+  <dd>Returns the enemy who has the most enemies around him up to a distance of "number", use this to get the best AOE target.</dd>
+  
   <dt>myparty</dt>
   <dd>Returns Entities which belong to your party. Works only when they are close enough and on the same map!.</dd>
 
