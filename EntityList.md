@@ -56,6 +56,9 @@ end
   <dt>incombat</dt>
   <dd>Returns Entities which are incombat</dd>
 
+  <dt>notincombat</dt>
+  <dd>Returns Entities which are not in combat</dd>
+
   <dt>onmesh</dt>
   <dd>Returns Entities which are on the navigation mesh.</dd>
 
