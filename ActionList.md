@@ -55,7 +55,7 @@ end
   <dt>:Get(number,actiontype)</dt>
   <dd>Returns Action from the ActionList which has the unique ActionID "number". If that Action does not exist, an empty table will be returned. The argument <a href="Enumerations#actiontype">ActionType</a> is optional, if not used, the default ActionType "ACTION" is beeing used (which are basicly all your attack and healing skills).</dd>
 
-  <dt>:Cast(actionID,TargetID,ActionType)  -- please avoid the use of this, each action has its own functions refer to </dt>
+  <dt>:Cast(actionID,TargetID,ActionType)  -- please avoid the use of this, each action has its own functions refer to [[Aciton]]</dt>
   <dd>Casts the Action which has the actionID onto the Entity with the TargetID. For TargetID a 0 can be used, then the action will be cast onto the Player. The argument <a href="Enumerations#actiontype">ActionType</a> is optional, if not used, the default ActionType "ACTION" is beeing used (which are basicly all your attack and healing skills).
 </dd>
 
