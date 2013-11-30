@@ -88,7 +88,7 @@ d(action.range)
 - Each Action has functions that can be used directly. In this example we are getting the action with the unique ID "190", which is the summoner's physick spell, and we are just casting it on the EntityID given to the castspell.
 ```lua
 local mytarget = Player:GetTarget()
-local myspell = ActionList:Get("actionid=190")
+local myspell = ActionList:Get(190)
 if ( mytarget and  myspell.isready ) then
    myspell:Cast(mytarget.id)
 end
