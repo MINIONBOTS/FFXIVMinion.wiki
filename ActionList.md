@@ -33,10 +33,10 @@ end
   <dd>Returns all [[Action]]s that belong to the <a href="Enumerations#job">JOB</a> of "number". NOTE: This excludes all crossclass actions as well as general actions incl limitbreakers!</dd>
 
   <dt>minlevel=number</dt>
-  <dd>Returns all [[Aciton]]s with a level larger than "number".</dd>
+  <dd>Returns all [[Action]]s with a level larger than "number".</dd>
 
   <dt>manlevel=number</dt>
-  <dd>Returns all [[Aciton]]s with a level below "number".</dd>
+  <dd>Returns all [[Action]]s with a level below "number".</dd>
 
 </dl>
 
