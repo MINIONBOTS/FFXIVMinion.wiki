@@ -95,10 +95,10 @@ end
 ```
 <dl>
   <dt>:Cast()</dt>
-  <dd>Casts this Action onto the currently selected target or on yourself if it is not an attack action. /dd>
+  <dd>Casts this Action onto the currently selected target or on yourself if it is not an attack action. 
 
   <dt>:Cast(EntityID)</dt>
   <dd>Casts this Action onto the EntityID or on yourself if the EntityID is not valid for this action./dd>
-/dd>
+
 
 </dl>
