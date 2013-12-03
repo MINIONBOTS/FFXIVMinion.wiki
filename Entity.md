@@ -82,7 +82,13 @@ d(postable.z) -- z position
 d(postable.h) -- current heading in radians
 ```
   <dt>distance</dt>
-  <dd>Returns distance to that Entity (number).</dd>
+  <dd>Returns (3D) distance to that Entity (number).</dd>
+
+  <dt>distance2d</dt>
+  <dd>Returns (2D) distance to that Entity (ignores the "up-axis") (number).</dd>
+
+  <dt>pathdistance</dt>
+  <dd>Returns path distance measured with the navigationsystem towards that Entity (number).</dd>
 
   <dt>job</dt>
   <dd>Returns Entity <a href="Enumerations#job">JOB</a>(number).</dd>
