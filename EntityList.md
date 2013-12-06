@@ -84,10 +84,15 @@ end
   <dd>Returns Entities with the enum <a href="Enumerations#charactertype">CHARACTERTYPE</a>"number"</dd>
 
   <dt>contentid=number</dt>
-  <dd>Returns Entities which have the given contentID, this can be used to search for specific NPCs/Enemies/Targets.</dd>
+  <dd>Returns Entities which have the given contentID, this can be used to search for specific NPCs/Enemies/Targets. Has been changed to also accept a list of content id's separated by a semicolon.
+</dd>
+
+  <dt>exclude_contentid=number</dt>
+  <dd>Returns Entities which do not have the given contentID, this can be used to exclude specific NPCs/Enemies/Targets. Also accept a list of content id's separated by a semicolon.
+</dd>
 
   <dt>exclude=number</dt>
-  <dd>Returns Entities without the one with the entityID "number"</dd>
+  <dd>Returns Entities without the one with the entityID "number". Has been changed to also accept a list of entity id's separated by a semicolon.</dd>
 
   <dt>aggro</dt>
   <dd>Returns Entities which are having aggro towards the player.</dd>
