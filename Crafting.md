@@ -46,6 +46,8 @@ d(synth.progress) -- current progress
 d(synth.progressmax) -- max progress
 d(synth.quality) -- current quality
 d(synth.qualitymax) -- max quality
+d(synth.qualitypercent) -- current quality in a percent
+
 d(synth.description) -- condition
 ```
 </dl>
