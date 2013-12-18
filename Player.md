@@ -26,7 +26,7 @@ d(Player.pos)
   <dd>Returns a lua table which holds experience values (table).</dd>
   
   <dt>role</dt>
-  <dd>Returns the role of the player for when you enqueue in anything in the DutyFinder (Tank=0,Healer=1,DPS=2) (table).</dd>
+  <dd>Returns the <a href="Enumerations#revivestate">ROLE</a>of the player for when you enqueue in anything in the DutyFinder.</dd>
 
 
 
