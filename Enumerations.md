@@ -120,7 +120,7 @@ DEAD = 2,
 REVIVING = 3,
 ```
 
-#### REVIVESTATE
+#### ROLE
 ```lua
 NONE = 0,
 TANK = 1,
