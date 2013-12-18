@@ -120,6 +120,15 @@ DEAD = 2,
 REVIVING = 3,
 ```
 
+#### REVIVESTATE
+```lua
+NONE = 0,
+TANK = 1,
+DPS = 2,
+DPS2 = 3,
+HEALER = 4,
+```
+
 #### ITEMCATEGORY
 ```lua
 WEAPON = 1
