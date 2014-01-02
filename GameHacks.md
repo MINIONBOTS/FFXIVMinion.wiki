@@ -21,6 +21,9 @@
   <dt>GameHacks:PlaySound(xxx)</dt>
   <dd>Plays an ingame sound. xxx can be any number from 0 to 71 for different sounds</dd>
 
+  <dt>GameHacks:DisableCutscene(bool)</dt>
+  <dd>Toggles the playing of cutscenes on and off</dd>
+
 </dl>
 
 ### Events
