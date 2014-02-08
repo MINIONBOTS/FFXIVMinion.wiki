@@ -18,6 +18,15 @@
   <dt>Quest:HasQuest( QuestId )</dt>
   <dd>Checks if the quest with the passed id is currently in the journal of the player</dd>
 
+  <dt>Quest:AcceptQuest()</dt>
+  <dd>Accepts the quest currently open in the quest accept dialog. Returns true if the dialog was open, false else</dd>
+
+  <dt>Quest:DeclineQuest()</dt>
+  <dd>Declines the quest currently open in the quest accept dialog. Returns true if the dialog was open, false else</dd>
+
+  <dt>Quest:IsQuestAcceptDialogOpen( questid )</dt>
+  <dd>Checks if the quest accept dialog is open. if a questid is passed it also checks that the quest id of the dialog matches it. Returns true if so, false else</dd>
+
   <dt>Quest:GetSelectedJournalQuest()</dt>
   <dd>Returns the quest currently selected in the quest journal. If the journal is closed or none is selected, nil is returned</dd>
 
