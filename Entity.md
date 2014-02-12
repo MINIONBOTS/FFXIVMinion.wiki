@@ -153,4 +153,32 @@ d(postable.h) -- current heading in radians
   <dt>buffs</dt>
   <dd>Returns a lua table with all <a href="Buffs">BUFFS & DEBUFFS</a> of that Entity (number).</dd>
 
+  <dt>castinginfo<dt>
+  <dd>Returns a lua table containing the currently channeled or cast spell. The channeling info contains the casttime, channeltime,actionid and the targetid the spell is channeled on. The casting info is only valid for a short time when a spell is cast that has no channel time or when the channeling is done and the actual spell effect is taking place.</dd>
+
+</dl>
+
+### Casting Info Attributes
+<dl>
+  <dt>channelingid</dt>
+  <dd>The id of the action that is being channeled (integer).</dd>
+
+  <dt>channeltime</dt>
+  <dd>The number of seconds since the channeling started (float).</dd>
+
+  <dt>casttime</dt>
+  <dd>The cast time of the action that is being channeled (float).</dd>
+
+  <dt>channeltargetid</dt>
+  <dd>The id of the entity that the channeled action is targeting (integer).</dd>
+
+  <dt>castingid</dt>
+  <dd>The id of the action that is being cast ( only valid for around 1 seconds, then it is reset ) (integer).</dd>
+
+  <dt>castingtargetcount</dt>
+  <dd>The number of entries in the castingtargets table (integer).</dd>
+
+  <dt>castingtargets</dt>
+  <dd>A table containing the targets of the action being cast (integers).</dd>
+
 </dl>
