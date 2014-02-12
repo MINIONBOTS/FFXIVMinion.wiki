@@ -30,4 +30,18 @@
   <dt>Quest:GetSelectedJournalQuest()</dt>
   <dd>Returns the quest currently selected in the quest journal. If the journal is closed or none is selected, nil is returned</dd>
 
+  <dt>Quest:IsRequestDialogOpen()</dt>
+  <dd>Checks if the item turn on request dialog is currently open. This dialog pops up when you have to deliver items to a npc. You can use the items HandOver() function to deliver them. You still need to call RequestHandOver() to close the dialog after you  handed over the item</dd>
+
+  <dt>Quest:RequestHandOver()</dt>
+  <dd>Closes the request dialog by pressing the "Hand over" button</dd>
+
+  <dt>Quest:RequestCancel()</dt>
+  <dd>Closes the request dialog by pressing the "Cancel" button</dd>
+
 </dl>
+
+### A Note On Quest Items
+Quest/Event items are stored in the bag-type 2004. You can request the list of item by using the Inventory object ( d(Intentory("type=2004")) ). Every event item has a HandOver() function that can be used to turn that item in at any npc when the request dialog is open. Some quest may require you to turn in multiple items, just call the HandOver() function on each of them.
+The Dev-Tools module can display the event items too, if you select the right bag-type.
+
