@@ -9,6 +9,9 @@
   <dt>Quest:GetQuestList()</dt>
   <dd>returns a lua table containing the players current quests. The table key is the questid. The questid is also part of the returned quest objects inside the table.</dd>
 
+  <dt>Quest:IsLoading()</dt>
+  <dd>returns true while the game is on the loading screen</dd>
+
   <dt>Quest:IsQuestCompleted( QuestId )</dt>
   <dd>Checks if the quest with the passed id is flagged as completed and can be turned in</dd>
 
