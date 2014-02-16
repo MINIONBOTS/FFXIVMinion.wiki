@@ -34,7 +34,7 @@
   <dd>Returns the quest currently selected in the quest journal. If the journal is closed or none is selected, nil is returned</dd>
 
   <dt>Quest:IsRequestDialogOpen()</dt>
-  <dd>Checks if the item turn on request dialog is currently open. This dialog pops up when you have to deliver items to a npc. You can use the items HandOver() function to deliver them. You still need to call RequestHandOver() to close the dialog after you  handed over the item</dd>
+  <dd>Checks if the item turn in request dialog is currently open. This dialog pops up when you have to deliver items to a npc. You can use the items HandOver() function to deliver them. You still need to call RequestHandOver() to close the dialog after you  handed over the item</dd>
 
   <dt>Quest:RequestHandOver()</dt>
   <dd>Closes the request dialog by pressing the "Hand over" button</dd>
@@ -42,6 +42,15 @@
   <dt>Quest:RequestCancel()</dt>
   <dd>Closes the request dialog by pressing the "Cancel" button</dd>
 
+  <dt>Quest:IsQuestRewardDialogOpen()</dt>
+  <dd>Checks if the reward dialog is currently open. returns true/false</dd>
+
+  <dt>Quest:CompleteQuestReward( {itemindex} )</dt>
+  <dd>Completes the currently open reward dialog. if the dialog contains reward items to choose from, an item index must be passed. the leftmost item starts with index 0. If the quest has no items to choose from, just call the function without any parameters.
+</dd>
+
+  <dt>Quest:DeclineQuestReward()</dt>
+  <dd>Closes the reward dialog by pressing the "Decline" button</dd>
 </dl>
 
 ### A Note On Quest Items
