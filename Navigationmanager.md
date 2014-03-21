@@ -50,5 +50,14 @@ d("Our Player is standing on the Navmesh: ".. tostring(Navigationmanager:IsOnMes
 
   <dt>:GetClosestPointOnMesh(x,y,z)</dt>
   <dd>Returns the nearest position on the navmesh from this point x,y,z. (lua table).</dd>
+  
+  <dt>:AddNavObstacles(args)</dt>
+  <dd>Adds one or more obstacles that the navigationsystem will not pass trough. "args" is a lua table where each entry has coordinates x,y,z and radius r. Example: [1] = { x=321,y=1234,z=444,r=12 }. (lua table).</dd>
+  <dt>:ClearNavObstacles()</dt>
+  <dd>Deletes all obstacles.</dd>        
+
+<dt>:SetAvoidanceAreas(args)</dt>
+  <dd>Adds one or more avoidance areas that the navigationsystem will treat as "very high costs to walk through them" and therefore most likely find another way around."args" is a lua table where each entry has coordinates x,y,z and radius r. Example: [1] = { x=321,y=1234,z=444,r=12 }. (lua table).</dd>  <dt>:ClearAvoidanceAreas()</dt>
+  <dd>Clears all avoidance areas.</dd>
 
 </dl>
