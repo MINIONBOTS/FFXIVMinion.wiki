@@ -45,11 +45,11 @@ d("Our Player is standing on the Navmesh: ".. tostring(Navigationmanager:IsOnMes
   <dt>:GetRandomPointOnCircle(x,y,z,minradius,maxradius)</dt>
   <dd>Tries to find a random point at position x,y,z inbetween the min- and maxradius. Returns a lua table which holds the random point or nil if none was found (lua table).</dd>
 
-  <dt>:GetPointToMeshDistance(x,y,z)</dt>
-  <dd>Returns how far the passed position x,y,z is away from the nearest navmesh-point (number).</dd>
+  <dt>:GetPointToMeshDistance({x=??,y=??,z=??} , ignoreUpvector )</dt>
+  <dd>Pass a position table containing values for x,y and z. The ignoreUpvector is a bool that tells the function to calculate distance without the y axis (2d).Returns how far the passed position x,y,z is away from the nearest navmesh-point (number).</dd>
 
-  <dt>:GetClosestPointOnMesh(x,y,z)</dt>
-  <dd>Returns the nearest position on the navmesh from this point x,y,z. (lua table).</dd>
+  <dt>:GetClosestPointOnMesh( {x=??,y=??,z=??} , ignoreUpvector )</dt>
+  <dd> Pass a position table containing values for x,y and z. The ignoreUpvector is a bool that tells the function to calculate distance without the y axis (2d). Returns the nearest position on the navmesh from this point x,y,z. (lua table).</dd>
   
   <dt>:AddNavObstacles(args)</dt>
   <dd>Adds one or more obstacles that the navigationsystem will not pass trough. "args" is a lua table where each entry has coordinates x,y,z and radius r. Example: [1] = { x=321,y=1234,z=444,r=12 }. (lua table).</dd>
