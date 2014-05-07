@@ -93,7 +93,7 @@ end
   <dt>Player:SetFacing(radians)</dt>
   <dd>Turns your Player by radian value. Returns (boolean).</dd>
 
-  <dt>Player:MoveTo(X,Y,Z,stoppingdistance)</dt>
+  <dt>Player:MoveTo(X,Y,Z, stoppingdistance, followmovement, randomizePaths)</dt>
   <dd>Intelligently navigates the Player towards the position X,Y,Z and stops before reaching that position at **stoppingdistance**. This stoppingdistance argument is optional. This Function uses the navigation mesh to find its path towards the goal.</dd>
 </dl>
 </html>
