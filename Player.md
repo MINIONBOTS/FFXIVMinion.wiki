@@ -1,73 +1,61 @@
-# Player
+### Player
 - The Player object is in its core a normal [[Entity]], but it has additional attributes as well as several functions you can call. This means all attributes an [[Entity]] has, the Player has also.
 
 ---
 ## Accessing the Player object attributes
 - Example:
-```lua
+```
 -- To print out the playername
 d(Player.name)
 -- print out the player position table
 d(Player.pos)
 ```
 
-### Additional Player Object Attributes 
+### Additional Player Object Attributes
+##### 
+<html>
 <dl>
-  <dt>hasaggro</dt>
-  <dd>Returns if your Player is beeing aggroed by an Enemy (boolean).</dd>
-
-  <dt>revivestate</dt>
-  <dd>Returns the <a href="Enumerations#revivestate">REVIVESTATE</a>of the Player (number).</dd>
-
-  <dt>localmapid</dt>
-  <dd>Returns a <a href="Enumerations#revivestate">MAPID</a> of the local map you are in (number).</dd>
-
-  <dt>experience</dt>
-  <dd>Returns a lua table which holds experience values (table).</dd>
-  
-  <dt>role</dt>
-  <dd>Returns the <a href="Enumerations#revivestate">ROLE</a> of the player for when you enqueue in anything in the DutyFinder.</dd>
-
-
-
+<dt>hasaggro</dt>
+<dd>Returns if your Player is being aggroed by an Enemy (boolean).</dd>
+<dt>revivestate</dt>
+<dd>Returns the <a href="Enumerations#revivestate">REVIVESTATE</a>of the Player (number).</dd>
+<dt>localmapid</dt>
+<dd>Returns a <a href="Enumerations#revivestate">MAPID</a> of the local map you are in (number).</dt>
+<dt>*experience</dt>
+<dd>Returns a lua table which holds experience values (table).</dd>
+</dl>
+</html>
 ```lua
--- the 'd' command is a global command for printing out information into the console
 local experiencetable = Player.experience
-d(experiencetable.current) -- current Experience
-d(experiencetable.max) -- max Experience
-d(experiencetable.percent) -- Experience percent
-d(experiencetable.required) -- Required Experience to level
+d(experiencetable.current)
+d(experiencetable.max)
+d(experiencetable.percent)
+d(experiencetable.required)
 ```
-
+<html>
+<dl>
+<dt>role</dt>
+<dd>Returns the <a href="Enumerations#revivestate">ROLE</a> of the player for when you enqueue in anything in the DutyFinder.</dd>
 <dt>cp</dt>
-  <dd>Returns a lua table which holds craftingpoint values (table).</dd>
+<dd>Returns a lua table which holds craftingpoint values (table).</dd>
+</dl>
+</html>
 ```lua
--- the 'd' command is a global command for printing out information into the console
 local cptable = Player.cp
 d(cptable.current) -- current Crafting Points 
 d(cptable.max) -- max Crafting Points
 d(cptable.percent) -- Crafting Points percent
 ```
-
+<html><dl>
 <dt>gp</dt>
-  <dd>Returns a lua table which holds gatheringpoint values (table).</dd>
+<dd>Returns a lua table which holds gatheringpoint values (table).</dd>
+</dl></html>
 ```lua
--- the 'd' command is a global command for printing out information into the console
 local gptable = Player.gp
 d(gptable.current) -- current Gathering Points 
 d(gptable.max) -- max Gathering Points
 d(gptable.percent) -- Gathering Points percent
 ```
-
-  <dt>currency</dt>
-  <dd>Returns a lua table which holds currency values (table).</dd>
-```lua
--- the 'd' command is a global command for printing out information into the console
-local currencytable = Player.currency
-d(currencytable.gil) -- gil value
-d(currencytable.gilstring) -- gil UI string
-```
-</dl>
 
 ---
 ## Player Object Functions
@@ -85,6 +73,7 @@ end
 ```
 
 ### Player Functions
+<html>
 <dl>
   <dt>Player:GetTarget()</dt>
   <dd>Returns an [[Entity]] of your target, returns 0 if you dont have one.</dd>
@@ -106,6 +95,8 @@ end
 
   <dt>Player:MoveTo(X,Y,Z,stoppingdistance)</dt>
   <dd>Intelligently navigates the Player towards the position X,Y,Z and stops before reaching that position at **stoppingdistance**. This stoppingdistance argument is optional. This Function uses the navigation mesh to find its path towards the goal.</dd>
+</dl>
+</html>
 
 ```lua
 -- Returned Values:
@@ -119,6 +110,9 @@ Negative Values:
 -8: No Navmesh loaded / Navmesh is beeing build or not ready yet 
 -10: The passed MoveTo coordinates are invalid
 ```
+
+<html>
+<dl>
   <dt>Player:MoveToStraight(X,Y,Z,stoppingdistance)</dt>
   <dd>Moves the Player to the position X,Y,Z and stops before reaching that position at **stoppingdistance**. This stoppingdistance argument is optional. This function does NOT use any mesh navigation. Returns (boolean).</dd>
 
@@ -173,3 +167,4 @@ Negative Values:
   <dt>Player:SyncLevel()</dt>
   <dd>Syncs the Playerlevel to the current Fatelevel.</dd>
 </dl>
+</html>
