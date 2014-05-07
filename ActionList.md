@@ -35,7 +35,7 @@ end
   <dt>minlevel=number</dt>
   <dd>Returns all [[Action]]s with a level larger than "number".</dd>
 
-  <dt>manlevel=number</dt>
+  <dt>maxlevel=number</dt>
   <dd>Returns all [[Action]]s with a level below "number".</dd>
 
 </dl>
