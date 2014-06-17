@@ -7,7 +7,7 @@
 - Example:
 
 ```lua
-local fl = MapObject:FateList()
+local fl = MapObject:GetFateList()
 if ( fl ) then
    local i,fate = next(fl)
    while (i~=nil and fate ~=nil) do
