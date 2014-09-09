@@ -28,3 +28,5 @@
  - [[Player]]
  - [[Quest]]
 - Profile Documentation
+ - [[Quest Profiles]]
+ - [[Duty Profiles]]
