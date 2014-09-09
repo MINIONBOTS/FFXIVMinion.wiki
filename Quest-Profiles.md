@@ -1,6 +1,6 @@
-##Quest Parameters
-* ["steps"]
-* * the list of quest steps, indexed from 1 to n by increasing integer values (1,2,3,4,...,n)
+## Quest Parameters
+# ["steps"]
+* the list of quest steps, indexed from 1 to n by increasing integer values (1,2,3,4,...,n)
 * ["level"]
 * * the level the character must be for the **bot** to start the quest
 * * this must be greater than or equal to the level actually required by the **client** to start the quest
