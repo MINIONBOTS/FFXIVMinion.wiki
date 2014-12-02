@@ -4,7 +4,7 @@
 ---
 ## Accessing the Player object attributes
 - Example:
-```
+```lua
 -- To print out the playername
 d(Player.name)
 -- print out the player position table
