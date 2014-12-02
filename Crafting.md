@@ -34,9 +34,11 @@ end
 
   <dt>:SynthInfo()</dt>
   <dd>Returns a lua table which holds all synthesis relevant information (lua table).</dd>
+</dl>
+
 ```lua
-local synth = Crafting:SynthInfo()
 --the 'd' command is a global command for printing out information into the console
+local synth = Crafting:SynthInfo()
 d(synth.step) -- current step
 d(synth.stepmax) -- max step
 d(synth.itemid) -- currently crafted [[Item]] -ID
@@ -49,4 +51,3 @@ d(synth.qualitymax) -- max quality
 d(synth.qualitypercent) -- current quality in a percent
 d(synth.description) -- condition
 ```
-</dl>
