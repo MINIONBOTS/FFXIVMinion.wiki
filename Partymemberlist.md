@@ -31,6 +31,7 @@ end
 
   <dt>pos</dt>
   <dd>Returns Entity position table. Beware, this data is returning wrong values when you are not in the same map! "number".</dd>
+</dl>
 
 ```lua
 -- the 'd' command is a global command for printing out information into the console
@@ -39,5 +40,3 @@ d(postable.x) -- x position
 d(postable.y) -- y position
 d(postable.z) -- z position
 ```
-
-</dl>
