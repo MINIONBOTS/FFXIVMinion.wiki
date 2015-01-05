@@ -24,6 +24,8 @@
   <dt>GameHacks:SkipCutscene(bool)</dt>
   <dd>Toggles the playing of cutscenes on and off</dd>
 
+  <dt>GameHacks:SetPermaBuff(buffID,true/false,duration)</dt>
+  <dd>Toggles the buff with buffID on/off, in case of turning it on, you need to pass the wanted duration</dd>
 </dl>
 
 ### Events
