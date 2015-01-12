@@ -134,8 +134,9 @@ Negative Values:
   <dt>Player:GetSpeed(MOVEMENTSTATE)</dt>
   <dd>Returns the current Playerspeed into the <a href="Enumerations#movementstate">MOVEMENTSTATE</a> direction (number)..</dd>
 
-  <dt>Player:SetSpeed(MOVEMENTSTATE,number)</dt>
-  <dd>Sets the current maximum Playerspeed into the <a href="Enumerations#movementstate">MOVEMENTSTATE</a> direction to **number**..</dd>
+  <del><dt>Player:SetSpeed(MOVEMENTSTATE,number)</dt>
+  <dd>Sets the current maximum Playerspeed into the <a href="Enumerations#movementstate">MOVEMENTSTATE</a> direction to **number**..</dd></del>
+  <dd>Player:SetSpeed() no longer supported 12/5/2014 <a href="http://www.mmominion.com/Thread-Speed-Hack-working?pid=82615#pid82615">(link)</a></dd>
 
   <dt>Player:GetAetheryteList()</dt>
   <dd>Returns a lua table containing a whole list of all <a href="Enumerations#revivestate">Aetheryte</a>s. </dd>
