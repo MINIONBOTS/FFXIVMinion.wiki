@@ -23,7 +23,9 @@ end
 ### Inventory Filters
 <dl>
   <dt>type=INVENTORYTYPE</dt>
-  <dd>Returns all items with the type <a href="Enumerations#inventorytype">INVENTORYTYPE</a>.</dd>
+  <dd>Returns all items with the type <a href="Enumerations#inventorytype">INVENTORYTYPE</a>.</br>
+Can do multiple types by separating them with a ";".</dd>
+  <dd>Inventory("type=1;2;45678;banana") <a href="http://www.mmominion.com/Thread-Inventory-API-Question">forum post</a></dd>
 
   <dt>itemid=number</dt>
   <dd>Returns items with the given id.</dd>
