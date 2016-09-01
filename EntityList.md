@@ -14,7 +14,7 @@ if ( el ) then
    while (i~=nil and e~=nil) do
       -- the 'd' command is a global command for printing out information into the console
       d("EntityID: ".. tostring(i).. " Entity : "..tostring(e))  
-      local i,e = next(el,i)  
+      i,e = next(el,i)  
    end  
 end
 ```
