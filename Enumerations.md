@@ -30,12 +30,12 @@ PET2 = 16,
 #### CHARACTERTYPE
 ```lua
 NPC = 0,
-Enemy (Body Part) = 1,
-Pet = 2,
-Companion (Chocobo) = 3,
-Player = 4,
-Enemy = 5,
-Trust NPC = 9,
+ENEMY = 1, -- BODY PART
+PET = 2,
+COMPANION = 3, -- CHOCOBO
+PLAYER = 4,
+ENEMY = 5,
+TRUSTNPC = 9,
 ```
 
 #### ENTITYTYPE
