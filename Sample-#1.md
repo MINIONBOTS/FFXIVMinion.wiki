@@ -1,4 +1,4 @@
-After this little tutorial you should be ablte to understand how to use lua with FFXIVMinion. This code will create a new Window with a start/stop button and a field that holds the current player hp when he is alive. 
+After this little tutorial you should be able to understand how to use lua with FFXIVMinion. This code will create a new Window with a start/stop button and a field that holds the current player hp when he is alive. 
 
 1. Create a new Folder & Files for your new LUA module
   - Inside the Folder from where you start GW2Minion, you have a Folder named "Lua". 
