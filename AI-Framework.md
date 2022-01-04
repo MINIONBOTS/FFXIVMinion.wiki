@@ -1,4 +1,4 @@
-###Goal Driven Behavior
+### Goal Driven Behavior
 The basic premise of the AI framework is that it operates by scheduling a series of tasks designed to accomplish a goal. Goals are accomplished by tasks, which are essentially modular mini-states which use completion/fail checks to determine when the task should be de-queued and control returned to the previous task. Each task is able to have one active subtask; when a task has a subtask, it passes control to it's subtask rather than check it's own cne list. Using this natural recursion, it is possible to start at a large scale task (GrindMobs) and drill down through several subtasks (KillTarget->MoveToTarget->ClassCombatRoutine). Using the natural stack-based recursion of the subtask pointers, once a task is complete control passes back to the parent task, leading to some very nice side effect:
 
 - **Implicit state changes:** If we consider the tasks as mini states, then with subtask recursion there is no need to use explicit state changes such as are seen in the GW2 system. Control will naturally pass back to the parent task which can then choose another task to queue. In the previous example, if the mob moves away from the Player during the ClassCombatRoutine, the fail() check can be thrown which will then return control back to the MoveToTarget task which can then move the Player back into combat range and add the ClassCombatRoutine subtask again. 
@@ -9,7 +9,7 @@ Aside from these benefits, the other major benefit of the goal driven system is 
 
 The downside of this system is that it is more complex to understand and write basic functionality like grinding for. This is the penalty we pay for utilizing modularity to provide flexibility for more custom functionality. We have attempted to use as much inheritance and OO as possible to hide most of the boiler plate code in order to make understanding and writing new tasks easier.
 
-###Lua OO
+### Lua OO
 LUA's pseudo object oriented progamming works by assigning metatables from one table to another and is accomplished in the framework via two mechanisms
 
 **inheritsFrom**
@@ -40,7 +40,7 @@ The ":" is used to pass an implicit "self" pointer to the function when it is ca
 ```
 Since the "." notation is used, the self pointer does not exist. You should always use ":" when the function will reference instance object in any way. On the same note, when dealing with a non static class (which tasks/queues/etc are) you should use the "self" pointer to refer to the table values when necessary rather than the class name (ffxiv_combat_lancer, for example). If you use the class name, you will be accessing the variables of the static table rather than the instance.
 
-###Data Structures
+### Data Structures
 **ml_task_hub**  
 The task hub is the controller for the framework. It's main job is to find the highest priority queue (of which 3 exist) that contains a currently active task and pass the update pulse to it. It's also responsible for adding new tasks to queues and promoting queued tasks from pending to active. It contains convenience functions for returning the current queue/task which are used by the tasks/cnes to get state information since the tasks/cnes have no information linking them to their "owner" object and thus must use this mechanism to get data such as targetid, position, etc.
 
@@ -51,7 +51,7 @@ The task queue(s) contain a rootTask and pendingTask and are responsible for pas
 The task is the most complex object in the framework and represents the core behavior module. It contains data members and functions for determining the current state of the task, querying the game state, and making decisions that queue player actions. It accomplishes this via the Update(), Process(), and ProcessOverWatch() functions which will be discussed in detail below. It also defines oo-convenience functions to remove boilerplate code from the inherited tasks, such as code to add the complete/fail elements to the lists, add and delete subtasks, etc. Any new function or data member which would apply to all tasks should go here so that it can be inherited properly.
 The ml_task object contains two lists of elements, process_elements and overwatch_elements. These lists contain the set of cne objects which will be evaluated each time the Process() and ProcessOverWatch() functions for the task are called. This mechanism allows each task to be used like a mini-state.
 
-###Important Functions
+### Important Functions
 **Update()**  
 The Update() function is responsible for passing each pulse to the lowest level current task via the subtask mechanism and calling it's ProcessOverWatch() and Process() functions.  
 ```lua
