@@ -35,21 +35,30 @@ PET = 2,
 COMPANION = 3, -- CHOCOBO
 PLAYER = 4,
 ENEMY = 5,
+????? = 6,
+????? = 7,
+????? = 8,
 TRUSTNPC = 9,
 ```
 
 #### ENTITYTYPE
 ```lua
-PC = 1,
-BATTLENPC = 2,
-EVENTNPC = 3,
-AETHERYTE = 5,
-RESOURCENODE = 6,
-EVENTOBJECT = 7,
-MOUNT = 8,
-MINIPET = 9,
-RETAINER = 10,
-HOUSINGOBJECT = 12
+None = 0,
+Player = 1,
+BattleNpc = 2,
+EventNpc = 3,
+Treasure = 4,
+Aetheryte = 5,
+Gathering Point = 6,
+EventObj = 7,
+Mount = 8,
+Companion = 9, -- MiniPet
+Retainer = 10,
+Area = 11,
+Housing = 12,
+Cutscene = 13,
+CardStand = 14,
+Ornament = 15,
 ```
 
 #### FATESTATE
