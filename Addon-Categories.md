@@ -33,8 +33,6 @@ Library
 Market Board
 Minions
 Mounts
-PvE
-PvP
 Quests
 Raids
 Relics
