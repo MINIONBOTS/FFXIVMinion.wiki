@@ -1,40 +1,39 @@
 Add at least one category to each of your addons. Try to use a general category name and don't misspell them.
 Categories like:
-Advanced Combat Routine
-Quests
-PvP
-Huntlogs
-Crafting
-Gathering
-Dungeons
-Raids
-Fishing
-Housing
-Mounts
-Glamour
-Relics
-Treasure Maps
-FATEs
-Gold Saucer
-Beast Tribes
-Gardening
-Trials
-Retainers
-Squadron
-Deep Dungeons
-Eureka
-Bozja
-Sightseeing Log
-Levequests
-Ventures
-Minions
-Achievements
-Free Company
-Grand Company
-Market Board
-PvE
-PvE Events
-Challenge Log
+Advanced Combat Routine, 
+Quests,
+PvP,
+Huntlogs,
+Crafting,
+Gathering,
+Dungeons,
+Raids,
+Fishing,
+Housing,
+Mounts,
+Glamour,
+Relics,
+Treasure Maps,
+FATEs,
+Gold Saucer,
+Beast Tribes,
+Gardening,
+Trials,
+Retainers,
+Squadron,
+Deep Dungeons,
+Eureka,
+Bozja,
+Sightseeing Log,
+Levequests,
+Ventures,
+Minions,
+Achievements,
+Free Company,
+Grand Company,
+Market Board,
+PvE,
+Challenge Log,
 Frontlines
 
 
