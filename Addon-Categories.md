@@ -323,7 +323,7 @@ Ventures
 |TeleportCommand | mistahmikey | 2D5648AC-14B9-11EE-8BAD-0242AC140005|Transportation, Utility
 |Text Command Helper | mistahmikey | B8B989A1-3096-11EE-8BAD-0242AC140005|Utility
 |A Golden Opportunity Helper | mistahmikey | A6188260-DAD4-11EE-BE12-0242AC14000B|Duties, Utility
-|AetheryteHelper | mushroom | 13DD210A-00FD-11ED-BAE0-52540012300A|
+|AetheryteHelper | mushroom | 13DD210A-00FD-11ED-BAE0-52540012300A|Utility (doesn't really fit here)
 |MouseOverAbilityPro | mushroom | 1FE60EAE-00FD-11ED-BAE0-52540012300A|Utility
 |GATEAssister | mushroom | FAA3E7B5-09A5-11ED-BAE0-52540012300A|Gold Saucer
 |Get Hoarder | mushroom | F04B26C3-1EFD-11ED-BFAC-52540012300A|Utility
@@ -331,24 +331,24 @@ Ventures
 |Dalamuding | mushroom | B41AEA66-461B-11ED-BFAC-52540012300A|Utility
 |XHB Simulator | mushroom | 755D0F7A-550E-11ED-BFAC-52540012300A|Utility
 |Island Builders | mushroom | F6083C76-822B-11ED-9DB6-52540012300A|Island Sanctuary
-|TTOpen Tournament | mushroom | 494F5276-B428-11ED-9DB6-52540012300A|
-|Bozjan resistance | mushroom | 8915E547-E032-11ED-8BAD-0242AC140005|
-|Spell Book | mushroom | F74D8392-23AD-11EE-8BAD-0242AC140005|
+|TTOpen Tournament | mushroom | 494F5276-B428-11ED-9DB6-52540012300A|Gold Saucer
+|Bozjan resistance | mushroom | 8915E547-E032-11ED-8BAD-0242AC140005|Bozja
+|Spell Book | mushroom | F74D8392-23AD-11EE-8BAD-0242AC140005|Utility
 |EZ EMahjong | mushroom | 7E68164B-48B5-11EE-8BAD-0242AC140005|Deep Dungeons
 |TextEraser | mushroom | 5126BDAC-90EB-11EE-BE12-0242AC14000B|Utility
 |CompanyAction | mushroom | FB538772-9A5A-11EE-BE12-0242AC14000B|Grand Company, Utility
 |MenuBar | mushroom | 808E943C-9C3A-11EE-BE12-0242AC14000B|Utility
-|GambitCore | mushroom | A6AF3B08-D15D-11EE-BE12-0242AC14000B|
-|LoVM | mushroom | CE5FA5A7-27D0-11EF-BE12-0242AC14000B|
+|GambitCore | mushroom | A6AF3B08-D15D-11EE-BE12-0242AC14000B|???
+|LoVM | mushroom | CE5FA5A7-27D0-11EF-BE12-0242AC14000B|Gold Saucer
 |NilsReactionCore | nil | 317327B8-7E1E-11EA-B871-52540012300A|
 |NoriLib | Nori | EC6DC13F-542F-11EC-A6B1-52540012300A|
-|NoriPvPCore | Nori | 00B05BEC-5430-11EC-A6B1-52540012300A|
-|NoriPvPLeader | Nori | 0F3915A5-5430-11EC-A6B1-52540012300A|
+|NoriPvPCore | Nori | 00B05BEC-5430-11EC-A6B1-52540012300A|PVP
+|NoriPvPLeader | Nori | 0F3915A5-5430-11EC-A6B1-52540012300A|PVP
 |NoriHelper | Nori | D27C6E36-8E7A-11EC-A4F1-52540012300A|
 |cherryCore | Onslaught | C37EB30E-E81E-11EE-BE12-0242AC14000B|
 |cherryTelegram | Onslaught | E1F7E2AE-E81E-11EE-BE12-0242AC14000B|
-|TensorCore | Rikudou | 9EA6C9F3-CC7F-11E9-8DE4-52540012300A|
-|TensorBinds | Rikudou | 0C158690-F57A-11E9-8DE4-52540012300A|
+|TensorCore | Rikudou | 9EA6C9F3-CC7F-11E9-8DE4-52540012300A|Utility (ACR, PVE, Duties)
+|TensorBinds | Rikudou | 0C158690-F57A-11E9-8DE4-52540012300A|Utility
 |TensorReactions | Rikudou | 1DC66DE7-3912-11EA-A345-52540012300A|Duties, Utility
 |Argus | Rikudou | 42DFADA8-3DBF-11EA-A345-52540012300A|Utility
 |TensorDrift | Rikudou | D6C9D355-5EB4-11EA-B871-52540012300A|ACR, Utility
@@ -379,14 +379,14 @@ Ventures
 |TensorWeeb3 - Upgrade | Rikudou | 66345108-4854-11EF-B521-0242AC14000A|ACR, PVE
 |L2KDF | rinnzakkar | C0D27656-0189-11EC-BF7D-52540012300A|
 |RinnLib | rinnzakkar | 8646F952-0181-11EC-BF7D-52540012300A|
-|60-70 Stormblood Gathering | sebbs | 8962C195-75F8-4102-9A70-7134215D9D47|
-|60-70 Stormblood Class Quests | sebbs | E8CC4C08-709A-4E2E-A7B0-822286CABC03|
+|60-70 Stormblood Gathering | sebbs | 8962C195-75F8-4102-9A70-7134215D9D47|Gathering
+|60-70 Stormblood Class Quests | sebbs | E8CC4C08-709A-4E2E-A7B0-822286CABC03|Questing
 |Taskmanager | sebbs | 63A5555A-AB39-11E8-99CD-ABC400123001|
-|1-80 All Class Quest | sebbs | AAA64CAC-6354-1AE5-BA7F-3B2A2AEC0AC3|
-|70-80 All Class Quest | sebbs | BBB64CAC-F354-11E5-BA7F-5B2A2AECC765|
-|SebbsLib | sebbs | 874875D4-0487-11EA-8DE4-52540012300A|
-|Endwalker Class Pack | sebbs | AD656DD3-5BF0-11EC-A491-52540012300A|
-|Dawntrail Class Pack | sebbs | 0133C3F3-41C1-11EF-B521-0242AC14000A|
+|1-80 All Class Quest | sebbs | AAA64CAC-6354-1AE5-BA7F-3B2A2AEC0AC3|Questing
+|70-80 All Class Quest | sebbs | BBB64CAC-F354-11E5-BA7F-5B2A2AECC765|Questing
+|SebbsLib | sebbs | 874875D4-0487-11EA-8DE4-52540012300A|Utility (ACR, PVP, Crafting, Gathering, Questing)
+|Endwalker Class Pack | sebbs | AD656DD3-5BF0-11EC-A491-52540012300A|Questing
+|Dawntrail Class Pack | sebbs | 0133C3F3-41C1-11EF-B521-0242AC14000A|Questing
 |TF RPR Reactions | wheea | 274BC12F-D1DF-11EC-BAE0-52540012300A|
 |WxlfeeCore | Wxlfee | 77CE85F1-E859-11EE-BE12-0242AC14000B|Utility, ACR
 |SallyDRK | xSalice | 19F7871C-6905-11EA-B871-52540012300A|Advanced Combat Routine, PvE
