@@ -4,7 +4,7 @@ Tags/Categories like:
 
 Library, Advanced Combat Routine, Madao Combat Routine, PvE, PvP, Achievements, Beast Tribes, Blue Mage, Bozja, Challenge Log, Combat, Company Workshop, Crafting, Deep Dungeons, Dungeons, Duties, Eureka, FATEs, Fishing, Free Company, Frontlines, Gardening, Gathering, Glamour, Gold Saucer, Grand Company, Housing, Hunts, Huntlogs, Inventory, Island Sanctuary, Levequests, Market Board, Minions, Misc Content, Mounts, Quests, Raids, Relics, Retainers, Sightseeing Log, Squadron, Transportation, Treasure Maps, Trials, Utility, Ventures
 
-** Small edit: ACRs should not be put into the Raids category, you start to step on toes on what ACR is raid worthy or not **
+** Small edit: ACRs should not be put into the Raids category, you start to step on toes on what ACR is raid worthy or not, and what are we realistically going to do to measure an ACR if it's raid worthy or not, send parses to Powder/Fx? Yea right. Just keep them out of the Raid category please. **
 
 | Name  | Owner      | Id             |Categories / Tags                   | 
 | ------ | ---------------- | -------------------------- |----------------------------------------------------- |
