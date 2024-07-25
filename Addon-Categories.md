@@ -3,7 +3,8 @@ Add at least one category to each of your addons. Try to use a general category 
 Tags/Categories like:
 ```
 Achievements
-Advanced Combat Routine
+Advanced Combat Routine (PVE/PVP)
+Madao Combat Routine (PVE/PVP)
 Beast Tribes
 Bozja
 Challenge Log
