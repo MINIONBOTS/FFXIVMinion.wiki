@@ -136,9 +136,9 @@ Library, Advanced Combat Routine, Madao Combat Routine, PvE, PvP, Achievements, 
 |HoldogCore | holdog | 2FCF24F0-7C28-11EC-A4F1-52540012300A|Library
 |Chatter | HusbandoMax | 8FF4643A-2B39-25E1-55CD-794200244CCC|Utility
 |Commendations | HusbandoMax | F9210A87-B1B5-4155-B2C9-6C4C62860540|Misc Content
-|Deep Dungeon Pack 1 | HusbandoMax | A50AC4F6-26EF-11EE-8BAD-0242AC140005|Deep Dungeons, Dungeons, Duties
-|Deep Dungeon Pack 2 | HusbandoMax | B6B592CC-26EF-11EE-8BAD-0242AC140005|Deep Dungeons, Dungeons, Duties
-|DeepDungeon | HusbandoMax | AAADABF5-BB36-11E8-BB55-265400123ADC|Deep Dungeons, Dungeons, Duties
+|Deep Dungeon Pack 1 | HusbandoMax | A50AC4F6-26EF-11EE-8BAD-0242AC140005|Deep Dungeons
+|Deep Dungeon Pack 2 | HusbandoMax | B6B592CC-26EF-11EE-8BAD-0242AC140005|Deep Dungeons
+|DeepDungeon | HusbandoMax | AAADABF5-BB36-11E8-BB55-265400123ADC|Deep Dungeons
 |Dungeon Master ARR Pack 1 | HusbandoMax | 7C113630-C17A-11EC-BAE0-52540012300A|Duties
 |Dungeon Master ARR Pack 2 | HusbandoMax | 2DD6AD0E-51DC-11ED-BFAC-52540012300A|Duties
 |Dungeon Master DT Pack 1 | HusbandoMax | F59A7638-3851-11EF-BE12-0242AC14000B|Duties
@@ -161,8 +161,8 @@ Library, Advanced Combat Routine, Madao Combat Routine, PvE, PvP, Achievements, 
 |Fates | HusbandoMax | 06A8C4EB-51E1-11ED-BFAC-52540012300A|FATEs
 |Gardening | HusbandoMax | 57EA115B-6B24-4228-8560-80E28A964068|Gardening, Housing
 |GoldSaucer | HusbandoMax | 6270AD62-1CAE-11E8-A884-52540012300A|Gold Saucer
-|Husbandos Toolbox | HusbandoMax | 8D7F323D-2E87-4A48-8BE5-053C8EA42CFF|Library, Advanced Combat Routine, PvE, PvP, Duties, Housing, Misc Content, Utility
-|Husbandos Toolbox Plus | HusbandoMax | 57EA115B-6B24-4228-8560-80E28A964069|Library, Advanced Combat Routine, PvE, PvP, Duties, Housing, Misc Content
+|Husbandos Toolbox | HusbandoMax | 8D7F323D-2E87-4A48-8BE5-053C8EA42CFF|Library, Advanced Combat Routine, PvE, PvP, Deep Dungeons, Duties, Eureka, FATEs, Fishing, Gardening, Gathering, Gold Saucer, Housing, Island Sanctuary, Misc Content, Utility
+|Husbandos Toolbox Plus | HusbandoMax | 57EA115B-6B24-4228-8560-80E28A964069|Library, Advanced Combat Routine, PvE, PvP, Deep Dungeons, Duties, Eureka, FATEs, Fishing, Gardening, Gathering, Gold Saucer, Housing, Island Sanctuary, Misc Content, Utility
 |Island Sanctuary | HusbandoMax | 843A1106-25CA-11ED-BFAC-52540012300A|Island Sanctuary
 |Looting | HusbandoMax | 56C60B3C-DEA6-4182-8D23-A2DDB9866AD2|Misc Content
 |Ocean Fishing | HusbandoMax | F76D17E7-0CA5-11EC-BF7D-52540012300A|Fishing, Gathering
@@ -396,3 +396,60 @@ Library, Advanced Combat Routine, Madao Combat Routine, PvE, PvP, Achievements, 
 |SallyWHM DT | xSalice | 40838ABA-3470-11EF-BE12-0242AC14000B|Advanced Combat Routine, PvE
 |AdvancedPVPSkill2 | Yukimura | CAF2AD94-95B5-11ED-9DB6-52540012300A|PvP
 |YukimuraCore | Yukimura | 4E89296E-E18A-11EC-BAE0-52540012300A|Library, PvP
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
