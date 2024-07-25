@@ -158,7 +158,7 @@ Library, Advanced Combat Routine, Madao Combat Routine, PvE, PvP, Achievements, 
 |EurekaPagos | HusbandoMax | B48DABF4-BB36-11E8-BB55-52540012300A|Eureka
 |EurekaPyros | HusbandoMax | B48DABF5-BB36-11E8-BB55-52540012300B|Eureka
 |Exchange | HusbandoMax | F3C1BA67-9F22-11EA-AAD1-52540012300A|
-|Fates | HusbandoMax | 06A8C4EB-51E1-11ED-BFAC-52540012300A|
+|Fates | HusbandoMax | 06A8C4EB-51E1-11ED-BFAC-52540012300A|FATEs
 |Gardening | HusbandoMax | 57EA115B-6B24-4228-8560-80E28A964068|Gardening, Housing
 |GoldSaucer | HusbandoMax | 6270AD62-1CAE-11E8-A884-52540012300A|Gold Saucer
 |Husbandos Toolbox | HusbandoMax | 8D7F323D-2E87-4A48-8BE5-053C8EA42CFF|Library, Advanced Combat Routine, PvE, PvP, Duties, Housing, Misc Content, Utility
@@ -246,7 +246,7 @@ Library, Advanced Combat Routine, Madao Combat Routine, PvE, PvP, Achievements, 
 |MadaoCraft | Madao Mod | 75EE8368-60AF-4BA9-B49C-E28F1459EE25|
 |MadaoCraftLeveler | Madao Mod | 1EC7CCCC-D108-4CAD-970F-8175F12D920E|
 |MadaoCurrency | Madao Mod | 092DF0E0-784F-11EC-A4F1-52540012300A|
-|Madaofate | Madao Mod | CBF6843A-19D2-48CC-BE43-18F6E1FF63CC|
+|Madaofate | Madao Mod | CBF6843A-19D2-48CC-BE43-18F6E1FF63CC|FATEs
 |MadaoFC | Madao Mod | 6A6D20DA-1759-11EE-8BAD-0242AC140005|Free Company
 |MadaoFisher | Madao Mod | 696D140E-5FEC-11EB-BD6B-52540012300A|Fishing
 |MadaoGarden | Madao Mod | BB085D0A-9976-11EC-A5AB-52540012300A|Gardening, Housing
@@ -396,60 +396,3 @@ Library, Advanced Combat Routine, Madao Combat Routine, PvE, PvP, Achievements, 
 |SallyWHM DT | xSalice | 40838ABA-3470-11EF-BE12-0242AC14000B|Advanced Combat Routine, PvE
 |AdvancedPVPSkill2 | Yukimura | CAF2AD94-95B5-11ED-9DB6-52540012300A|PvP
 |YukimuraCore | Yukimura | 4E89296E-E18A-11EC-BAE0-52540012300A|Library, PvP
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
