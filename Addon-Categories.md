@@ -68,7 +68,7 @@ Ventures
 |ForagerX3 | Ace | 3383C88F-3842-11EF-BE12-0242AC14000B|Crafting, Gathering
 |ChampionDancer | Anyone | 62370EE7-80A9-11EB-B02D-52540012300A|ACR, PvP
 |Profiler | Anyone | 41653DFC-D0CE-11EA-AAD1-52540012300A|Utility
-|AnyoneCore | Anyone | AF84B346-2D67-11EB-BD6B-52540012300A|Utility (ACR, PvE, Duties)
+|AnyoneCore | Anyone | AF84B346-2D67-11EB-BD6B-52540012300A|Library (ACR, PvE, Duties, Utility)
 |ChampionGunbreaker | Anyone | 72D77E5E-8575-11EB-B02D-52540012300A|ACR, PvP
 |ChampionDragoon | Anyone | 7CFC8BF5-8575-11EB-B02D-52540012300A|ACR, PvP
 |ChampionSamurai | Anyone | D8BCE088-9067-11EB-B02D-52540012300A|ACR, PvP
@@ -96,10 +96,10 @@ Ventures
 |ChampionPCT | Anyone | 2386183B-3914-11EF-BE12-0242AC14000B|ACR, PvP
 |AutoTrades | Arthur Keramon | 719A5CF1-AD49-11EA-AAD1-52540012300A|Utility
 |Delubrum Reginae | Arthur Keramon | B047BA6F-229F-11EC-A6B1-52540012300A|Bozja
-|ArthurLib | Arthur Keramon | 13DC94C3-9496-11EC-A4F1-52540012300A|Utility (???)
+|ArthurLib | Arthur Keramon | 13DC94C3-9496-11EC-A4F1-52540012300A|Library (???)
 |ArthurPoetics | Arthur Keramon | D4103EFC-B261-11EC-A5AB-52540012300A|Utility (doesn't really fit)
 |Company Workshop - Submarine | brocklesnar | 32042D14-27E8-4CA6-9F3A-FEB84FFC74D7|Company Workshop
-|CypherCore | Cypher | 114CA234-6E2F-11EC-A4F1-52540012300A|Utility (MCR, PvE)
+|CypherCore | Cypher | 114CA234-6E2F-11EC-A4F1-52540012300A|Library (MCR, PvE)
 |MCR_Cypher_RDM PVP | Cypher | B5B61522-4FBC-11ED-BFAC-52540012300A|MCR, PvP
 |MCR_Cypher_BRD PVP | Cypher | E1D35652-5390-11ED-BFAC-52540012300A|MCR, PvP
 |MCR_Cypher_MCH PVP | Cypher | F3B51830-5390-11ED-BFAC-52540012300A|MCR, PvP
@@ -126,12 +126,12 @@ Ventures
 |AI Chat | Cypher | 21F765FD-2183-11EF-BE12-0242AC14000B|Utility
 |DenvoCore | Denvo | B957FBFA-64C6-11ED-BFAC-52540012300A|Utility
 |ExmachinasAutoMvp | Exmachinas | 7462F02A-C386-11EB-B02D-52540012300A|Utility, Commendations
-|ExmachinasLib | Exmachinas | F771641F-CCEF-11EB-B02D-52540012300A|
-|ScammersList | Exmachinas | 0B8AACB8-CCF0-11EB-B02D-52540012300A|
-|ExmachinasGrandCompany | Exmachinas | CB4457E2-E650-11EB-BF7D-52540012300A|
-|Exmachinas_Rabbit_Ice_Fire | Exmachinas | 0580968E-05B7-11EC-BF7D-52540012300A|
-|BlueMagicLeving | Exmachinas | 7C8BD595-1D3E-11EC-A6B1-52540012300A|
-|ExmachinasHelper | Exmachinas | 8C212F4B-2810-11EC-A6B1-52540012300A|
+|ExmachinasLib | Exmachinas | F771641F-CCEF-11EB-B02D-52540012300A|Library (ACR, Beast Tribes, Eureka, Grand Company, Retainers, Utility)
+|ScammersList | Exmachinas | 0B8AACB8-CCF0-11EB-B02D-52540012300A|Utility
+|ExmachinasGrandCompany | Exmachinas | CB4457E2-E650-11EB-BF7D-52540012300A|Grand Company
+|Exmachinas_Rabbit_Ice_Fire | Exmachinas | 0580968E-05B7-11EC-BF7D-52540012300A|Eureka
+|BlueMagicLeving | Exmachinas | 7C8BD595-1D3E-11EC-A6B1-52540012300A|BLU, Utility
+|ExmachinasHelper | Exmachinas | 8C212F4B-2810-11EC-A6B1-52540012300A|Utility
 |ExmachinasRetainer | Exmachinas | B0A55C1F-92FF-11EC-A4F1-52540012300A|
 |Discard | Exmachinas | 637721EA-B18A-11EC-A5AB-52540012300A|
 |Desynthesis | Exmachinas | 174E42BB-B3E5-11EC-A5AB-52540012300A|
@@ -263,10 +263,10 @@ Ventures
 |MadaoCurrency | Madao Mod | 092DF0E0-784F-11EC-A4F1-52540012300A|
 |MadaoSpear | Madao Mod | 194F6578-784F-11EC-A4F1-52540012300A|
 |MadaoGarden | Madao Mod | BB085D0A-9976-11EC-A5AB-52540012300A|Housing, Gardening
-|MCR_Cypher_BLU_DPS | Madao Mod | C60ED967-1C6D-11ED-BAE0-52540012300A|MCR, PvE
+|MCR_Cypher_BLU_DPS | Madao Mod | C60ED967-1C6D-11ED-BAE0-52540012300A|MCR, PvE, BLU
 |Ms Sanctuary | Madao Mod | 97FCDB14-276D-11ED-BFAC-52540012300A|Island Sanctuary
-|MCR_Cypher_BLU_HEAL | Madao Mod | A9EF1D5E-29F7-11ED-BFAC-52540012300A|MCR, PvE
-|MCR_Cypher_BLU_TANK | Madao Mod | 3981B2E6-425E-11ED-BFAC-52540012300A|MCR, PvE
+|MCR_Cypher_BLU_HEAL | Madao Mod | A9EF1D5E-29F7-11ED-BFAC-52540012300A|MCR, PvE, BLU
+|MCR_Cypher_BLU_TANK | Madao Mod | 3981B2E6-425E-11ED-BFAC-52540012300A|MCR, PvE, BLU
 |MadaoFC | Madao Mod | 6A6D20DA-1759-11EE-8BAD-0242AC140005|
 |MadaoSkySteel | Madao Mod | 46BAF5BA-D231-11EE-BE12-0242AC14000B|
 |MadaoSplendorous | Madao Mod | 5F18158D-D231-11EE-BE12-0242AC14000B|
@@ -333,7 +333,7 @@ Ventures
 |Island Builders | mushroom | F6083C76-822B-11ED-9DB6-52540012300A|Island Sanctuary
 |TTOpen Tournament | mushroom | 494F5276-B428-11ED-9DB6-52540012300A|Gold Saucer
 |Bozjan resistance | mushroom | 8915E547-E032-11ED-8BAD-0242AC140005|Bozja
-|Spell Book | mushroom | F74D8392-23AD-11EE-8BAD-0242AC140005|Utility
+|Spell Book | mushroom | F74D8392-23AD-11EE-8BAD-0242AC140005|BLU, Utility
 |EZ EMahjong | mushroom | 7E68164B-48B5-11EE-8BAD-0242AC140005|Deep Dungeons
 |TextEraser | mushroom | 5126BDAC-90EB-11EE-BE12-0242AC14000B|Utility
 |CompanyAction | mushroom | FB538772-9A5A-11EE-BE12-0242AC14000B|Grand Company, Utility
@@ -388,7 +388,7 @@ Ventures
 |Endwalker Class Pack | sebbs | AD656DD3-5BF0-11EC-A491-52540012300A|Questing
 |Dawntrail Class Pack | sebbs | 0133C3F3-41C1-11EF-B521-0242AC14000A|Questing
 |TF RPR Reactions | wheea | 274BC12F-D1DF-11EC-BAE0-52540012300A|
-|WxlfeeCore | Wxlfee | 77CE85F1-E859-11EE-BE12-0242AC14000B|Utility, ACR
+|WxlfeeCore | Wxlfee | 77CE85F1-E859-11EE-BE12-0242AC14000B|Library (ACR, Utility)
 |SallyDRK | xSalice | 19F7871C-6905-11EA-B871-52540012300A|ACR, PvE
 |SallyLib | xSalice | EC2A2F22-2ADB-11EA-A345-52540012300A|Library
 |SallyRdm | xSalice | 1083BCAE-2ADC-11EA-A345-52540012300A|ACR, PvE
@@ -437,5 +437,5 @@ Ventures
 |SallyTanks DT | xSalice | 24ABC37E-3470-11EF-BE12-0242AC14000B|ACR, PvE
 |SallyWAR DT | xSalice | 34731EC3-3470-11EF-BE12-0242AC14000B|ACR, PvE
 |SallyWHM DT | xSalice | 40838ABA-3470-11EF-BE12-0242AC14000B|ACR, PvE
-|YukimuraCore | Yukimura | 4E89296E-E18A-11EC-BAE0-52540012300A|
+|YukimuraCore | Yukimura | 4E89296E-E18A-11EC-BAE0-52540012300A|Library (PvP)
 |AdvancedPVPSkill2 | Yukimura | CAF2AD94-95B5-11ED-9DB6-52540012300A|PvP
