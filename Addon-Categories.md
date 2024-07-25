@@ -205,7 +205,7 @@ Utility
 |Dungeon Master StB Pack 2 | HusbandoMax | A5021078-7E1E-11EE-8BAD-0242AC140005|
 |Dungeon Master DT Pack 1 | HusbandoMax | F59A7638-3851-11EF-BE12-0242AC14000B|
 |JadkayCore | Jadkay | C1ACA93D-7069-11EC-A4F1-52540012300A|
-|Moogle Telegraphs | Kali | 10CA27DB-76AF-11EC-A4F1-52540012300A|
+|Moogle Telegraphs | Kali | 10CA27DB-76AF-11EC-A4F1-52540012300A|Utility
 |KitanoiFuncs | kitanoi | 1AF76B61-B542-11EA-AAD1-52540012300A|Utility
 |KitanoiInventoryManagement | kitanoi | 5220445D-BD1B-11EA-AAD1-52540012300A|Utility
 |KitanoiPartyFollow | kitanoi | 1E122E01-11E0-11EB-A373-52540012300A|Multiboxing
