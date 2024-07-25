@@ -2,50 +2,7 @@ Add at least one category to each of your addons. Try to use a general category 
 
 Tags/Categories like:
 ```
-Advanced Combat Routine (ACR)
-Madao Combat Routine (MCR)
-PvE
-PvP
-Achievements
-Beast Tribes
-Blue Mage (BLU)
-Bozja
-Challenge Log
-Company Workshop
-Crafting
-Deep Dungeons
-Dungeons
-Duties
-Eureka
-FATEs
-Fishing
-Free Company
-Frontlines
-Gardening
-Gathering
-Glamour
-Gold Saucer
-Grand Company
-Housing
-Huntlogs
-Inventory
-Island Sanctuary
-Levequests
-Library
-Market Board
-Minions
-Mounts
-Quests
-Raids
-Relics
-Retainers
-Sightseeing Log
-Squadron
-Transportation
-Treasure Maps
-Trials
-Utility
-Ventures
+Library, Advanced Combat Routine, Madao Combat Routine, PvE, PvP, Achievements, Beast Tribes, Blue Mage, Bozja, Challenge Log, Combat, Company Workshop, Crafting, Deep Dungeons, Dungeons, Duties, Eureka, FATEs, Fishing, Free Company, Frontlines, Gardening, Gathering, Glamour, Gold Saucer, Grand Company, Housing, Hunts, Huntlogs, Inventory, Island Sanctuary, Levequests, Market Board, Minions, Misc Content, Mounts, Quests, Raids, Relics, Retainers, Sightseeing Log, Squadron, Transportation, Treasure Maps, Trials, Utility, Ventures
 ```
 
 | Name  | Owner      | Id             |Categories / Tags                   | 
