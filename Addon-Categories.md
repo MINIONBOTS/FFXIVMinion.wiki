@@ -4,6 +4,8 @@ Tags/Categories like:
 
 Library, Advanced Combat Routine, Madao Combat Routine, PvE, PvP, Achievements, Beast Tribes, Blue Mage, Bozja, Challenge Log, Combat, Company Workshop, Crafting, Deep Dungeons, Dungeons, Duties, Eureka, FATEs, Fishing, Free Company, Frontlines, Gardening, Gathering, Glamour, Gold Saucer, Grand Company, Housing, Hunts, Huntlogs, Inventory, Island Sanctuary, Levequests, Market Board, Minions, Misc Content, Mounts, Quests, Raids, Relics, Retainers, Sightseeing Log, Squadron, Transportation, Treasure Maps, Trials, Utility, Ventures
 
+** Small edit: ACRs should not be put into the Raids category, you start to step on toes on what ACR is raid worthy or not **
+
 | Name  | Owner      | Id             |Categories / Tags                   | 
 | ------ | ---------------- | -------------------------- |----------------------------------------------------- |
 |ACRPack Dawntrail | Ace | 9FC220BC-3D61-11EF-B521-0242AC14000A|Library, Advanced Combat Routine, Crafting, Gathering
