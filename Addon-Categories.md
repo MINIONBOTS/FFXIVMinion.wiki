@@ -184,7 +184,7 @@ Ventures
 |Husbandos Toolbox | HusbandoMax | 8D7F323D-2E87-4A48-8BE5-053C8EA42CFF|
 |Commendations | HusbandoMax | F9210A87-B1B5-4155-B2C9-6C4C62860540|
 |PVP-Astragalos | HusbandoMax | 5D1F1295-0C18-42A4-ADF9-490C6222796D|
-|GoldSaucer | HusbandoMax | 6270AD62-1CAE-11E8-A884-52540012300A|
+|GoldSaucer | HusbandoMax | 6270AD62-1CAE-11E8-A884-52540012300A|Gold Saucer
 |Eureka | HusbandoMax | 516A0396-A5DD-45F9-BF62-3F6A1E7501F4|
 |EurekaPagos | HusbandoMax | B48DABF4-BB36-11E8-BB55-52540012300A|
 |EurekaPyros | HusbandoMax | B48DABF5-BB36-11E8-BB55-52540012300B|
@@ -207,8 +207,8 @@ Ventures
 |Dungeon Master HW Pack 2 | HusbandoMax | 9A1869E6-95A9-11ED-9DB6-52540012300A|Duties
 |Dungeon Master StB Pack 1 | HusbandoMax | 39A0F6C3-02AE-11EE-8BAD-0242AC140005|Duties
 |Dungeon Master Variant Pack 2 | HusbandoMax | 062B04A5-26CB-11EE-8BAD-0242AC140005|Duties
-|Deep Dungeon Pack 1 | HusbandoMax | A50AC4F6-26EF-11EE-8BAD-0242AC140005|Duties
-|Deep Dungeon Pack 2 | HusbandoMax | B6B592CC-26EF-11EE-8BAD-0242AC140005|Duties
+|Deep Dungeon Pack 1 | HusbandoMax | A50AC4F6-26EF-11EE-8BAD-0242AC140005|Deep Dungeons, Duties
+|Deep Dungeon Pack 2 | HusbandoMax | B6B592CC-26EF-11EE-8BAD-0242AC140005|Deep Dungeons, Duties
 |Dungeon Master Variant Pack 3 | HusbandoMax | CB87BED6-7BCC-11EE-8BAD-0242AC140005|Duties
 |Dungeon Master StB Pack 2 | HusbandoMax | A5021078-7E1E-11EE-8BAD-0242AC140005|Duties
 |Dungeon Master DT Pack 1 | HusbandoMax | F59A7638-3851-11EF-BE12-0242AC14000B|Duties
@@ -222,14 +222,14 @@ Ventures
 |Kitanois Dungeon Framework Dawntrail | kitanoi | 4CE04917-1D95-11EF-BE12-0242AC14000B|Duties, Dungeons
 |KumimaCore | Kumima | F5B091F6-8661-11EB-B02D-52540012300A|
 |Advanced Fish Skill | Kumima | F151A623-FB3D-11EB-BF7D-52540012300A|Fishing
-|TripleTriadNpc | Kumima | 5D4CC241-4B75-11EC-A6B1-52540012300A|
-|TripleTriadNpc DT | Kumima | BAE399B9-3DC2-11EF-B521-0242AC14000A|
+|TripleTriadNpc | Kumima | 5D4CC241-4B75-11EC-A6B1-52540012300A|Gold Saucer
+|TripleTriadNpc DT | Kumima | BAE399B9-3DC2-11EF-B521-0242AC14000A|Gold Saucer
 |Advanced Fish Skill DT | Kumima | 89DFF58F-3DC3-11EF-B521-0242AC14000A|Fishing
-|Lattys 60-70 Questpack | Latty79 | 7203D8CA-D004-406E-BF29-65527C007665|
-|Lattys 1-70 Questpack | Latty79 | 10097B1D-6848-4E75-8F4D-54A227DCDD66|
-|Lattys 70-80 Questpack | Latty79 | 2759A982-0B0C-80FF-F08D-8F0A2FD89BEA|
-|Lattys 80-90 Questpack | Latty79 | 93EE4763-6188-11EC-A4F1-52540012300A|
-|Lattys 90-100 Questpack | Latty79 | 897ABB64-3DC1-11EF-B521-0242AC14000A|
+|Lattys 60-70 Questpack | Latty79 | 7203D8CA-D004-406E-BF29-65527C007665|Questing
+|Lattys 1-70 Questpack | Latty79 | 10097B1D-6848-4E75-8F4D-54A227DCDD66|Questing
+|Lattys 70-80 Questpack | Latty79 | 2759A982-0B0C-80FF-F08D-8F0A2FD89BEA|Questing
+|Lattys 80-90 Questpack | Latty79 | 93EE4763-6188-11EC-A4F1-52540012300A|Questing
+|Lattys 90-100 Questpack | Latty79 | 897ABB64-3DC1-11EF-B521-0242AC14000A|Questing
 |Healer Reactions Pack | Leta | C7964DF8-F0D5-11EE-BE12-0242AC14000B|
 |MashLib | Madakai | B028AD98-5198-11EB-BD6B-52540012300A|
 |MashMacros | Madakai | 2ED7EA99-5FEC-11EB-BD6B-52540012300A|
@@ -324,20 +324,20 @@ Ventures
 |Text Command Helper | mistahmikey | B8B989A1-3096-11EE-8BAD-0242AC140005|Utility
 |A Golden Opportunity Helper | mistahmikey | A6188260-DAD4-11EE-BE12-0242AC14000B|Duties, Utility
 |AetheryteHelper | mushroom | 13DD210A-00FD-11ED-BAE0-52540012300A|
-|MouseOverAbilityPro | mushroom | 1FE60EAE-00FD-11ED-BAE0-52540012300A|
-|GATEAssister | mushroom | FAA3E7B5-09A5-11ED-BAE0-52540012300A|
-|Get Hoarder | mushroom | F04B26C3-1EFD-11ED-BFAC-52540012300A|
-|CC Analyzer | mushroom | 398460FF-3B0C-11ED-BFAC-52540012300A|
-|Dalamuding | mushroom | B41AEA66-461B-11ED-BFAC-52540012300A|
-|XHB Simulator | mushroom | 755D0F7A-550E-11ED-BFAC-52540012300A|
-|Island Builders | mushroom | F6083C76-822B-11ED-9DB6-52540012300A|
+|MouseOverAbilityPro | mushroom | 1FE60EAE-00FD-11ED-BAE0-52540012300A|Utility
+|GATEAssister | mushroom | FAA3E7B5-09A5-11ED-BAE0-52540012300A|Gold Saucer
+|Get Hoarder | mushroom | F04B26C3-1EFD-11ED-BFAC-52540012300A|Utility
+|CC Analyzer | mushroom | 398460FF-3B0C-11ED-BFAC-52540012300A|Utility
+|Dalamuding | mushroom | B41AEA66-461B-11ED-BFAC-52540012300A|Utility
+|XHB Simulator | mushroom | 755D0F7A-550E-11ED-BFAC-52540012300A|Utility
+|Island Builders | mushroom | F6083C76-822B-11ED-9DB6-52540012300A|Island Sanctuary
 |TTOpen Tournament | mushroom | 494F5276-B428-11ED-9DB6-52540012300A|
 |Bozjan resistance | mushroom | 8915E547-E032-11ED-8BAD-0242AC140005|
 |Spell Book | mushroom | F74D8392-23AD-11EE-8BAD-0242AC140005|
-|EZ EMahjong | mushroom | 7E68164B-48B5-11EE-8BAD-0242AC140005|
-|TextEraser | mushroom | 5126BDAC-90EB-11EE-BE12-0242AC14000B|
-|CompanyAction | mushroom | FB538772-9A5A-11EE-BE12-0242AC14000B|
-|MenuBar | mushroom | 808E943C-9C3A-11EE-BE12-0242AC14000B|
+|EZ EMahjong | mushroom | 7E68164B-48B5-11EE-8BAD-0242AC140005|Deep Dungeons
+|TextEraser | mushroom | 5126BDAC-90EB-11EE-BE12-0242AC14000B|Utility
+|CompanyAction | mushroom | FB538772-9A5A-11EE-BE12-0242AC14000B|Grand Company, Utility
+|MenuBar | mushroom | 808E943C-9C3A-11EE-BE12-0242AC14000B|Utility
 |GambitCore | mushroom | A6AF3B08-D15D-11EE-BE12-0242AC14000B|
 |LoVM | mushroom | CE5FA5A7-27D0-11EF-BE12-0242AC14000B|
 |NilsReactionCore | nil | 317327B8-7E1E-11EA-B871-52540012300A|
