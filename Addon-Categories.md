@@ -196,7 +196,7 @@ Library, Advanced Combat Routine, Madao Combat Routine, PvE, PvP, Achievements, 
 |MashInspect | Madakai | DB53856B-44BB-11EE-8BAD-0242AC140005|Utility
 |MashLib | Madakai | B028AD98-5198-11EB-BD6B-52540012300A|Library
 |MashMacros | Madakai | 2ED7EA99-5FEC-11EB-BD6B-52540012300A|Utility
-|MashToolbox | Madakai | 48980096-933E-11ED-9DB6-52540012300A|Utility
+|MashToolbox | Madakai | 48980096-933E-11ED-9DB6-52540012300A|Retainers, Utility
 |CypherBLM DT | Madao Mod | B461686E-37A2-11EF-BE12-0242AC14000B|Madao Combat Routine, PvE, PvP
 |CypherBLM DT upgrade | Madao Mod | 7AF70226-37A4-11EF-BE12-0242AC14000B|Madao Combat Routine, PvE, PvP
 |CypherBRD DT | Madao Mod | CB41054D-37A2-11EF-BE12-0242AC14000B|Madao Combat Routine, PvE, PvP
@@ -396,60 +396,3 @@ Library, Advanced Combat Routine, Madao Combat Routine, PvE, PvP, Achievements, 
 |SallyWHM DT | xSalice | 40838ABA-3470-11EF-BE12-0242AC14000B|Advanced Combat Routine, PvE
 |AdvancedPVPSkill2 | Yukimura | CAF2AD94-95B5-11ED-9DB6-52540012300A|PvP
 |YukimuraCore | Yukimura | 4E89296E-E18A-11EC-BAE0-52540012300A|Library, PvP
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
