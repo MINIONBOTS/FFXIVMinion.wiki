@@ -177,23 +177,23 @@ Ventures
 |ExmachinasViper | Exmachinas | 13613023-3475-11EF-BE12-0242AC14000B|
 |ExmachinasPictomancer | Exmachinas | 263C338D-3475-11EF-BE12-0242AC14000B|
 |HoldogCore | holdog | 2FCF24F0-7C28-11EC-A4F1-52540012300A| Utility |
-|PVP-Shatter | HusbandoMax | C4F0D328-F797-4DBF-B00B-511C7891E165|
-|Gardening | HusbandoMax | 57EA115B-6B24-4228-8560-80E28A964068|
-|Looting | HusbandoMax | 56C60B3C-DEA6-4182-8D23-A2DDB9866AD2|
-|Teleporter | HusbandoMax | B9732D93-9001-41CD-8745-E320EFD5C3BF|
-|Husbandos Toolbox | HusbandoMax | 8D7F323D-2E87-4A48-8BE5-053C8EA42CFF|
-|Commendations | HusbandoMax | F9210A87-B1B5-4155-B2C9-6C4C62860540|
-|PVP-Astragalos | HusbandoMax | 5D1F1295-0C18-42A4-ADF9-490C6222796D|
+|PVP-Shatter | HusbandoMax | C4F0D328-F797-4DBF-B00B-511C7891E165|PVP
+|Gardening | HusbandoMax | 57EA115B-6B24-4228-8560-80E28A964068|Housing
+|Looting | HusbandoMax | 56C60B3C-DEA6-4182-8D23-A2DDB9866AD2|Duties
+|Teleporter | HusbandoMax | B9732D93-9001-41CD-8745-E320EFD5C3BF|Utility
+|Husbandos Toolbox | HusbandoMax | 8D7F323D-2E87-4A48-8BE5-053C8EA42CFF|Utility (ACR, PVE, PVP, Duties, Deep Dungeon, Housing)
+|Commendations | HusbandoMax | F9210A87-B1B5-4155-B2C9-6C4C62860540|Duties, Utility
+|PVP-Astragalos | HusbandoMax | 5D1F1295-0C18-42A4-ADF9-490C6222796D|PVP
 |GoldSaucer | HusbandoMax | 6270AD62-1CAE-11E8-A884-52540012300A|Gold Saucer
-|Eureka | HusbandoMax | 516A0396-A5DD-45F9-BF62-3F6A1E7501F4|
-|EurekaPagos | HusbandoMax | B48DABF4-BB36-11E8-BB55-52540012300A|
-|EurekaPyros | HusbandoMax | B48DABF5-BB36-11E8-BB55-52540012300B|
-|EurekaHydatos | HusbandoMax | AAADABF5-BB36-11E8-BB55-265400123CCC|
-|DeepDungeon | HusbandoMax | AAADABF5-BB36-11E8-BB55-265400123ADC|
-|Chatter | HusbandoMax | 8FF4643A-2B39-25E1-55CD-794200244CCC|
-|Dungeon Master ShB Pack 1 | HusbandoMax | 57FFF582-10C8-1FE4-3D33-81FD89BEA699|
-|Husbandos Toolbox Plus | HusbandoMax | 57EA115B-6B24-4228-8560-80E28A964069|
-|Dungeon Master Squadron Pack 1 | HusbandoMax | AFA097DD-3B75-11EA-A345-52540012300A|
+|Eureka | HusbandoMax | 516A0396-A5DD-45F9-BF62-3F6A1E7501F4|Eureka
+|EurekaPagos | HusbandoMax | B48DABF4-BB36-11E8-BB55-52540012300A|Eureka
+|EurekaPyros | HusbandoMax | B48DABF5-BB36-11E8-BB55-52540012300B|Eureka
+|EurekaHydatos | HusbandoMax | AAADABF5-BB36-11E8-BB55-265400123CCC|Eureka
+|DeepDungeon | HusbandoMax | AAADABF5-BB36-11E8-BB55-265400123ADC|Deep Dungeons, Duties
+|Chatter | HusbandoMax | 8FF4643A-2B39-25E1-55CD-794200244CCC|Utility
+|Dungeon Master ShB Pack 1 | HusbandoMax | 57FFF582-10C8-1FE4-3D33-81FD89BEA699|Duties
+|Husbandos Toolbox Plus | HusbandoMax | 57EA115B-6B24-4228-8560-80E28A964069|Utility (ACR, PVE, PVP, Duties, Deep Dungeon, Housing)
+|Dungeon Master Squadron Pack 1 | HusbandoMax | AFA097DD-3B75-11EA-A345-52540012300A|Utility (ACR, PVE, PVP, Duties, Deep Dungeon, Housing)
 |Exchange | HusbandoMax | F3C1BA67-9F22-11EA-AAD1-52540012300A|
 |Ocean Fishing | HusbandoMax | F76D17E7-0CA5-11EC-BF7D-52540012300A|Gathering, Fishing
 |Dungeon Master EW Pack 1 | HusbandoMax | 4F57DDF0-5772-11EC-A6B1-52540012300A|Duties
