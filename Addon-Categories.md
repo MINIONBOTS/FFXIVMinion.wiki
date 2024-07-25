@@ -1,43 +1,48 @@
 Add at least one category to each of your addons. Try to use a general category name and don't misspell them. We'll add them as 'Tags' to the addons and then pick 10 most used for Categories in the MinionApp.
 
 Tags/Categories like:
-Advanced Combat Routine, 
-Quests,
-PvP,
-Huntlogs,
-Crafting,
-Gathering,
-Dungeons,
-Raids,
-Fishing,
-Housing,
-Mounts,
-Glamour,
-Relics,
-Treasure Maps,
-FATEs,
-Gold Saucer,
-Beast Tribes,
-Gardening,
-Trials,
-Retainers,
-Squadron,
-Deep Dungeons,
-Eureka,
-Bozja,
-Sightseeing Log,
-Levequests,
-Ventures,
-Minions,
-Achievements,
-Free Company,
-Grand Company,
-Market Board,
-PvE,
-Challenge Log,
-Frontlines,
+```
+Achievements
+Advanced Combat Routine
+Beast Tribes
+Bozja
+Challenge Log
+Crafting
+Deep Dungeons
+Dungeons
+Eureka
+FATEs
+Fishing
+Free Company
+Frontlines
+Gardening
+Gathering
+Glamour
+Gold Saucer
+Grand Company
+Housing
+Huntlogs
+Inventory
+Island Sanctuary
+Levequests
+Library
+Market Board
+Minions
+Mounts
+PvE
+PvP
+Quests
+Raids
+Relics
+Retainers
+Sightseeing Log
+Squadron
+Transportation
+Treasure Maps
+Trials
 Utility
-
+Ventures
+```
 
 | Name   | Owner            | Id                         |Categories / Tags                                     | 
 | ------ | ---------------- | -------------------------- |----------------------------------------------------- |
@@ -306,15 +311,15 @@ Utility
 |JadKay WAR DT upgrade | Madao Mod | 2E566AF7-37A6-11EF-BE12-0242AC14000B|
 |JadKay HealerBundle DT upgrade | Madao Mod | 34DAC183-37A6-11EF-BE12-0242AC14000B|
 |JadKay Bundle DT upgrade | Madao Mod | 3A2D5F7F-37A6-11EF-BE12-0242AC14000B|
-|MistahMikeysLib | mistahmikey | B4036F61-1890-11EB-A373-52540012300A|
-|MaterialGirl | mistahmikey | 6938A3BF-2DDD-11ED-BFAC-52540012300A|
-|Island Sanctuary Helper | mistahmikey | 41378B19-3CEB-11ED-BFAC-52540012300A|
-|Squatter Lottery Helper | mistahmikey | 33D6B3F4-59DC-11ED-BFAC-52540012300A|
-|Squatter Lottery Helper Update | mistahmikey | 4D623D3C-59DC-11ED-BFAC-52540012300A|
-|Taximan | mistahmikey | 1FFDD42D-76CF-11ED-9CA7-52540012300A|
-|TeleportCommand | mistahmikey | 2D5648AC-14B9-11EE-8BAD-0242AC140005|
-|Text Command Helper | mistahmikey | B8B989A1-3096-11EE-8BAD-0242AC140005|
-|A Golden Opportunity Helper | mistahmikey | A6188260-DAD4-11EE-BE12-0242AC14000B|
+|MistahMikeysLib | mistahmikey | B4036F61-1890-11EB-A373-52540012300A|Library
+|MaterialGirl | mistahmikey | 6938A3BF-2DDD-11ED-BFAC-52540012300A|Inventory
+|Island Sanctuary Helper | mistahmikey | 41378B19-3CEB-11ED-BFAC-52540012300A|Island Sanctuary
+|Squatter Lottery Helper | mistahmikey | 33D6B3F4-59DC-11ED-BFAC-52540012300A|Housing
+|Squatter Lottery Helper Update | mistahmikey | 4D623D3C-59DC-11ED-BFAC-52540012300A|Housing
+|Taximan | mistahmikey | 1FFDD42D-76CF-11ED-9CA7-52540012300A|Transportation
+|TeleportCommand | mistahmikey | 2D5648AC-14B9-11EE-8BAD-0242AC140005|Transportation
+|Text Command Helper | mistahmikey | B8B989A1-3096-11EE-8BAD-0242AC140005|Utility
+|A Golden Opportunity Helper | mistahmikey | A6188260-DAD4-11EE-BE12-0242AC14000B|Dungeons, Utility
 |AetheryteHelper | mushroom | 13DD210A-00FD-11ED-BAE0-52540012300A|
 |MouseOverAbilityPro | mushroom | 1FE60EAE-00FD-11ED-BAE0-52540012300A|
 |GATEAssister | mushroom | FAA3E7B5-09A5-11ED-BAE0-52540012300A|
