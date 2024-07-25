@@ -8,6 +8,7 @@ Madao Combat Routine (MCR)
 PvE
 PvP
 Beast Tribes
+Blue Mage (BLU)
 Bozja
 Challenge Log
 Company Workshop
