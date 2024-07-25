@@ -204,12 +204,12 @@ Frontlines
 |Dungeon Master DT Pack 1 | HusbandoMax | F59A7638-3851-11EF-BE12-0242AC14000B|
 |JadkayCore | Jadkay | C1ACA93D-7069-11EC-A4F1-52540012300A|
 |Moogle Telegraphs | Kali | 10CA27DB-76AF-11EC-A4F1-52540012300A|
-|KitanoiFuncs | kitanoi | 1AF76B61-B542-11EA-AAD1-52540012300A|
-|KitanoiInventoryManagement | kitanoi | 5220445D-BD1B-11EA-AAD1-52540012300A|
-|KitanoiPartyFollow | kitanoi | 1E122E01-11E0-11EB-A373-52540012300A|
-|Kitanois Dungeon Framework | kitanoi | 369DC2A7-3305-11EB-BD6B-52540012300A|
-|KDF Trust Quest Expansion 1 | kitanoi | CA46CDBF-9000-11ED-9DB6-52540012300A|
-|Kitanois Dungeon Framework Dawntrail | kitanoi | 4CE04917-1D95-11EF-BE12-0242AC14000B|
+|KitanoiFuncs | kitanoi | 1AF76B61-B542-11EA-AAD1-52540012300A|Utility
+|KitanoiInventoryManagement | kitanoi | 5220445D-BD1B-11EA-AAD1-52540012300A|Utility
+|KitanoiPartyFollow | kitanoi | 1E122E01-11E0-11EB-A373-52540012300A|Multiboxing
+|Kitanois Dungeon Framework | kitanoi | 369DC2A7-3305-11EB-BD6B-52540012300A|Duties,Dungeons
+|KDF Trust Quest Expansion 1 | kitanoi | CA46CDBF-9000-11ED-9DB6-52540012300A|Duties,Questing
+|Kitanois Dungeon Framework Dawntrail | kitanoi | 4CE04917-1D95-11EF-BE12-0242AC14000B|Duties,Dungeons
 |KumimaCore | Kumima | F5B091F6-8661-11EB-B02D-52540012300A|
 |Advanced Fish Skill | Kumima | F151A623-FB3D-11EB-BF7D-52540012300A|
 |TripleTriadNpc | Kumima | 5D4CC241-4B75-11EC-A6B1-52540012300A|
