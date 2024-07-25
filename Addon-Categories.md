@@ -1,6 +1,6 @@
 Add at least one category to each of your addons. Try to use a general category name and don't misspell them. We'll add them as 'Tags' to the addons and then pick 10 most used for Categories in the MinionApp.
 
-Categories like:
+Tags/Categories like:
 Advanced Combat Routine, 
 Quests,
 PvP,
