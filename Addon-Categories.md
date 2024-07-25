@@ -1,6 +1,7 @@
 Add at least one category to each of your addons. Try to use a general category name and don't misspell them. We'll add them as 'Tags' to the addons and then pick 10 most used for Categories in the MinionApp.
 
 Tags/Categories like:
+
 Library, Advanced Combat Routine, Madao Combat Routine, PvE, PvP, Achievements, Beast Tribes, Blue Mage, Bozja, Challenge Log, Combat, Company Workshop, Crafting, Deep Dungeons, Dungeons, Duties, Eureka, FATEs, Fishing, Free Company, Frontlines, Gardening, Gathering, Glamour, Gold Saucer, Grand Company, Housing, Hunts, Huntlogs, Inventory, Island Sanctuary, Levequests, Market Board, Minions, Misc Content, Mounts, Quests, Raids, Relics, Retainers, Sightseeing Log, Squadron, Transportation, Treasure Maps, Trials, Utility, Ventures
 
 | Name  | Owner      | Id             |Categories / Tags                   | 
