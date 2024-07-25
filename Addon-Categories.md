@@ -1,4 +1,5 @@
-Add at least one category to each of your addons. Try to use a general category name and don't misspell them.
+Add at least one category to each of your addons. Try to use a general category name and don't misspell them. We'll add them as 'Tags' to the addons and then pick 10 most used for Categories in the MinionApp.
+
 Categories like:
 Advanced Combat Routine, 
 Quests,
@@ -34,7 +35,8 @@ Grand Company,
 Market Board,
 PvE,
 Challenge Log,
-Frontlines
+Frontlines,
+Utility
 
 
 | Name   | Owner            | Id                         |Categories                                            | 
