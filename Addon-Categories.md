@@ -10,6 +10,7 @@ Challenge Log
 Crafting
 Deep Dungeons
 Dungeons
+Duties
 Eureka
 FATEs
 Fishing
@@ -317,9 +318,9 @@ Ventures
 |Squatter Lottery Helper | mistahmikey | 33D6B3F4-59DC-11ED-BFAC-52540012300A|Housing
 |Squatter Lottery Helper Update | mistahmikey | 4D623D3C-59DC-11ED-BFAC-52540012300A|Housing
 |Taximan | mistahmikey | 1FFDD42D-76CF-11ED-9CA7-52540012300A|Transportation
-|TeleportCommand | mistahmikey | 2D5648AC-14B9-11EE-8BAD-0242AC140005|Transportation
+|TeleportCommand | mistahmikey | 2D5648AC-14B9-11EE-8BAD-0242AC140005|Transportation, Utility
 |Text Command Helper | mistahmikey | B8B989A1-3096-11EE-8BAD-0242AC140005|Utility
-|A Golden Opportunity Helper | mistahmikey | A6188260-DAD4-11EE-BE12-0242AC14000B|Dungeons, Utility
+|A Golden Opportunity Helper | mistahmikey | A6188260-DAD4-11EE-BE12-0242AC14000B|Duties, Utility
 |AetheryteHelper | mushroom | 13DD210A-00FD-11ED-BAE0-52540012300A|
 |MouseOverAbilityPro | mushroom | 1FE60EAE-00FD-11ED-BAE0-52540012300A|
 |GATEAssister | mushroom | FAA3E7B5-09A5-11ED-BAE0-52540012300A|
