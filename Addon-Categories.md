@@ -193,7 +193,7 @@ Ventures
 |Chatter | HusbandoMax | 8FF4643A-2B39-25E1-55CD-794200244CCC|Utility
 |Dungeon Master ShB Pack 1 | HusbandoMax | 57FFF582-10C8-1FE4-3D33-81FD89BEA699|Duties
 |Husbandos Toolbox Plus | HusbandoMax | 57EA115B-6B24-4228-8560-80E28A964069|Utility (ACR, PVE, PVP, Duties, Deep Dungeon, Housing)
-|Dungeon Master Squadron Pack 1 | HusbandoMax | AFA097DD-3B75-11EA-A345-52540012300A|Utility (ACR, PVE, PVP, Duties, Deep Dungeon, Housing)
+|Dungeon Master Squadron Pack 1 | HusbandoMax | AFA097DD-3B75-11EA-A345-52540012300A|Duties
 |Exchange | HusbandoMax | F3C1BA67-9F22-11EA-AAD1-52540012300A|
 |Ocean Fishing | HusbandoMax | F76D17E7-0CA5-11EC-BF7D-52540012300A|Gathering, Fishing
 |Dungeon Master EW Pack 1 | HusbandoMax | 4F57DDF0-5772-11EC-A6B1-52540012300A|Duties
