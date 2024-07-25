@@ -97,8 +97,8 @@ Ventures
 |AutoTrades | Arthur Keramon | 719A5CF1-AD49-11EA-AAD1-52540012300A|Utility
 |Delubrum Reginae | Arthur Keramon | B047BA6F-229F-11EC-A6B1-52540012300A|Bozja
 |ArthurLib | Arthur Keramon | 13DC94C3-9496-11EC-A4F1-52540012300A|Utility (???)
-|ArthurPoetics | Arthur Keramon | D4103EFC-B261-11EC-A5AB-52540012300A|Utility
-|Company Workshop - Submarine | brocklesnar | 32042D14-27E8-4CA6-9F3A-FEB84FFC74D7|Company Workshop, Utility
+|ArthurPoetics | Arthur Keramon | D4103EFC-B261-11EC-A5AB-52540012300A|Utility (doesn't really fit)
+|Company Workshop - Submarine | brocklesnar | 32042D14-27E8-4CA6-9F3A-FEB84FFC74D7|Company Workshop
 |CypherCore | Cypher | 114CA234-6E2F-11EC-A4F1-52540012300A|Utility (MCR, PVE)
 |MCR_Cypher_RDM PVP | Cypher | B5B61522-4FBC-11ED-BFAC-52540012300A|MCR, PVP
 |MCR_Cypher_BRD PVP | Cypher | E1D35652-5390-11ED-BFAC-52540012300A|MCR, PVP
@@ -196,22 +196,22 @@ Ventures
 |Dungeon Master Squadron Pack 1 | HusbandoMax | AFA097DD-3B75-11EA-A345-52540012300A|
 |Exchange | HusbandoMax | F3C1BA67-9F22-11EA-AAD1-52540012300A|
 |Ocean Fishing | HusbandoMax | F76D17E7-0CA5-11EC-BF7D-52540012300A|Gathering, Fishing
-|Dungeon Master EW Pack 1 | HusbandoMax | 4F57DDF0-5772-11EC-A6B1-52540012300A|
-|Dungeon Master ARR Pack 1 | HusbandoMax | 7C113630-C17A-11EC-BAE0-52540012300A|
-|Dungeon Master EW Pack 2 | HusbandoMax | 86C8C956-C17A-11EC-BAE0-52540012300A|
+|Dungeon Master EW Pack 1 | HusbandoMax | 4F57DDF0-5772-11EC-A6B1-52540012300A|Duties
+|Dungeon Master ARR Pack 1 | HusbandoMax | 7C113630-C17A-11EC-BAE0-52540012300A|Duties
+|Dungeon Master EW Pack 2 | HusbandoMax | 86C8C956-C17A-11EC-BAE0-52540012300A|Duties
 |Island Sanctuary | HusbandoMax | 843A1106-25CA-11ED-BFAC-52540012300A|Island Sanctuary
-|Dungeon Master HW Pack 1 | HusbandoMax | 217720A4-51DC-11ED-BFAC-52540012300A|
-|Dungeon Master ARR Pack 2 | HusbandoMax | 2DD6AD0E-51DC-11ED-BFAC-52540012300A|
+|Dungeon Master HW Pack 1 | HusbandoMax | 217720A4-51DC-11ED-BFAC-52540012300A|Duties
+|Dungeon Master ARR Pack 2 | HusbandoMax | 2DD6AD0E-51DC-11ED-BFAC-52540012300A|Duties
 |Fates | HusbandoMax | 06A8C4EB-51E1-11ED-BFAC-52540012300A|
-|Dungeon Master Variant Pack 1 | HusbandoMax | 6930A978-7B9D-11ED-9CA7-52540012300A|
-|Dungeon Master HW Pack 2 | HusbandoMax | 9A1869E6-95A9-11ED-9DB6-52540012300A|
-|Dungeon Master StB Pack 1 | HusbandoMax | 39A0F6C3-02AE-11EE-8BAD-0242AC140005|
-|Dungeon Master Variant Pack 2 | HusbandoMax | 062B04A5-26CB-11EE-8BAD-0242AC140005|
-|Deep Dungeon Pack 1 | HusbandoMax | A50AC4F6-26EF-11EE-8BAD-0242AC140005|
-|Deep Dungeon Pack 2 | HusbandoMax | B6B592CC-26EF-11EE-8BAD-0242AC140005|
-|Dungeon Master Variant Pack 3 | HusbandoMax | CB87BED6-7BCC-11EE-8BAD-0242AC140005|
-|Dungeon Master StB Pack 2 | HusbandoMax | A5021078-7E1E-11EE-8BAD-0242AC140005|
-|Dungeon Master DT Pack 1 | HusbandoMax | F59A7638-3851-11EF-BE12-0242AC14000B|
+|Dungeon Master Variant Pack 1 | HusbandoMax | 6930A978-7B9D-11ED-9CA7-52540012300A|Duties
+|Dungeon Master HW Pack 2 | HusbandoMax | 9A1869E6-95A9-11ED-9DB6-52540012300A|Duties
+|Dungeon Master StB Pack 1 | HusbandoMax | 39A0F6C3-02AE-11EE-8BAD-0242AC140005|Duties
+|Dungeon Master Variant Pack 2 | HusbandoMax | 062B04A5-26CB-11EE-8BAD-0242AC140005|Duties
+|Deep Dungeon Pack 1 | HusbandoMax | A50AC4F6-26EF-11EE-8BAD-0242AC140005|Duties
+|Deep Dungeon Pack 2 | HusbandoMax | B6B592CC-26EF-11EE-8BAD-0242AC140005|Duties
+|Dungeon Master Variant Pack 3 | HusbandoMax | CB87BED6-7BCC-11EE-8BAD-0242AC140005|Duties
+|Dungeon Master StB Pack 2 | HusbandoMax | A5021078-7E1E-11EE-8BAD-0242AC140005|Duties
+|Dungeon Master DT Pack 1 | HusbandoMax | F59A7638-3851-11EF-BE12-0242AC14000B|Duties
 |JadkayCore | Jadkay | C1ACA93D-7069-11EC-A4F1-52540012300A|
 |Moogle Telegraphs | Kali | 10CA27DB-76AF-11EC-A4F1-52540012300A|Utility
 |KitanoiFuncs | kitanoi | 1AF76B61-B542-11EA-AAD1-52540012300A|Utility
