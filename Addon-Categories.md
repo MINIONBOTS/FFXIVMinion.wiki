@@ -49,19 +49,19 @@ Ventures
 
 | Name  | Owner      | Id             |Categories / Tags                   | 
 | ------ | ---------------- | -------------------------- |----------------------------------------------------- |
-|ACRPack Dawntrail | Ace | 9FC220BC-3D61-11EF-B521-0242AC14000A|Utility (ACR, Crafting, Gathering, Questing)
+|ACRPack Dawntrail | Ace | 9FC220BC-3D61-11EF-B521-0242AC14000A|Library (ACR, Crafting, Gathering, Questing)
 |Red | Ace | B28CAEC4-40A4-453A-B58F-2D054D6DBBF4|ACR, PvE
 |Kenshin | Ace | E38595F2-C004-4706-8296-93230E9ADA06|ACR, PvE
 |Forager | Ace | 783A249D-6590-4B5F-BD19-A0D1DB7FF2C1|Crafting, Gathering
 |Hunter | Ace | 3C023B0E-CB16-55E8-BB55-5574001330BB|Gathering, Utility
 |Tango | Ace | 89FFF582-0FC8-FD54-3D99-C29D89BEA900|ACR, PvE
 |Hyperion | Ace | 89FFF582-0FC8-FD54-3D99-C29D89BEA901|ACR, PvE
-|Acrpack Shadow | Ace | 89FFF582-0FC8-FD54-3D99-C29D89BEA902|Utility (ACR, Crafting, Gathering, Questing)
+|Acrpack Shadow | Ace | 89FFF582-0FC8-FD54-3D99-C29D89BEA902|Library (ACR, Crafting, Gathering, Questing)
 |Artisan | Ace | 36EAEDFC-1A66-11EA-A345-52540012300A|ACR, Crafting
 |ForagerX1 | Ace | 34BD7633-7E57-11EA-B871-52540012300A|Crafting, Gathering
 |Creator | Ace | 0597988B-9761-11EA-AAD1-52540012300A|Crafting
 |Apprentice | Ace | 2DA37CE1-19B6-11EB-BD6B-52540012300A|Crafting, Gathering, Questing
-|ACRPack Endwalker | Ace | B201AB6F-649D-11EC-A4F1-52540012300A|Utility (ACR, Crafting, Gathering, Questing)
+|ACRPack Endwalker | Ace | B201AB6F-649D-11EC-A4F1-52540012300A|Library (ACR, Crafting, Gathering, Questing)
 |Harvester | Ace | C7CC1D5D-649D-11EC-A4F1-52540012300A|ACR, PvE
 |Sage | Ace | DA6BDDAC-649D-11EC-A4F1-52540012300A|ACR, PvE
 |ForagerX2 | Ace | D564A91A-75C1-11EC-A4F1-52540012300A|Crafting, Gathering
@@ -181,7 +181,7 @@ Ventures
 |Gardening | HusbandoMax | 57EA115B-6B24-4228-8560-80E28A964068|Housing, Gardening
 |Looting | HusbandoMax | 56C60B3C-DEA6-4182-8D23-A2DDB9866AD2|Duties
 |Teleporter | HusbandoMax | B9732D93-9001-41CD-8745-E320EFD5C3BF|Utility
-|Husbandos Toolbox | HusbandoMax | 8D7F323D-2E87-4A48-8BE5-053C8EA42CFF|Utility (ACR, PvE, PvP, Duties, Deep Dungeon, Housing)
+|Husbandos Toolbox | HusbandoMax | 8D7F323D-2E87-4A48-8BE5-053C8EA42CFF|Library (ACR, PvE, PvP, Duties, Deep Dungeon, Housing, Utility)
 |Commendations | HusbandoMax | F9210A87-B1B5-4155-B2C9-6C4C62860540|Duties, Utility
 |PVP-Astragalos | HusbandoMax | 5D1F1295-0C18-42A4-ADF9-490C6222796D|PvP
 |GoldSaucer | HusbandoMax | 6270AD62-1CAE-11E8-A884-52540012300A|Gold Saucer
@@ -192,7 +192,7 @@ Ventures
 |DeepDungeon | HusbandoMax | AAADABF5-BB36-11E8-BB55-265400123ADC|Deep Dungeons, Duties
 |Chatter | HusbandoMax | 8FF4643A-2B39-25E1-55CD-794200244CCC|Utility
 |Dungeon Master ShB Pack 1 | HusbandoMax | 57FFF582-10C8-1FE4-3D33-81FD89BEA699|Duties
-|Husbandos Toolbox Plus | HusbandoMax | 57EA115B-6B24-4228-8560-80E28A964069|Utility (ACR, PvE, PvP, Duties, Deep Dungeon, Housing)
+|Husbandos Toolbox Plus | HusbandoMax | 57EA115B-6B24-4228-8560-80E28A964069|Library (ACR, PvE, PvP, Duties, Deep Dungeon, Housing)
 |Dungeon Master Squadron Pack 1 | HusbandoMax | AFA097DD-3B75-11EA-A345-52540012300A|Duties
 |Exchange | HusbandoMax | F3C1BA67-9F22-11EA-AAD1-52540012300A|
 |Ocean Fishing | HusbandoMax | F76D17E7-0CA5-11EC-BF7D-52540012300A|Gathering, Fishing
@@ -253,7 +253,7 @@ Ventures
 |MadaoCombat | Madao Mod | 467EB8CC-77B4-11E9-ACC9-525400123111|
 |MCR_Key_Simulator | Madao Mod | B0A7EE2A-F4AD-11E9-8DE4-52540012300A|
 |MCR_Reaction | Madao Mod | BCC8824C-F4AD-11E9-8DE4-52540012300A|
-|MadaoCorePlus | Madao Mod | A50781AB-05EC-11EA-8DE4-52540012300A|Utility (MCR, PvE, PvP, Crafting, Gathering
+|MadaoCorePlus | Madao Mod | A50781AB-05EC-11EA-8DE4-52540012300A|Library (MCR, PvE, PvP, Crafting, Gathering, Utility)
 |mcr_PvP | Madao Mod | 2996F849-1FE7-11EA-A345-52540012300A|
 |MadaoCompany | Madao Mod | 379C59C4-57A3-11EA-ACEC-52540012300A|
 |MadaoFisher | Madao Mod | 696D140E-5FEC-11EB-BD6B-52540012300A|Fishing
@@ -347,7 +347,7 @@ Ventures
 |NoriHelper | Nori | D27C6E36-8E7A-11EC-A4F1-52540012300A|
 |cherryCore | Onslaught | C37EB30E-E81E-11EE-BE12-0242AC14000B|
 |cherryTelegram | Onslaught | E1F7E2AE-E81E-11EE-BE12-0242AC14000B|Utility
-|TensorCore | Rikudou | 9EA6C9F3-CC7F-11E9-8DE4-52540012300A|Utility (ACR, PvE, Duties)
+|TensorCore | Rikudou | 9EA6C9F3-CC7F-11E9-8DE4-52540012300A|Library (ACR, PvE, Duties)
 |TensorBinds | Rikudou | 0C158690-F57A-11E9-8DE4-52540012300A|Utility
 |TensorReactions | Rikudou | 1DC66DE7-3912-11EA-A345-52540012300A|Duties, Utility
 |Argus | Rikudou | 42DFADA8-3DBF-11EA-A345-52540012300A|Utility
@@ -384,7 +384,7 @@ Ventures
 |Taskmanager | sebbs | 63A5555A-AB39-11E8-99CD-ABC400123001|
 |1-80 All Class Quest | sebbs | AAA64CAC-6354-1AE5-BA7F-3B2A2AEC0AC3|Questing
 |70-80 All Class Quest | sebbs | BBB64CAC-F354-11E5-BA7F-5B2A2AECC765|Questing
-|SebbsLib | sebbs | 874875D4-0487-11EA-8DE4-52540012300A|Utility (ACR, PvP, Crafting, Gathering, Questing)
+|SebbsLib | sebbs | 874875D4-0487-11EA-8DE4-52540012300A|Library (ACR, PvP, Crafting, Gathering, Questing)
 |Endwalker Class Pack | sebbs | AD656DD3-5BF0-11EC-A491-52540012300A|Questing
 |Dawntrail Class Pack | sebbs | 0133C3F3-41C1-11EF-B521-0242AC14000A|Questing
 |TF RPR Reactions | wheea | 274BC12F-D1DF-11EC-BAE0-52540012300A|
