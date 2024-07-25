@@ -174,7 +174,7 @@ Ventures
 |ExmachinasMagical Ranged Bundle 2 | Exmachinas | 88797424-346D-11EF-BE12-0242AC14000B|
 |ExmachinasViper | Exmachinas | 13613023-3475-11EF-BE12-0242AC14000B|
 |ExmachinasPictomancer | Exmachinas | 263C338D-3475-11EF-BE12-0242AC14000B|
-|HoldogCore | holdog | 2FCF24F0-7C28-11EC-A4F1-52540012300A|
+|HoldogCore | holdog | 2FCF24F0-7C28-11EC-A4F1-52540012300A| Utility |
 |PVP-Shatter | HusbandoMax | C4F0D328-F797-4DBF-B00B-511C7891E165|
 |Gardening | HusbandoMax | 57EA115B-6B24-4228-8560-80E28A964068|
 |Looting | HusbandoMax | 56C60B3C-DEA6-4182-8D23-A2DDB9866AD2|
