@@ -239,10 +239,10 @@ Library, Advanced Combat Routine, Madao Combat Routine, PvE, PvP, Achievements, 
 |JadKay WHM DT upgrade | Madao Mod | 27245321-37A6-11EF-BE12-0242AC14000B|Madao Combat Routine, PvE, PvP
 |MadaoCombat | Madao Mod | 467EB8CC-77B4-11E9-ACC9-525400123111|Madao Combat Routine, Combat
 |MadaoCompany | Madao Mod | 379C59C4-57A3-11EA-ACEC-52540012300A|Grand Company
-|MadaoCore | Madao Mod | 9C2963E7-34B6-426E-BC05-4306A689FDF5|Library, Madao Combat Routine, PvE, PvP, Crafting, Gathering, Gold Saucer, Grand Company, Housing
-|MadaoCorePlus | Madao Mod | A50781AB-05EC-11EA-8DE4-52540012300A|Library, Madao Combat Routine, PvE, PvP, Crafting, Gathering, Utility
-|MadaoCorePlus2 | Madao Mod | 7A7ABB16-2741-11EC-A6B1-52540012300A|Library, Madao Combat Routine, PvE, PvP, Crafting, Gathering, Gold Saucer, Grand Company, Housing
-|MadaoCorePlus3 | Madao Mod | C87D9225-224A-11EF-BE12-0242AC14000B|Library, Madao Combat Routine, PvE, PvP, Crafting, Gathering, Gold Saucer, Grand Company, Housing
+|MadaoCore | Madao Mod | 9C2963E7-34B6-426E-BC05-4306A689FDF5|Library, Madao Combat Routine, PvE, PvP, Combat, Crafting, FATEs, Fishing, Free Company, Gardening, Gathering, Gold Saucer, Grand Company, Housing, Huntlogs, Island Sanctuary, Misc Content, Raids, Relics, Retainers, Sightseeing Log, Utility, Ventures
+|MadaoCorePlus | Madao Mod | A50781AB-05EC-11EA-8DE4-52540012300A|Library, Madao Combat Routine, PvE, PvP, Combat, Crafting, FATEs, Fishing, Free Company, Gardening, Gathering, Gold Saucer, Grand Company, Housing, Huntlogs, Island Sanctuary, Misc Content, Raids, Relics, Retainers, Sightseeing Log, Utility, Ventures
+|MadaoCorePlus2 | Madao Mod | 7A7ABB16-2741-11EC-A6B1-52540012300A|Library, Madao Combat Routine, PvE, PvP, Combat, Crafting, FATEs, Fishing, Free Company, Gardening, Gathering, Gold Saucer, Grand Company, Housing, Huntlogs, Island Sanctuary, Misc Content, Raids, Relics, Retainers, Sightseeing Log, Utility, Ventures
+|MadaoCorePlus3 | Madao Mod | C87D9225-224A-11EF-BE12-0242AC14000B|Library, Madao Combat Routine, PvE, PvP, Combat, Crafting, FATEs, Fishing, Free Company, Gardening, Gathering, Gold Saucer, Grand Company, Housing, Huntlogs, Island Sanctuary, Misc Content, Raids, Relics, Retainers, Sightseeing Log, Utility, Ventures
 |MadaoCraft | Madao Mod | 75EE8368-60AF-4BA9-B49C-E28F1459EE25|Crafting
 |MadaoCraftLeveler | Madao Mod | 1EC7CCCC-D108-4CAD-970F-8175F12D920E|Crafting
 |MadaoCurrency | Madao Mod | 092DF0E0-784F-11EC-A4F1-52540012300A|Misc Content
