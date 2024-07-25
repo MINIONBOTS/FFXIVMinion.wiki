@@ -157,7 +157,7 @@ Library, Advanced Combat Routine, Madao Combat Routine, PvE, PvP, Achievements, 
 |EurekaHydatos | HusbandoMax | AAADABF5-BB36-11E8-BB55-265400123CCC|Eureka
 |EurekaPagos | HusbandoMax | B48DABF4-BB36-11E8-BB55-52540012300A|Eureka
 |EurekaPyros | HusbandoMax | B48DABF5-BB36-11E8-BB55-52540012300B|Eureka
-|Exchange | HusbandoMax | F3C1BA67-9F22-11EA-AAD1-52540012300A|
+|Exchange | HusbandoMax | F3C1BA67-9F22-11EA-AAD1-52540012300A|Misc Content
 |Fates | HusbandoMax | 06A8C4EB-51E1-11ED-BFAC-52540012300A|FATEs
 |Gardening | HusbandoMax | 57EA115B-6B24-4228-8560-80E28A964068|Gardening, Housing
 |GoldSaucer | HusbandoMax | 6270AD62-1CAE-11E8-A884-52540012300A|Gold Saucer
@@ -169,17 +169,17 @@ Library, Advanced Combat Routine, Madao Combat Routine, PvE, PvP, Achievements, 
 |PVP-Astragalos | HusbandoMax | 5D1F1295-0C18-42A4-ADF9-490C6222796D|PvP
 |PVP-Shatter | HusbandoMax | C4F0D328-F797-4DBF-B00B-511C7891E165|PvP
 |Teleporter | HusbandoMax | B9732D93-9001-41CD-8745-E320EFD5C3BF|Utility
-|JadkayCore | Jadkay | C1ACA93D-7069-11EC-A4F1-52540012300A|
+|JadkayCore | Jadkay | C1ACA93D-7069-11EC-A4F1-52540012300A|Library
 |Moogle Telegraphs | Kali | 10CA27DB-76AF-11EC-A4F1-52540012300A|Combat, Raids
 |KDF Trust Quest Expansion 1 | kitanoi | CA46CDBF-9000-11ED-9DB6-52540012300A|Duties
 |KitanoiFuncs | kitanoi | 1AF76B61-B542-11EA-AAD1-52540012300A|Utility
 |KitanoiInventoryManagement | kitanoi | 5220445D-BD1B-11EA-AAD1-52540012300A|Inventory
-|KitanoiPartyFollow | kitanoi | 1E122E01-11E0-11EB-A373-52540012300A|
+|KitanoiPartyFollow | kitanoi | 1E122E01-11E0-11EB-A373-52540012300A|Combat
 |Kitanois Dungeon Framework | kitanoi | 369DC2A7-3305-11EB-BD6B-52540012300A|Dungeons, Duties
 |Kitanois Dungeon Framework Dawntrail | kitanoi | 4CE04917-1D95-11EF-BE12-0242AC14000B|Dungeons, Duties
 |Advanced Fish Skill | Kumima | F151A623-FB3D-11EB-BF7D-52540012300A|Fishing
 |Advanced Fish Skill DT | Kumima | 89DFF58F-3DC3-11EF-B521-0242AC14000A|Fishing
-|KumimaCore | Kumima | F5B091F6-8661-11EB-B02D-52540012300A|
+|KumimaCore | Kumima | F5B091F6-8661-11EB-B02D-52540012300A|Library
 |TripleTriadNpc | Kumima | 5D4CC241-4B75-11EC-A6B1-52540012300A|Gold Saucer
 |TripleTriadNpc DT | Kumima | BAE399B9-3DC2-11EF-B521-0242AC14000A|Gold Saucer
 |Lattys 1-70 Questpack | Latty79 | 10097B1D-6848-4E75-8F4D-54A227DCDD66|Quests
@@ -188,15 +188,15 @@ Library, Advanced Combat Routine, Madao Combat Routine, PvE, PvP, Achievements, 
 |Lattys 80-90 Questpack | Latty79 | 93EE4763-6188-11EC-A4F1-52540012300A|Quests
 |Lattys 90-100 Questpack | Latty79 | 897ABB64-3DC1-11EF-B521-0242AC14000A|Quests
 |Healer Reactions Pack | Leta | C7964DF8-F0D5-11EE-BE12-0242AC14000B|Combat, Raids
-|MashCraftingLog | Madakai | 911A1028-8695-11ED-9DB6-52540012300A|
-|MashGatheringLog | Madakai | 0A63D632-7F80-11ED-9CA7-52540012300A|
-|MashHub | Madakai | 54A8BC73-6953-11EC-A4F1-52540012300A|
+|MashCraftingLog | Madakai | 911A1028-8695-11ED-9DB6-52540012300A|Crafting
+|MashGatheringLog | Madakai | 0A63D632-7F80-11ED-9CA7-52540012300A|Gathering
+|MashHub | Madakai | 54A8BC73-6953-11EC-A4F1-52540012300A|Library
 |MashHunt | Madakai | 7BD49D7E-8C95-11EB-B02D-52540012300A|Hunts
-|MashHunt DT | Madakai | BAE70B65-483E-11EF-B521-0242AC14000A|
-|MashInspect | Madakai | DB53856B-44BB-11EE-8BAD-0242AC140005|
-|MashLib | Madakai | B028AD98-5198-11EB-BD6B-52540012300A|
-|MashMacros | Madakai | 2ED7EA99-5FEC-11EB-BD6B-52540012300A|
-|MashToolbox | Madakai | 48980096-933E-11ED-9DB6-52540012300A|
+|MashHunt DT | Madakai | BAE70B65-483E-11EF-B521-0242AC14000A|Hunts
+|MashInspect | Madakai | DB53856B-44BB-11EE-8BAD-0242AC140005|Utility
+|MashLib | Madakai | B028AD98-5198-11EB-BD6B-52540012300A|Library
+|MashMacros | Madakai | 2ED7EA99-5FEC-11EB-BD6B-52540012300A|Utility
+|MashToolbox | Madakai | 48980096-933E-11ED-9DB6-52540012300A|Utility
 |CypherBLM DT | Madao Mod | B461686E-37A2-11EF-BE12-0242AC14000B|Madao Combat Routine, PvE, PvP
 |CypherBLM DT upgrade | Madao Mod | 7AF70226-37A4-11EF-BE12-0242AC14000B|Madao Combat Routine, PvE, PvP
 |CypherBRD DT | Madao Mod | CB41054D-37A2-11EF-BE12-0242AC14000B|Madao Combat Routine, PvE, PvP
@@ -237,33 +237,33 @@ Library, Advanced Combat Routine, Madao Combat Routine, PvE, PvP, Achievements, 
 |JadKay WAR DT upgrade | Madao Mod | 2E566AF7-37A6-11EF-BE12-0242AC14000B|Madao Combat Routine, PvE, PvP
 |JadKay WHM DT | Madao Mod | 65F2E328-37A5-11EF-BE12-0242AC14000B|Madao Combat Routine, PvE, PvP
 |JadKay WHM DT upgrade | Madao Mod | 27245321-37A6-11EF-BE12-0242AC14000B|Madao Combat Routine, PvE, PvP
-|MadaoCombat | Madao Mod | 467EB8CC-77B4-11E9-ACC9-525400123111|
-|MadaoCompany | Madao Mod | 379C59C4-57A3-11EA-ACEC-52540012300A|
-|MadaoCore | Madao Mod | 9C2963E7-34B6-426E-BC05-4306A689FDF5|
+|MadaoCombat | Madao Mod | 467EB8CC-77B4-11E9-ACC9-525400123111|Madao Combat Routine, Combat
+|MadaoCompany | Madao Mod | 379C59C4-57A3-11EA-ACEC-52540012300A|Grand Company
+|MadaoCore | Madao Mod | 9C2963E7-34B6-426E-BC05-4306A689FDF5|Library, Madao Combat Routine, PvE, PvP, Crafting, Gathering, Gold Saucer, Grand Company, Housing
 |MadaoCorePlus | Madao Mod | A50781AB-05EC-11EA-8DE4-52540012300A|Library, Madao Combat Routine, PvE, PvP, Crafting, Gathering, Utility
-|MadaoCorePlus2 | Madao Mod | 7A7ABB16-2741-11EC-A6B1-52540012300A|
-|MadaoCorePlus3 | Madao Mod | C87D9225-224A-11EF-BE12-0242AC14000B|
-|MadaoCraft | Madao Mod | 75EE8368-60AF-4BA9-B49C-E28F1459EE25|
-|MadaoCraftLeveler | Madao Mod | 1EC7CCCC-D108-4CAD-970F-8175F12D920E|
-|MadaoCurrency | Madao Mod | 092DF0E0-784F-11EC-A4F1-52540012300A|
+|MadaoCorePlus2 | Madao Mod | 7A7ABB16-2741-11EC-A6B1-52540012300A|Library, Madao Combat Routine, PvE, PvP, Crafting, Gathering, Gold Saucer, Grand Company, Housing
+|MadaoCorePlus3 | Madao Mod | C87D9225-224A-11EF-BE12-0242AC14000B|Library, Madao Combat Routine, PvE, PvP, Crafting, Gathering, Gold Saucer, Grand Company, Housing
+|MadaoCraft | Madao Mod | 75EE8368-60AF-4BA9-B49C-E28F1459EE25|Crafting
+|MadaoCraftLeveler | Madao Mod | 1EC7CCCC-D108-4CAD-970F-8175F12D920E|Crafting
+|MadaoCurrency | Madao Mod | 092DF0E0-784F-11EC-A4F1-52540012300A|Misc Content
 |Madaofate | Madao Mod | CBF6843A-19D2-48CC-BE43-18F6E1FF63CC|FATEs
 |MadaoFC | Madao Mod | 6A6D20DA-1759-11EE-8BAD-0242AC140005|Free Company
 |MadaoFisher | Madao Mod | 696D140E-5FEC-11EB-BD6B-52540012300A|Fishing
 |MadaoGarden | Madao Mod | BB085D0A-9976-11EC-A5AB-52540012300A|Gardening, Housing
-|MadaoGather | Madao Mod | 9C2963E7-34B6-426E-BC05-4306A689FDF6|
-|MadaoGrind | Madao Mod | AA554F0C-3219-12E8-A884-885400144006|
-|MadaoMobHunt | Madao Mod | AA554F0C-3219-12E8-A884-885400144005|
-|MadaoMultiBox | Madao Mod | D4EEED00-1CD1-11EF-BE12-0242AC14000B|
-|MadaoPlanner | Madao Mod | 68E914B6-1D07-11EC-A6B1-52540012300A|
-|MadaoProfileGenerator | Madao Mod | 8CBF1538-7485-4B57-BF6D-0D61615B8C2E|
-|MadaoResplendent | Madao Mod | 159B7E44-F0D6-11EE-BE12-0242AC14000B|
-|MadaoRetainerAdvance | Madao Mod | 96507C86-28EC-4E2E-937D-D86443A29AFC|
-|MadaoRetainerLeveling | Madao Mod | 457EB80C-77B4-11E9-ACC9-52540012300A|
+|MadaoGather | Madao Mod | 9C2963E7-34B6-426E-BC05-4306A689FDF6|Gathering
+|MadaoGrind | Madao Mod | AA554F0C-3219-12E8-A884-885400144006|Crafting
+|MadaoMobHunt | Madao Mod | AA554F0C-3219-12E8-A884-885400144005|Huntlogs
+|MadaoMultiBox | Madao Mod | D4EEED00-1CD1-11EF-BE12-0242AC14000B|Utility
+|MadaoPlanner | Madao Mod | 68E914B6-1D07-11EC-A6B1-52540012300A|Utility
+|MadaoProfileGenerator | Madao Mod | 8CBF1538-7485-4B57-BF6D-0D61615B8C2E|Utility
+|MadaoResplendent | Madao Mod | 159B7E44-F0D6-11EE-BE12-0242AC14000B|Relics
+|MadaoRetainerAdvance | Madao Mod | 96507C86-28EC-4E2E-937D-D86443A29AFC|Retainers, Ventures
+|MadaoRetainerLeveling | Madao Mod | 457EB80C-77B4-11E9-ACC9-52540012300A|Retainers
 |MadaoSightseeing | Madao Mod | FC95BD4D-E50F-11EE-BE12-0242AC14000B|Sightseeing Log
-|MadaoSkySteel | Madao Mod | 46BAF5BA-D231-11EE-BE12-0242AC14000B|
-|MadaoSpear | Madao Mod | 194F6578-784F-11EC-A4F1-52540012300A|
-|MadaoSplendorous | Madao Mod | 5F18158D-D231-11EE-BE12-0242AC14000B|
-|MCR Madao PLD | Madao Mod | 4CB577F9-6EF6-11EC-A4F1-52540012300A|
+|MadaoSkySteel | Madao Mod | 46BAF5BA-D231-11EE-BE12-0242AC14000B|Misc Content
+|MadaoSpear | Madao Mod | 194F6578-784F-11EC-A4F1-52540012300A|Fishing
+|MadaoSplendorous | Madao Mod | 5F18158D-D231-11EE-BE12-0242AC14000B|Relics
+|MCR Madao PLD | Madao Mod | 4CB577F9-6EF6-11EC-A4F1-52540012300A|Madao Combat Routine, PvE
 |MCR_Cypher_BLU_DPS | Madao Mod | C60ED967-1C6D-11ED-BAE0-52540012300A|Madao Combat Routine, PvE
 |MCR_Cypher_BLU_HEAL | Madao Mod | A9EF1D5E-29F7-11ED-BFAC-52540012300A|Madao Combat Routine, PvE
 |MCR_Cypher_BLU_TANK | Madao Mod | 3981B2E6-425E-11ED-BFAC-52540012300A|Madao Combat Routine, PvE
@@ -286,7 +286,7 @@ Library, Advanced Combat Routine, Madao Combat Routine, PvE, PvP, Achievements, 
 |CompanyAction | mushroom | FB538772-9A5A-11EE-BE12-0242AC14000B|Grand Company, Utility
 |Dalamuding | mushroom | B41AEA66-461B-11ED-BFAC-52540012300A|Utility
 |EZ EMahjong | mushroom | 7E68164B-48B5-11EE-8BAD-0242AC140005|Gold Saucer
-|GambitCore | mushroom | A6AF3B08-D15D-11EE-BE12-0242AC14000B|
+|GambitCore | mushroom | A6AF3B08-D15D-11EE-BE12-0242AC14000B|Library
 |GATEAssister | mushroom | FAA3E7B5-09A5-11ED-BAE0-52540012300A|Gold Saucer
 |Get Hoarder | mushroom | F04B26C3-1EFD-11ED-BFAC-52540012300A|Utility
 |Island Builders | mushroom | F6083C76-822B-11ED-9DB6-52540012300A|Island Sanctuary
@@ -334,14 +334,14 @@ Library, Advanced Combat Routine, Madao Combat Routine, PvE, PvP, Achievements, 
 |TensorRuin3 - Upgrade | Rikudou | 59CF6D81-4854-11EF-B521-0242AC14000A|Advanced Combat Routine, PvE
 |TensorWeeb3 | Rikudou | 6162FB2D-4854-11EF-B521-0242AC14000A|Advanced Combat Routine, PvE
 |TensorWeeb3 - Upgrade | Rikudou | 66345108-4854-11EF-B521-0242AC14000A|Advanced Combat Routine, PvE
-|L2KDF | rinnzakkar | C0D27656-0189-11EC-BF7D-52540012300A|
-|RinnLib | rinnzakkar | 8646F952-0181-11EC-BF7D-52540012300A|
+|L2KDF | rinnzakkar | C0D27656-0189-11EC-BF7D-52540012300A|Duties, Quests, Utility
+|RinnLib | rinnzakkar | 8646F952-0181-11EC-BF7D-52540012300A|Library
 |1-80 All Class Quest | sebbs | AAA64CAC-6354-1AE5-BA7F-3B2A2AEC0AC3|Quests
 |60-70 Stormblood Class Quests | sebbs | E8CC4C08-709A-4E2E-A7B0-822286CABC03|Quests
 |60-70 Stormblood Gathering | sebbs | 8962C195-75F8-4102-9A70-7134215D9D47|Gathering
 |70-80 All Class Quest | sebbs | BBB64CAC-F354-11E5-BA7F-5B2A2AECC765|Quests
-|Dawntrail Class Pack | sebbs | 0133C3F3-41C1-11EF-B521-0242AC14000A|
-|Endwalker Class Pack | sebbs | AD656DD3-5BF0-11EC-A491-52540012300A|
+|Dawntrail Class Pack | sebbs | 0133C3F3-41C1-11EF-B521-0242AC14000A|Library
+|Endwalker Class Pack | sebbs | AD656DD3-5BF0-11EC-A491-52540012300A|Library
 |SebbsLib | sebbs | 874875D4-0487-11EA-8DE4-52540012300A|Library, Advanced Combat Routine, PvP, Crafting, Gathering
 |Taskmanager | sebbs | 63A5555A-AB39-11E8-99CD-ABC400123001|Utility
 |TF RPR Reactions | wheea | 274BC12F-D1DF-11EC-BAE0-52540012300A|Combat, Utility
