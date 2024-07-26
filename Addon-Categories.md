@@ -2,7 +2,7 @@ Add at least one category to each of your addons. Try to use a general category 
 
 Tags/Categories like:
 
-Library, Advanced Combat Routine, Madao Combat Routine, PvE, PvP, Achievements, Beast Tribes, Bozja, Challenge Log, Combat, Company Workshop, Crafting, Deep Dungeons, Dungeons, Duties, Eureka, FATEs, Fishing, Free Company, Frontlines, Gardening, Gathering, Glamour, Gold Saucer, Grand Company, Housing, Hunts, Huntlogs, Inventory, Island Sanctuary, Levequests, Limited Jobs (BLU / BST), Market Board, Minions, Misc Content, Mounts, Quests, Raids, Relics, Retainers, Sightseeing Log, Squadron, Transportation, Treasure Maps, Trials, Utility, Ventures
+Library, Advanced Combat Routine, Madao Combat Routine, PvE, PvP, Achievements, Beast Tribes, Bozja, Challenge Log, Combat, Company Workshop, Crafting, Deep Dungeons, Dungeons, Duties, Eureka, FATEs, Fishing, Free Company, Frontlines, Gardening, Gathering, Glamour, Gold Saucer, Grand Company, Housing, Hunts, Hunt Marks, Inventory, Island Sanctuary, Levequests, Limited Jobs (BLU / BST), Market Board, Minions, Misc Content, Mounts, Quests, Raids, Relics, Retainers, Sightseeing Log, Squadron, Transportation, Treasure Maps, Trials, Utility, Ventures
 
 ** Small edit: **ACRs/MCRs should not be put into the Raids category**, you start to step on toes on what ACR is raid worthy or not, and what are we realistically going to do to measure an ACR if it's raid worthy or not, send parses to Powder/Fx? Yea right. Just keep them out of the Raid category please. **
 
@@ -243,10 +243,10 @@ Library, Advanced Combat Routine, Madao Combat Routine, PvE, PvP, Achievements, 
 |JadKay WHM DT upgrade | Madao Mod | 27245321-37A6-11EF-BE12-0242AC14000B|Madao Combat Routine, PvE, PvP
 |MadaoCombat | Madao Mod | 467EB8CC-77B4-11E9-ACC9-525400123111|Madao Combat Routine, PvE, PvP, Combat
 |MadaoCompany | Madao Mod | 379C59C4-57A3-11EA-ACEC-52540012300A|Grand Company
-|MadaoCore | Madao Mod | 9C2963E7-34B6-426E-BC05-4306A689FDF5|Library, Madao Combat Routine, PvE, PvP, Combat, Crafting, FATEs, Fishing, Free Company, Gardening, Gathering, Gold Saucer, Grand Company, Housing, Huntlogs, Island Sanctuary, Misc Content, Raids, Relics, Retainers, Sightseeing Log, Utility, Ventures
-|MadaoCorePlus | Madao Mod | A50781AB-05EC-11EA-8DE4-52540012300A|Library, Madao Combat Routine, PvE, PvP, Combat, Crafting, FATEs, Fishing, Free Company, Gardening, Gathering, Gold Saucer, Grand Company, Housing, Huntlogs, Island Sanctuary, Misc Content, Raids, Relics, Retainers, Sightseeing Log, Utility, Ventures
-|MadaoCorePlus2 | Madao Mod | 7A7ABB16-2741-11EC-A6B1-52540012300A|Library, Madao Combat Routine, PvE, PvP, Combat, Crafting, FATEs, Fishing, Free Company, Gardening, Gathering, Gold Saucer, Grand Company, Housing, Huntlogs, Island Sanctuary, Misc Content, Raids, Relics, Retainers, Sightseeing Log, Utility, Ventures
-|MadaoCorePlus3 | Madao Mod | C87D9225-224A-11EF-BE12-0242AC14000B|Library, Madao Combat Routine, PvE, PvP, Combat, Crafting, FATEs, Fishing, Free Company, Gardening, Gathering, Gold Saucer, Grand Company, Housing, Huntlogs, Island Sanctuary, Misc Content, Raids, Relics, Retainers, Sightseeing Log, Utility, Ventures
+|MadaoCore | Madao Mod | 9C2963E7-34B6-426E-BC05-4306A689FDF5|Library, Madao Combat Routine, PvE, PvP, Combat, Crafting, FATEs, Fishing, Free Company, Gardening, Gathering, Gold Saucer, Grand Company, Housing, Hunt Marks, Island Sanctuary, Misc Content, Raids, Relics, Retainers, Sightseeing Log, Utility, Ventures
+|MadaoCorePlus | Madao Mod | A50781AB-05EC-11EA-8DE4-52540012300A|Library, Madao Combat Routine, PvE, PvP, Combat, Crafting, FATEs, Fishing, Free Company, Gardening, Gathering, Gold Saucer, Grand Company, Housing, Hunt Marks, Island Sanctuary, Misc Content, Raids, Relics, Retainers, Sightseeing Log, Utility, Ventures
+|MadaoCorePlus2 | Madao Mod | 7A7ABB16-2741-11EC-A6B1-52540012300A|Library, Madao Combat Routine, PvE, PvP, Combat, Crafting, FATEs, Fishing, Free Company, Gardening, Gathering, Gold Saucer, Grand Company, Housing, Hunt Marks, Island Sanctuary, Misc Content, Raids, Relics, Retainers, Sightseeing Log, Utility, Ventures
+|MadaoCorePlus3 | Madao Mod | C87D9225-224A-11EF-BE12-0242AC14000B|Library, Madao Combat Routine, PvE, PvP, Combat, Crafting, FATEs, Fishing, Free Company, Gardening, Gathering, Gold Saucer, Grand Company, Housing, Hunt Marks, Island Sanctuary, Misc Content, Raids, Relics, Retainers, Sightseeing Log, Utility, Ventures
 |MadaoCraft | Madao Mod | 75EE8368-60AF-4BA9-B49C-E28F1459EE25|Crafting
 |MadaoCraftLeveler | Madao Mod | 1EC7CCCC-D108-4CAD-970F-8175F12D920E|Crafting
 |MadaoCurrency | Madao Mod | 092DF0E0-784F-11EC-A4F1-52540012300A|Misc Content
@@ -256,7 +256,7 @@ Library, Advanced Combat Routine, Madao Combat Routine, PvE, PvP, Achievements, 
 |MadaoGarden | Madao Mod | BB085D0A-9976-11EC-A5AB-52540012300A|Gardening, Housing
 |MadaoGather | Madao Mod | 9C2963E7-34B6-426E-BC05-4306A689FDF6|Gathering
 |MadaoGrind | Madao Mod | AA554F0C-3219-12E8-A884-885400144006|Crafting
-|MadaoMobHunt | Madao Mod | AA554F0C-3219-12E8-A884-885400144005|Huntlogs
+|MadaoMobHunt | Madao Mod | AA554F0C-3219-12E8-A884-885400144005|Hunt Marks
 |MadaoMultiBox | Madao Mod | D4EEED00-1CD1-11EF-BE12-0242AC14000B|Utility
 |MadaoPlanner | Madao Mod | 68E914B6-1D07-11EC-A6B1-52540012300A|Utility
 |MadaoProfileGenerator | Madao Mod | 8CBF1538-7485-4B57-BF6D-0D61615B8C2E|Crafting, Utility
