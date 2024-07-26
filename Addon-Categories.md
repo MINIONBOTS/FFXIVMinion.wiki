@@ -2,7 +2,7 @@ Add at least one category to each of your addons. Try to use a general category 
 
 Tags/Categories like:
 
-Library, Advanced Combat Routine, Madao Combat Routine, PvE, PvP, Achievements, Beast Tribes, Blue Mage, Bozja, Challenge Log, Combat, Company Workshop, Crafting, Deep Dungeons, Dungeons, Duties, Eureka, FATEs, Fishing, Free Company, Frontlines, Gardening, Gathering, Glamour, Gold Saucer, Grand Company, Housing, Hunts, Huntlogs, Inventory, Island Sanctuary, Levequests, Market Board, Minions, Misc Content, Mounts, Quests, Raids, Relics, Retainers, Sightseeing Log, Squadron, Transportation, Treasure Maps, Trials, Utility, Ventures
+Library, Advanced Combat Routine, Madao Combat Routine, PvE, PvP, Achievements, Beast Tribes, Bozja, Challenge Log, Combat, Company Workshop, Crafting, Deep Dungeons, Dungeons, Duties, Eureka, FATEs, Fishing, Free Company, Frontlines, Gardening, Gathering, Glamour, Gold Saucer, Grand Company, Housing, Hunts, Huntlogs, Inventory, Island Sanctuary, Levequests, Limited Jobs (BLU / BST), Market Board, Minions, Misc Content, Mounts, Quests, Raids, Relics, Retainers, Sightseeing Log, Squadron, Transportation, Treasure Maps, Trials, Utility, Ventures
 
 ** Small edit: **ACRs/MCRs should not be put into the Raids category**, you start to step on toes on what ACR is raid worthy or not, and what are we realistically going to do to measure an ACR if it's raid worthy or not, send parses to Powder/Fx? Yea right. Just keep them out of the Raid category please. **
 
@@ -11,7 +11,7 @@ Library, Advanced Combat Routine, Madao Combat Routine, PvE, PvP, Achievements, 
 |ACRPack Dawntrail | Ace | 9FC220BC-3D61-11EF-B521-0242AC14000A|Library, Advanced Combat Routine, Crafting, Gathering
 |ACRPack Endwalker | Ace | B201AB6F-649D-11EC-A4F1-52540012300A|Library, Advanced Combat Routine, Crafting, Gathering
 |Acrpack Shadow | Ace | 89FFF582-0FC8-FD54-3D99-C29D89BEA902|Library, Advanced Combat Routine, Crafting, Gathering
-|Apprentice | Ace | 2DA37CE1-19B6-11EB-BD6B-52540012300A|Crafting, Gathering
+|Apprentice | Ace | 2DA37CE1-19B6-11EB-BD6B-52540012300A|Crafting, Gathering, Quests
 |Artisan | Ace | 36EAEDFC-1A66-11EA-A345-52540012300A|Advanced Combat Routine, Crafting
 |Creator | Ace | 0597988B-9761-11EA-AAD1-52540012300A|Crafting
 |Forager | Ace | 783A249D-6590-4B5F-BD19-A0D1DB7FF2C1|Crafting, Gathering
@@ -25,7 +25,7 @@ Library, Advanced Combat Routine, Madao Combat Routine, PvE, PvP, Achievements, 
 |Red | Ace | B28CAEC4-40A4-453A-B58F-2D054D6DBBF4|Advanced Combat Routine, PvE
 |Sage | Ace | DA6BDDAC-649D-11EC-A4F1-52540012300A|Advanced Combat Routine, PvE
 |Tango | Ace | 89FFF582-0FC8-FD54-3D99-C29D89BEA900|Advanced Combat Routine, PvE
-|AnyoneCore | Anyone | AF84B346-2D67-11EB-BD6B-52540012300A|Library, Advanced Combat Routine, PvE, Combat, Utility
+|AnyoneCore | Anyone | AF84B346-2D67-11EB-BD6B-52540012300A|Library, Advanced Combat Routine, PvE, PvP, Combat, Island Sanctuary, Raids, Utility
 |ChampionAstro | Anyone | 072D7AC8-D5E6-11EC-BAE0-52540012300A|Advanced Combat Routine, PvP
 |ChampionBard | Anyone | 78D037A3-9C68-11EB-B02D-52540012300A|Advanced Combat Routine, PvP
 |ChampionBlackMage | Anyone | FD579B11-D5E5-11EC-BAE0-52540012300A|Advanced Combat Routine, PvP
@@ -53,7 +53,7 @@ Library, Advanced Combat Routine, Madao Combat Routine, PvE, PvP, Achievements, 
 |Ultimate Reactions Pack 1 | Anyone | 59503973-5BFE-11EC-A491-52540012300A|Combat, Raids
 |Ultimate Reactions Pack 2 | Anyone | 0061367B-C14E-11EC-BAE0-52540012300A|Combat, Raids
 |Ultimate Reactions Pack 3 | Anyone | B3593F0D-9A66-11ED-9DB6-52540012300A|Combat, Raids
-|ArthurLib | Arthur Keramon | 13DC94C3-9496-11EC-A4F1-52540012300A|Library
+|ArthurLib | Arthur Keramon | 13DC94C3-9496-11EC-A4F1-52540012300A|Library, Bozja, Misc Content, Utility
 |ArthurPoetics | Arthur Keramon | D4103EFC-B261-11EC-A5AB-52540012300A|Misc Content
 |AutoTrades | Arthur Keramon | 719A5CF1-AD49-11EA-AAD1-52540012300A|Utility
 |Delubrum Reginae | Arthur Keramon | B047BA6F-229F-11EC-A6B1-52540012300A|Bozja
@@ -62,7 +62,7 @@ Library, Advanced Combat Routine, Madao Combat Routine, PvE, PvP, Achievements, 
 |Custom Delivery | Cypher | 323E552C-FE16-11EE-BE12-0242AC14000B|Misc Content
 |Cypher Craft | Cypher | A5FCFEBD-C321-11ED-9DB6-52540012300A|Crafting
 |Cypher Ocean Fishing | Cypher | FAA9488F-1E2B-11EE-8BAD-0242AC140005|Fishing, Gathering
-|CypherCore | Cypher | 114CA234-6E2F-11EC-A4F1-52540012300A|Library, Madao Combat Routine, PvE
+|CypherCore | Cypher | 114CA234-6E2F-11EC-A4F1-52540012300A|Library, Madao Combat Routine, PvE, PvP, Crafting, Fishing, Gathering, Misc Content, Utility
 |MCR_Cypher_AST PVP | Cypher | D3C866E6-6263-11ED-BFAC-52540012300A|Madao Combat Routine, PvP
 |MCR_Cypher_BLM PVP | Cypher | 7FA53DFE-569F-11ED-BFAC-52540012300A|Madao Combat Routine, PvP
 |MCR_Cypher_BRD PVP | Cypher | E1D35652-5390-11ED-BFAC-52540012300A|Madao Combat Routine, PvP
@@ -85,7 +85,7 @@ Library, Advanced Combat Routine, Madao Combat Routine, PvE, PvP, Achievements, 
 |MCR_Cypher_WHM PVP | Cypher | 881FBC80-5A83-11ED-BFAC-52540012300A|Madao Combat Routine, PvP
 |DenvoCore | Denvo | B957FBFA-64C6-11ED-BFAC-52540012300A|Library
 |Battle Leve | Exmachinas | 48D40638-BFAE-11EC-BAE0-52540012300A|Levequests
-|BlueMagicLeving | Exmachinas | 7C8BD595-1D3E-11EC-A6B1-52540012300A|Blue Mage
+|BlueMagicLeving | Exmachinas | 7C8BD595-1D3E-11EC-A6B1-52540012300A|Limited Jobs (BLU / BST)
 |Desynthesis | Exmachinas | 174E42BB-B3E5-11EC-A5AB-52540012300A|Utility
 |Discard | Exmachinas | 637721EA-B18A-11EC-A5AB-52540012300A|Utility
 |Exmachinas ACR Upgrade | Exmachinas | 3F3552F8-346D-11EF-BE12-0242AC14000B|Advanced Combat Routine
@@ -108,7 +108,7 @@ Library, Advanced Combat Routine, Madao Combat Routine, PvE, PvP, Achievements, 
 |ExmachinasGunbreaker | Exmachinas | 0FB882E7-7A0D-11ED-9CA7-52540012300A|Advanced Combat Routine
 |ExmachinasHealer Bundle | Exmachinas | A36AC9D2-B6B6-11ED-9DB6-52540012300A|Advanced Combat Routine
 |ExmachinasHelper | Exmachinas | 8C212F4B-2810-11EC-A6B1-52540012300A|Utility
-|ExmachinasLib | Exmachinas | F771641F-CCEF-11EB-B02D-52540012300A|Library, Advanced Combat Routine, Beast Tribes, Blue Mage, Eureka, Grand Company, Levequests, Raids, Retainers, Utility, Ventures
+|ExmachinasLib | Exmachinas | F771641F-CCEF-11EB-B02D-52540012300A|Library, Advanced Combat Routine, Beast Tribes, Combat, Eureka, Grand Company, Levequests, Limited Jobs (BLU / BST), Misc Content, Raids, Relics, Retainers, Utility, Ventures
 |ExmachinasMachinist | Exmachinas | F4D7A672-7A0C-11ED-9CA7-52540012300A|Advanced Combat Routine
 |ExmachinasMagical Ranged Bundle 2 | Exmachinas | 88797424-346D-11EF-BE12-0242AC14000B|Advanced Combat Routine
 |ExmachinasMeleeDPS Bundle 2 | Exmachinas | 61DF368C-346D-11EF-BE12-0242AC14000B|Advanced Combat Routine
@@ -149,7 +149,7 @@ Library, Advanced Combat Routine, Madao Combat Routine, PvE, PvP, Achievements, 
 |Dungeon Master HW Pack 1 | HusbandoMax | 217720A4-51DC-11ED-BFAC-52540012300A|Duties
 |Dungeon Master HW Pack 2 | HusbandoMax | 9A1869E6-95A9-11ED-9DB6-52540012300A|Duties
 |Dungeon Master ShB Pack 1 | HusbandoMax | 57FFF582-10C8-1FE4-3D33-81FD89BEA699|Duties
-|Dungeon Master Squadron Pack 1 | HusbandoMax | AFA097DD-3B75-11EA-A345-52540012300A|Duties
+|Dungeon Master Squadron Pack 1 | HusbandoMax | AFA097DD-3B75-11EA-A345-52540012300A|Duties, Squadron
 |Dungeon Master StB Pack 1 | HusbandoMax | 39A0F6C3-02AE-11EE-8BAD-0242AC140005|Duties
 |Dungeon Master StB Pack 2 | HusbandoMax | A5021078-7E1E-11EE-8BAD-0242AC140005|Duties
 |Dungeon Master Variant Pack 1 | HusbandoMax | 6930A978-7B9D-11ED-9CA7-52540012300A|Duties
@@ -163,30 +163,30 @@ Library, Advanced Combat Routine, Madao Combat Routine, PvE, PvP, Achievements, 
 |Fates | HusbandoMax | 06A8C4EB-51E1-11ED-BFAC-52540012300A|FATEs
 |Gardening | HusbandoMax | 57EA115B-6B24-4228-8560-80E28A964068|Gardening, Housing
 |GoldSaucer | HusbandoMax | 6270AD62-1CAE-11E8-A884-52540012300A|Gold Saucer
-|Husbandos Toolbox | HusbandoMax | 8D7F323D-2E87-4A48-8BE5-053C8EA42CFF|Library, Advanced Combat Routine, PvE, PvP, Deep Dungeons, Duties, Eureka, FATEs, Fishing, Gardening, Gathering, Gold Saucer, Housing, Island Sanctuary, Misc Content, Utility
-|Husbandos Toolbox Plus | HusbandoMax | 57EA115B-6B24-4228-8560-80E28A964069|Library, Advanced Combat Routine, PvE, PvP, Deep Dungeons, Duties, Eureka, FATEs, Fishing, Gardening, Gathering, Gold Saucer, Housing, Island Sanctuary, Misc Content, Utility
+|Husbandos Toolbox | HusbandoMax | 8D7F323D-2E87-4A48-8BE5-053C8EA42CFF|Library, Advanced Combat Routine, PvE, PvP, Deep Dungeons, Duties, Eureka, FATEs, Fishing, Gardening, Gathering, Gold Saucer, Housing, Island Sanctuary, Misc Content, Squadron, Utility
+|Husbandos Toolbox Plus | HusbandoMax | 57EA115B-6B24-4228-8560-80E28A964069|Library, Advanced Combat Routine, PvE, PvP, Deep Dungeons, Duties, Eureka, FATEs, Fishing, Gardening, Gathering, Gold Saucer, Housing, Island Sanctuary, Misc Content, Squadron, Utility
 |Island Sanctuary | HusbandoMax | 843A1106-25CA-11ED-BFAC-52540012300A|Island Sanctuary
 |Looting | HusbandoMax | 56C60B3C-DEA6-4182-8D23-A2DDB9866AD2|Misc Content
 |Ocean Fishing | HusbandoMax | F76D17E7-0CA5-11EC-BF7D-52540012300A|Fishing, Gathering
 |PVP-Astragalos | HusbandoMax | 5D1F1295-0C18-42A4-ADF9-490C6222796D|PvP
 |PVP-Shatter | HusbandoMax | C4F0D328-F797-4DBF-B00B-511C7891E165|PvP
 |Teleporter | HusbandoMax | B9732D93-9001-41CD-8745-E320EFD5C3BF|Utility
-|JadkayCore | Jadkay | C1ACA93D-7069-11EC-A4F1-52540012300A|Library
+|JadkayCore | Jadkay | C1ACA93D-7069-11EC-A4F1-52540012300A|Library, Madao Combat Routine
 |Moogle Telegraphs | Kali | 10CA27DB-76AF-11EC-A4F1-52540012300A|Combat, Raids
 |KDF Trust Quest Expansion 1 | kitanoi | CA46CDBF-9000-11ED-9DB6-52540012300A|Duties
-|KitanoiFuncs | kitanoi | 1AF76B61-B542-11EA-AAD1-52540012300A|Utility, Library
+|KitanoiFuncs | kitanoi | 1AF76B61-B542-11EA-AAD1-52540012300A|Library, Utility
 |KitanoiInventoryManagement | kitanoi | 5220445D-BD1B-11EA-AAD1-52540012300A|Inventory
-|KitanoiPartyFollow | kitanoi | 1E122E01-11E0-11EB-A373-52540012300A|Combat
-|Kitanois Dungeon Framework | kitanoi | 369DC2A7-3305-11EB-BD6B-52540012300A|Dungeons, Duties
-|Kitanois Dungeon Framework Dawntrail | kitanoi | 4CE04917-1D95-11EF-BE12-0242AC14000B|Dungeons, Duties
-|Advanced Fish Skill | Kumima | F151A623-FB3D-11EB-BF7D-52540012300A|Fishing
-|Advanced Fish Skill DT | Kumima | 89DFF58F-3DC3-11EF-B521-0242AC14000A|Fishing
-|KumimaCore | Kumima | F5B091F6-8661-11EB-B02D-52540012300A|Library
+|KitanoiPartyFollow | kitanoi | 1E122E01-11E0-11EB-A373-52540012300A|Combat, Utility
+|Kitanois Dungeon Framework | kitanoi | 369DC2A7-3305-11EB-BD6B-52540012300A|Duties
+|Kitanois Dungeon Framework Dawntrail | kitanoi | 4CE04917-1D95-11EF-BE12-0242AC14000B|Duties
+|Advanced Fish Skill | Kumima | F151A623-FB3D-11EB-BF7D-52540012300A|Fishing, Gathering
+|Advanced Fish Skill DT | Kumima | 89DFF58F-3DC3-11EF-B521-0242AC14000A|Fishing, Gathering
+|KumimaCore | Kumima | F5B091F6-8661-11EB-B02D-52540012300A|Library, Fishing, Gathering, Gold Saucer
 |TripleTriadNpc | Kumima | 5D4CC241-4B75-11EC-A6B1-52540012300A|Gold Saucer
 |TripleTriadNpc DT | Kumima | BAE399B9-3DC2-11EF-B521-0242AC14000A|Gold Saucer
-|Lattys 1-50 Questpack | Latty79 | 7B039EE4-393D-11E5-AD49-A2B0631DAC50|Quests
+|Lattys 1-50 Questpack | Latty79 |7B039EE4-393D-11E5-AD49-A2B0631DAC50|Quests
 |Lattys 1-70 Questpack | Latty79 | 10097B1D-6848-4E75-8F4D-54A227DCDD66|Quests
-|Lattys 50-60 Questpack | Latty79 | 91DBA9F0-61B9-11E5-B6DD-2AD1F2E18425|Quests
+|Lattys 50-60 Questpack | Latty79 |91DBA9F0-61B9-11E5-B6DD-2AD1F2E18425|Quests
 |Lattys 60-70 Questpack | Latty79 | 7203D8CA-D004-406E-BF29-65527C007665|Quests
 |Lattys 70-80 Questpack | Latty79 | 2759A982-0B0C-80FF-F08D-8F0A2FD89BEA|Quests
 |Lattys 80-90 Questpack | Latty79 | 93EE4763-6188-11EC-A4F1-52540012300A|Quests
@@ -198,7 +198,7 @@ Library, Advanced Combat Routine, Madao Combat Routine, PvE, PvP, Achievements, 
 |MashHunt | Madakai | 7BD49D7E-8C95-11EB-B02D-52540012300A|Hunts
 |MashHunt DT | Madakai | BAE70B65-483E-11EF-B521-0242AC14000A|Hunts
 |MashInspect | Madakai | DB53856B-44BB-11EE-8BAD-0242AC140005|Utility
-|MashLib | Madakai | B028AD98-5198-11EB-BD6B-52540012300A|Library
+|MashLib | Madakai | B028AD98-5198-11EB-BD6B-52540012300A|Library, Crafting, Gathering, Hunts, Retainers
 |MashMacros | Madakai | 2ED7EA99-5FEC-11EB-BD6B-52540012300A|Utility
 |MashToolbox | Madakai | 48980096-933E-11ED-9DB6-52540012300A|Retainers, Utility
 |CypherBLM DT | Madao Mod | B461686E-37A2-11EF-BE12-0242AC14000B|Madao Combat Routine, PvE, PvP
@@ -241,7 +241,7 @@ Library, Advanced Combat Routine, Madao Combat Routine, PvE, PvP, Achievements, 
 |JadKay WAR DT upgrade | Madao Mod | 2E566AF7-37A6-11EF-BE12-0242AC14000B|Madao Combat Routine, PvE, PvP
 |JadKay WHM DT | Madao Mod | 65F2E328-37A5-11EF-BE12-0242AC14000B|Madao Combat Routine, PvE, PvP
 |JadKay WHM DT upgrade | Madao Mod | 27245321-37A6-11EF-BE12-0242AC14000B|Madao Combat Routine, PvE, PvP
-|MadaoCombat | Madao Mod | 467EB8CC-77B4-11E9-ACC9-525400123111|Madao Combat Routine, Combat
+|MadaoCombat | Madao Mod | 467EB8CC-77B4-11E9-ACC9-525400123111|Madao Combat Routine, PvE, PvP, Combat
 |MadaoCompany | Madao Mod | 379C59C4-57A3-11EA-ACEC-52540012300A|Grand Company
 |MadaoCore | Madao Mod | 9C2963E7-34B6-426E-BC05-4306A689FDF5|Library, Madao Combat Routine, PvE, PvP, Combat, Crafting, FATEs, Fishing, Free Company, Gardening, Gathering, Gold Saucer, Grand Company, Housing, Huntlogs, Island Sanctuary, Misc Content, Raids, Relics, Retainers, Sightseeing Log, Utility, Ventures
 |MadaoCorePlus | Madao Mod | A50781AB-05EC-11EA-8DE4-52540012300A|Library, Madao Combat Routine, PvE, PvP, Combat, Crafting, FATEs, Fishing, Free Company, Gardening, Gathering, Gold Saucer, Grand Company, Housing, Huntlogs, Island Sanctuary, Misc Content, Raids, Relics, Retainers, Sightseeing Log, Utility, Ventures
@@ -252,33 +252,33 @@ Library, Advanced Combat Routine, Madao Combat Routine, PvE, PvP, Achievements, 
 |MadaoCurrency | Madao Mod | 092DF0E0-784F-11EC-A4F1-52540012300A|Misc Content
 |Madaofate | Madao Mod | CBF6843A-19D2-48CC-BE43-18F6E1FF63CC|FATEs
 |MadaoFC | Madao Mod | 6A6D20DA-1759-11EE-8BAD-0242AC140005|Free Company
-|MadaoFisher | Madao Mod | 696D140E-5FEC-11EB-BD6B-52540012300A|Fishing
+|MadaoFisher | Madao Mod | 696D140E-5FEC-11EB-BD6B-52540012300A|Fishing, Gathering
 |MadaoGarden | Madao Mod | BB085D0A-9976-11EC-A5AB-52540012300A|Gardening, Housing
 |MadaoGather | Madao Mod | 9C2963E7-34B6-426E-BC05-4306A689FDF6|Gathering
 |MadaoGrind | Madao Mod | AA554F0C-3219-12E8-A884-885400144006|Crafting
 |MadaoMobHunt | Madao Mod | AA554F0C-3219-12E8-A884-885400144005|Huntlogs
 |MadaoMultiBox | Madao Mod | D4EEED00-1CD1-11EF-BE12-0242AC14000B|Utility
 |MadaoPlanner | Madao Mod | 68E914B6-1D07-11EC-A6B1-52540012300A|Utility
-|MadaoProfileGenerator | Madao Mod | 8CBF1538-7485-4B57-BF6D-0D61615B8C2E|Utility
+|MadaoProfileGenerator | Madao Mod | 8CBF1538-7485-4B57-BF6D-0D61615B8C2E|Crafting, Utility
 |MadaoResplendent | Madao Mod | 159B7E44-F0D6-11EE-BE12-0242AC14000B|Relics
 |MadaoRetainerAdvance | Madao Mod | 96507C86-28EC-4E2E-937D-D86443A29AFC|Retainers, Ventures
 |MadaoRetainerLeveling | Madao Mod | 457EB80C-77B4-11E9-ACC9-52540012300A|Retainers
 |MadaoSightseeing | Madao Mod | FC95BD4D-E50F-11EE-BE12-0242AC14000B|Sightseeing Log
 |MadaoSkySteel | Madao Mod | 46BAF5BA-D231-11EE-BE12-0242AC14000B|Misc Content
-|MadaoSpear | Madao Mod | 194F6578-784F-11EC-A4F1-52540012300A|Fishing
+|MadaoSpear | Madao Mod | 194F6578-784F-11EC-A4F1-52540012300A|Fishing, Gathering
 |MadaoSplendorous | Madao Mod | 5F18158D-D231-11EE-BE12-0242AC14000B|Relics
 |MCR Madao PLD | Madao Mod | 4CB577F9-6EF6-11EC-A4F1-52540012300A|Madao Combat Routine, PvE
-|MCR_Cypher_BLU_DPS | Madao Mod | C60ED967-1C6D-11ED-BAE0-52540012300A|Madao Combat Routine, PvE
-|MCR_Cypher_BLU_HEAL | Madao Mod | A9EF1D5E-29F7-11ED-BFAC-52540012300A|Madao Combat Routine, PvE
-|MCR_Cypher_BLU_TANK | Madao Mod | 3981B2E6-425E-11ED-BFAC-52540012300A|Madao Combat Routine, PvE
+|MCR_Cypher_BLU_DPS | Madao Mod | C60ED967-1C6D-11ED-BAE0-52540012300A|Madao Combat Routine, PvE, Limited Jobs (BLU / BST)
+|MCR_Cypher_BLU_HEAL | Madao Mod | A9EF1D5E-29F7-11ED-BFAC-52540012300A|Madao Combat Routine, PvE, Limited Jobs (BLU / BST)
+|MCR_Cypher_BLU_TANK | Madao Mod | 3981B2E6-425E-11ED-BFAC-52540012300A|Madao Combat Routine, PvE, Limited Jobs (BLU / BST)
 |MCR_Key_Simulator | Madao Mod | B0A7EE2A-F4AD-11E9-8DE4-52540012300A|Utility
 |mcr_PvP | Madao Mod | 2996F849-1FE7-11EA-A345-52540012300A|PvP
 |MCR_Reaction | Madao Mod | BCC8824C-F4AD-11E9-8DE4-52540012300A|Combat, Raids
 |Ms Sanctuary | Madao Mod | 97FCDB14-276D-11ED-BFAC-52540012300A|Island Sanctuary
-|A Golden Opportunity Helper | mistahmikey | A6188260-DAD4-11EE-BE12-0242AC14000B|Blue Mage
+|A Golden Opportunity Helper | mistahmikey | A6188260-DAD4-11EE-BE12-0242AC14000B|Limited Jobs (BLU / BST)
 |Island Sanctuary Helper | mistahmikey | 41378B19-3CEB-11ED-BFAC-52540012300A|Island Sanctuary
 |MaterialGirl | mistahmikey | 6938A3BF-2DDD-11ED-BFAC-52540012300A|Inventory
-|MistahMikeysLib | mistahmikey | B4036F61-1890-11EB-A373-52540012300A|Library
+|MistahMikeysLib | mistahmikey | B4036F61-1890-11EB-A373-52540012300A|Library, Housing, Inventory, Island Sanctuary, Limited Jobs (BLU / BST), Transportation, Utility
 |Squatter Lottery Helper | mistahmikey | 33D6B3F4-59DC-11ED-BFAC-52540012300A|Housing
 |Squatter Lottery Helper Update | mistahmikey | 4D623D3C-59DC-11ED-BFAC-52540012300A|Housing
 |Taximan | mistahmikey | 1FFDD42D-76CF-11ED-9CA7-52540012300A|Transportation
@@ -286,30 +286,30 @@ Library, Advanced Combat Routine, Madao Combat Routine, PvE, PvP, Achievements, 
 |Text Command Helper | mistahmikey | B8B989A1-3096-11EE-8BAD-0242AC140005|Utility
 |AetheryteHelper | mushroom | 13DD210A-00FD-11ED-BAE0-52540012300A|Misc Content
 |Bozjan resistance | mushroom | 8915E547-E032-11ED-8BAD-0242AC140005|Bozja
-|CC Analyzer | mushroom | 398460FF-3B0C-11ED-BFAC-52540012300A|Utility
-|CompanyAction | mushroom | FB538772-9A5A-11EE-BE12-0242AC14000B|Grand Company, Utility
+|CC Analyzer | mushroom | 398460FF-3B0C-11ED-BFAC-52540012300A|PvP
+|CompanyAction | mushroom | FB538772-9A5A-11EE-BE12-0242AC14000B|Grand Company
 |Dalamuding | mushroom | B41AEA66-461B-11ED-BFAC-52540012300A|Utility
 |EZ EMahjong | mushroom | 7E68164B-48B5-11EE-8BAD-0242AC140005|Gold Saucer
 |GambitCore | mushroom | A6AF3B08-D15D-11EE-BE12-0242AC14000B|Library
 |GATEAssister | mushroom | FAA3E7B5-09A5-11ED-BAE0-52540012300A|Gold Saucer
-|Get Hoarder | mushroom | F04B26C3-1EFD-11ED-BFAC-52540012300A|Utility
+|Get Hoarder | mushroom | F04B26C3-1EFD-11ED-BFAC-52540012300A|Deep Dungeons
 |Island Builders | mushroom | F6083C76-822B-11ED-9DB6-52540012300A|Island Sanctuary
 |LoVM | mushroom | CE5FA5A7-27D0-11EF-BE12-0242AC14000B|Gold Saucer
 |MenuBar | mushroom | 808E943C-9C3A-11EE-BE12-0242AC14000B|Utility
 |MouseOverAbilityPro | mushroom | 1FE60EAE-00FD-11ED-BAE0-52540012300A|Utility
-|Spell Book | mushroom | F74D8392-23AD-11EE-8BAD-0242AC140005|Blue Mage
+|Spell Book | mushroom | F74D8392-23AD-11EE-8BAD-0242AC140005|Limited Jobs (BLU / BST)
 |TextEraser | mushroom | 5126BDAC-90EB-11EE-BE12-0242AC14000B|Utility
 |TTOpen Tournament | mushroom | 494F5276-B428-11ED-9DB6-52540012300A|Gold Saucer
 |XHB Simulator | mushroom | 755D0F7A-550E-11ED-BFAC-52540012300A|Utility
 |NilsReactionCore | nil | 317327B8-7E1E-11EA-B871-52540012300A|Combat, Utility
 |NoriHelper | Nori | D27C6E36-8E7A-11EC-A4F1-52540012300A|Utility
-|NoriLib | Nori | EC6DC13F-542F-11EC-A6B1-52540012300A|Library, PvP
+|NoriLib | Nori | EC6DC13F-542F-11EC-A6B1-52540012300A|Library, PvP, Utility
 |NoriPvPCore | Nori | 00B05BEC-5430-11EC-A6B1-52540012300A|PvP
 |NoriPvPLeader | Nori | 0F3915A5-5430-11EC-A6B1-52540012300A|PvP
-|cherryCore | Onslaught | C37EB30E-E81E-11EE-BE12-0242AC14000B|Library
+|cherryCore | Onslaught | C37EB30E-E81E-11EE-BE12-0242AC14000B|Library, Utility
 |cherryTelegram | Onslaught | E1F7E2AE-E81E-11EE-BE12-0242AC14000B|Utility
-|Argus | Rikudou | 42DFADA8-3DBF-11EA-A345-52540012300A|Utility
-|ArgusDraws+ | Rikudou | 3A4D6DB3-6A42-11ED-BFAC-52540012300A|Utility
+|Argus | Rikudou | 42DFADA8-3DBF-11EA-A345-52540012300A|Library, Raids, Utility
+|ArgusDraws+ | Rikudou | 3A4D6DB3-6A42-11ED-BFAC-52540012300A|Library, Raids, Utility
 |RikuDNC3 | Rikudou | 9E85613C-4853-11EF-B521-0242AC14000A|Advanced Combat Routine, PvE
 |RikuDNC3 - Upgrade | Rikudou | AF3B4201-4853-11EF-B521-0242AC14000A|Advanced Combat Routine, PvE
 |RikuDRG3 | Rikudou | C0488A6D-4853-11EF-B521-0242AC14000A|Advanced Combat Routine, PvE
@@ -324,9 +324,9 @@ Library, Advanced Combat Routine, Madao Combat Routine, PvE, PvP, Achievements, 
 |RikuPLD3 - Upgrade | Rikudou | 0008DDF0-4854-11EF-B521-0242AC14000A|Advanced Combat Routine, PvE
 |RikuRDM3 | Rikudou | 1DBA13C7-4854-11EF-B521-0242AC14000A|Advanced Combat Routine, PvE
 |TensorBinds | Rikudou | 0C158690-F57A-11E9-8DE4-52540012300A|Utility
-|TensorCore | Rikudou | 9EA6C9F3-CC7F-11E9-8DE4-52540012300A|Library, Advanced Combat Routine, PvE, Combat
-|TensorDrift | Rikudou | D6C9D355-5EB4-11EA-B871-52540012300A|Advanced Combat Routine, Utility
-|TensorLoader | Rikudou | CD84DF2D-BFAC-11EC-BAE0-52540012300A|Advanced Combat Routine, Utility
+|TensorCore | Rikudou | 9EA6C9F3-CC7F-11E9-8DE4-52540012300A|Library, Advanced Combat Routine, PvE, Combat, Raids
+|TensorDrift | Rikudou | D6C9D355-5EB4-11EA-B871-52540012300A|Advanced Combat Routine, Raids, Utility
+|TensorLoader | Rikudou | CD84DF2D-BFAC-11EC-BAE0-52540012300A|Advanced Combat Routine, PvE, Combat, Raids, Utility
 |TensorMagnum3 | Rikudou | 291C2778-4854-11EF-B521-0242AC14000A|Advanced Combat Routine, PvE
 |TensorMagnum3 - Upgrade | Rikudou | 2E736F07-4854-11EF-B521-0242AC14000A|Advanced Combat Routine, PvE
 |TensorReactions | Rikudou | 1DC66DE7-3912-11EA-A345-52540012300A|Combat, Raids, Utility
@@ -338,15 +338,15 @@ Library, Advanced Combat Routine, Madao Combat Routine, PvE, PvP, Achievements, 
 |TensorRuin3 - Upgrade | Rikudou | 59CF6D81-4854-11EF-B521-0242AC14000A|Advanced Combat Routine, PvE
 |TensorWeeb3 | Rikudou | 6162FB2D-4854-11EF-B521-0242AC14000A|Advanced Combat Routine, PvE
 |TensorWeeb3 - Upgrade | Rikudou | 66345108-4854-11EF-B521-0242AC14000A|Advanced Combat Routine, PvE
-|L2KDF | rinnzakkar | C0D27656-0189-11EC-BF7D-52540012300A|Duties, Quests, Utility
-|RinnLib | rinnzakkar | 8646F952-0181-11EC-BF7D-52540012300A|Library
-|1-80 All Class Quest | sebbs | AAA64CAC-6354-1AE5-BA7F-3B2A2AEC0AC3|Quests
-|60-70 Stormblood Class Quests | sebbs | E8CC4C08-709A-4E2E-A7B0-822286CABC03|Quests
+|L2KDF | rinnzakkar | C0D27656-0189-11EC-BF7D-52540012300A|Duties, Quests
+|RinnLib | rinnzakkar | 8646F952-0181-11EC-BF7D-52540012300A|Library, Duties, Quests
+|1-80 All Class Quest | sebbs | AAA64CAC-6354-1AE5-BA7F-3B2A2AEC0AC3|Gathering, Quests
+|60-70 Stormblood Class Quests | sebbs | E8CC4C08-709A-4E2E-A7B0-822286CABC03|Gathering, Quests
 |60-70 Stormblood Gathering | sebbs | 8962C195-75F8-4102-9A70-7134215D9D47|Gathering
-|70-80 All Class Quest | sebbs | BBB64CAC-F354-11E5-BA7F-5B2A2AECC765|Quests
-|Dawntrail Class Pack | sebbs | 0133C3F3-41C1-11EF-B521-0242AC14000A|Library
-|Endwalker Class Pack | sebbs | AD656DD3-5BF0-11EC-A491-52540012300A|Library
-|SebbsLib | sebbs | 874875D4-0487-11EA-8DE4-52540012300A|Library, Advanced Combat Routine, PvP, Crafting, Gathering
+|70-80 All Class Quest | sebbs | BBB64CAC-F354-11E5-BA7F-5B2A2AECC765|Gathering, Quests
+|Dawntrail Class Pack | sebbs | 0133C3F3-41C1-11EF-B521-0242AC14000A|Gathering, Quests
+|Endwalker Class Pack | sebbs | AD656DD3-5BF0-11EC-A491-52540012300A|Gathering, Quests
+|SebbsLib | sebbs | 874875D4-0487-11EA-8DE4-52540012300A|Library, Advanced Combat Routine, PvE, Crafting, Gathering, Quests, Utility
 |Taskmanager | sebbs | 63A5555A-AB39-11E8-99CD-ABC400123001|Utility
 |TF RPR Reactions | wheea | 274BC12F-D1DF-11EC-BAE0-52540012300A|Combat, Utility
 |WxlfeeCore | Wxlfee | 77CE85F1-E859-11EE-BE12-0242AC14000B|Library, Advanced Combat Routine, Utility
@@ -370,7 +370,7 @@ Library, Advanced Combat Routine, Madao Combat Routine, PvE, PvP, Achievements, 
 |SallyGNB DT | xSalice | 8897F89D-346F-11EF-BE12-0242AC14000B|Advanced Combat Routine, PvE
 |SallyHeals | xSalice | 85E76C58-D7C0-11EA-B869-52540012300A|Advanced Combat Routine, PvE
 |SallyHeals DT | xSalice | 9583144B-346F-11EF-BE12-0242AC14000B|Advanced Combat Routine, PvE
-|SallyLib | xSalice | EC2A2F22-2ADB-11EA-A345-52540012300A|Library
+|SallyLib | xSalice | EC2A2F22-2ADB-11EA-A345-52540012300A|Library, Advanced Combat Routine, PvE
 |SallyMCH | xSalice | 0D8E9E30-EBFE-11EC-BAE0-52540012300A|Advanced Combat Routine, PvE
 |SallyMCH DT | xSalice | A9E50A7D-346F-11EF-BE12-0242AC14000B|Advanced Combat Routine, PvE
 |SallyMNK | xSalice | BD452636-AD41-11EA-AAD1-52540012300A|Advanced Combat Routine, PvE
