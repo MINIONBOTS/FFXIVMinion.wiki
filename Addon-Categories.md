@@ -8,9 +8,9 @@ Library, Advanced Combat Routine, Madao Combat Routine, PvE, PvP, Achievements, 
 
 | Name  | Owner      | Id             |Categories / Tags                   | 
 | ------ | ---------------- | -------------------------- |----------------------------------------------------- |
-|ACRPack Dawntrail | Ace | 9FC220BC-3D61-11EF-B521-0242AC14000A|Library, Advanced Combat Routine, Crafting, Gathering
-|ACRPack Endwalker | Ace | B201AB6F-649D-11EC-A4F1-52540012300A|Library, Advanced Combat Routine, Crafting, Gathering
-|Acrpack Shadow | Ace | 89FFF582-0FC8-FD54-3D99-C29D89BEA902|Library, Advanced Combat Routine, Crafting, Gathering
+|ACRPack Dawntrail | Ace | 9FC220BC-3D61-11EF-B521-0242AC14000A|Library, Advanced Combat Routine, PvE, Crafting, Gathering
+|ACRPack Endwalker | Ace | B201AB6F-649D-11EC-A4F1-52540012300A|Library, Advanced Combat Routine, PvE, Crafting, Gathering
+|Acrpack Shadow | Ace | 89FFF582-0FC8-FD54-3D99-C29D89BEA902|Library, Advanced Combat Routine, PvE, Crafting, Gathering
 |Apprentice | Ace | 2DA37CE1-19B6-11EB-BD6B-52540012300A|Crafting, Gathering, Quests
 |Artisan | Ace | 36EAEDFC-1A66-11EA-A345-52540012300A|Advanced Combat Routine, Crafting
 |Creator | Ace | 0597988B-9761-11EA-AAD1-52540012300A|Crafting
@@ -88,7 +88,7 @@ Library, Advanced Combat Routine, Madao Combat Routine, PvE, PvP, Achievements, 
 |BlueMagicLeving | Exmachinas | 7C8BD595-1D3E-11EC-A6B1-52540012300A|Limited Jobs (BLU / BST)
 |Desynthesis | Exmachinas | 174E42BB-B3E5-11EC-A5AB-52540012300A|Utility
 |Discard | Exmachinas | 637721EA-B18A-11EC-A5AB-52540012300A|Utility
-|Exmachinas ACR Upgrade | Exmachinas | 3F3552F8-346D-11EF-BE12-0242AC14000B|Advanced Combat Routine
+|Exmachinas ACR Upgrade | Exmachinas | 3F3552F8-346D-11EF-BE12-0242AC14000B|Advanced Combat Routine, PvE
 |Exmachinas GetGils V1.0 | Exmachinas | 06FA40FD-333E-11ED-BFAC-52540012300A|Utility
 |Exmachinas Tribal - A Realm Reborn | Exmachinas | F3CD899F-FBA0-11EC-BAE0-52540012300A|Beast Tribes
 |Exmachinas Tribal - EndWalker | Exmachinas | DD09CD22-EBCB-11EC-BAE0-52540012300A|Beast Tribes
@@ -97,42 +97,42 @@ Library, Advanced Combat Routine, Madao Combat Routine, PvE, PvP, Achievements, 
 |Exmachinas Tribal - Stormblood | Exmachinas | 0D75ED82-FBA1-11EC-BAE0-52540012300A|Beast Tribes
 |Exmachinas Tribal -DawnTrail | Exmachinas | 5415AB96-0C4D-11EF-BE12-0242AC14000B|Beast Tribes
 |Exmachinas_Rabbit_Ice_Fire | Exmachinas | 0580968E-05B7-11EC-BF7D-52540012300A|Eureka
-|ExmachinasAstrologian | Exmachinas | 61438E9B-8696-11ED-9DB6-52540012300A|Advanced Combat Routine
+|ExmachinasAstrologian | Exmachinas | 61438E9B-8696-11ED-9DB6-52540012300A|Advanced Combat Routine, PvE
 |ExmachinasAutoMvp | Exmachinas | 7462F02A-C386-11EB-B02D-52540012300A|Misc Content
-|ExmachinasBard | Exmachinas | 3C2DB07C-7A0D-11ED-9CA7-52540012300A|Advanced Combat Routine
-|ExmachinasBlackMage | Exmachinas | 1F65E4F3-7A0D-11ED-9CA7-52540012300A|Advanced Combat Routine
-|ExmachinasDancer | Exmachinas | 02FD3522-7A0D-11ED-9CA7-52540012300A|Advanced Combat Routine
-|ExmachinasDarkKnight | Exmachinas | 9F5B98EE-7186-11ED-9CA7-52540012300A|Advanced Combat Routine
-|ExmachinasDragoon | Exmachinas | 22856CD4-8696-11ED-9DB6-52540012300A|Advanced Combat Routine
+|ExmachinasBard | Exmachinas | 3C2DB07C-7A0D-11ED-9CA7-52540012300A|Advanced Combat Routine, PvE
+|ExmachinasBlackMage | Exmachinas | 1F65E4F3-7A0D-11ED-9CA7-52540012300A|Advanced Combat Routine, PvE
+|ExmachinasDancer | Exmachinas | 02FD3522-7A0D-11ED-9CA7-52540012300A|Advanced Combat Routine, PvE
+|ExmachinasDarkKnight | Exmachinas | 9F5B98EE-7186-11ED-9CA7-52540012300A|Advanced Combat Routine, PvE
+|ExmachinasDragoon | Exmachinas | 22856CD4-8696-11ED-9DB6-52540012300A|Advanced Combat Routine, PvE
 |ExmachinasGrandCompany | Exmachinas | CB4457E2-E650-11EB-BF7D-52540012300A|Grand Company
-|ExmachinasGunbreaker | Exmachinas | 0FB882E7-7A0D-11ED-9CA7-52540012300A|Advanced Combat Routine
-|ExmachinasHealer Bundle | Exmachinas | A36AC9D2-B6B6-11ED-9DB6-52540012300A|Advanced Combat Routine
+|ExmachinasGunbreaker | Exmachinas | 0FB882E7-7A0D-11ED-9CA7-52540012300A|Advanced Combat Routine, PvE
+|ExmachinasHealer Bundle | Exmachinas | A36AC9D2-B6B6-11ED-9DB6-52540012300A|Advanced Combat Routine, PvE
 |ExmachinasHelper | Exmachinas | 8C212F4B-2810-11EC-A6B1-52540012300A|Utility
-|ExmachinasLib | Exmachinas | F771641F-CCEF-11EB-B02D-52540012300A|Library, Advanced Combat Routine, Beast Tribes, Combat, Eureka, Grand Company, Levequests, Limited Jobs (BLU / BST), Misc Content, Raids, Relics, Retainers, Utility, Ventures
-|ExmachinasMachinist | Exmachinas | F4D7A672-7A0C-11ED-9CA7-52540012300A|Advanced Combat Routine
-|ExmachinasMagical Ranged Bundle 2 | Exmachinas | 88797424-346D-11EF-BE12-0242AC14000B|Advanced Combat Routine
-|ExmachinasMeleeDPS Bundle 2 | Exmachinas | 61DF368C-346D-11EF-BE12-0242AC14000B|Advanced Combat Routine
-|ExmachinasMonk | Exmachinas | 331529D0-8696-11ED-9DB6-52540012300A|Advanced Combat Routine
+|ExmachinasLib | Exmachinas | F771641F-CCEF-11EB-B02D-52540012300A|Library, Advanced Combat Routine, PvE, Beast Tribes, Combat, Eureka, Grand Company, Levequests, Limited Jobs (BLU / BST), Misc Content, Raids, Relics, Retainers, Utility, Ventures
+|ExmachinasMachinist | Exmachinas | F4D7A672-7A0C-11ED-9CA7-52540012300A|Advanced Combat Routine, PvE
+|ExmachinasMagical Ranged Bundle 2 | Exmachinas | 88797424-346D-11EF-BE12-0242AC14000B|Advanced Combat Routine, PvE
+|ExmachinasMeleeDPS Bundle 2 | Exmachinas | 61DF368C-346D-11EF-BE12-0242AC14000B|Advanced Combat Routine, PvE
+|ExmachinasMonk | Exmachinas | 331529D0-8696-11ED-9DB6-52540012300A|Advanced Combat Routine, PvE
 |ExmachinasMReactions | Exmachinas | BCDFAE16-DAA3-11EC-BAE0-52540012300A|Combat, Raids
-|ExmachinasNinja | Exmachinas | 82D450CD-7186-11ED-9CA7-52540012300A|Advanced Combat Routine
-|ExmachinasPaladian | Exmachinas | E7714B3F-7A0C-11ED-9CA7-52540012300A|Advanced Combat Routine
-|ExmachinasPhysical Ranged Bundle | Exmachinas | C2A54552-B6B6-11ED-9DB6-52540012300A|Advanced Combat Routine
-|ExmachinasPictomancer | Exmachinas | 263C338D-3475-11EF-BE12-0242AC14000B|Advanced Combat Routine
-|ExmachinasReaper | Exmachinas | 46E52025-8696-11ED-9DB6-52540012300A|Advanced Combat Routine
-|ExmachinasRedMage | Exmachinas | D939760D-7185-11ED-9CA7-52540012300A|Advanced Combat Routine
+|ExmachinasNinja | Exmachinas | 82D450CD-7186-11ED-9CA7-52540012300A|Advanced Combat Routine, PvE
+|ExmachinasPaladian | Exmachinas | E7714B3F-7A0C-11ED-9CA7-52540012300A|Advanced Combat Routine, PvE
+|ExmachinasPhysical Ranged Bundle | Exmachinas | C2A54552-B6B6-11ED-9DB6-52540012300A|Advanced Combat Routine, PvE
+|ExmachinasPictomancer | Exmachinas | 263C338D-3475-11EF-BE12-0242AC14000B|Advanced Combat Routine, PvE
+|ExmachinasReaper | Exmachinas | 46E52025-8696-11ED-9DB6-52540012300A|Advanced Combat Routine, PvE
+|ExmachinasRedMage | Exmachinas | D939760D-7185-11ED-9CA7-52540012300A|Advanced Combat Routine, PvE
 |ExmachinasRelic Weapons | Exmachinas | 55D9E4B4-A617-11ED-9DB6-52540012300A|Relics
 |ExmachinasRelic Weapons HW | Exmachinas | 828C11A6-B693-11ED-9DB6-52540012300A|Relics
 |ExmachinasRelic Weapons SB | Exmachinas | 7AD00952-B693-11ED-9DB6-52540012300A|Relics
 |ExmachinasRelic Weapons SHB | Exmachinas | 712E43D3-B693-11ED-9DB6-52540012300A|Relics
 |ExmachinasRetainer | Exmachinas | B0A55C1F-92FF-11EC-A4F1-52540012300A|Retainers, Ventures
-|ExmachinasSage | Exmachinas | 7E8C76DE-8696-11ED-9DB6-52540012300A|Advanced Combat Routine
-|ExmachinasSamurai | Exmachinas | B5A76025-7186-11ED-9CA7-52540012300A|Advanced Combat Routine
-|ExmachinasScholar | Exmachinas | 6E40A0D8-8696-11ED-9DB6-52540012300A|Advanced Combat Routine
-|ExmachinasSummoner | Exmachinas | 2CAE3DE7-7A0D-11ED-9CA7-52540012300A|Advanced Combat Routine
-|ExmachinasTank Bundle | Exmachinas | DDEE5836-B6B6-11ED-9DB6-52540012300A|Advanced Combat Routine
-|ExmachinasViper | Exmachinas | 13613023-3475-11EF-BE12-0242AC14000B|Advanced Combat Routine
-|ExmachinasWarrior | Exmachinas | 97D4C568-5F4D-11ED-BFAC-52540012300A|Advanced Combat Routine
-|ExmachinasWhiteMage | Exmachinas | 53A8F067-8696-11ED-9DB6-52540012300A|Advanced Combat Routine
+|ExmachinasSage | Exmachinas | 7E8C76DE-8696-11ED-9DB6-52540012300A|Advanced Combat Routine, PvE
+|ExmachinasSamurai | Exmachinas | B5A76025-7186-11ED-9CA7-52540012300A|Advanced Combat Routine, PvE
+|ExmachinasScholar | Exmachinas | 6E40A0D8-8696-11ED-9DB6-52540012300A|Advanced Combat Routine, PvE
+|ExmachinasSummoner | Exmachinas | 2CAE3DE7-7A0D-11ED-9CA7-52540012300A|Advanced Combat Routine, PvE
+|ExmachinasTank Bundle | Exmachinas | DDEE5836-B6B6-11ED-9DB6-52540012300A|Advanced Combat Routine, PvE
+|ExmachinasViper | Exmachinas | 13613023-3475-11EF-BE12-0242AC14000B|Advanced Combat Routine, PvE
+|ExmachinasWarrior | Exmachinas | 97D4C568-5F4D-11ED-BFAC-52540012300A|Advanced Combat Routine, PvE
+|ExmachinasWhiteMage | Exmachinas | 53A8F067-8696-11ED-9DB6-52540012300A|Advanced Combat Routine, PvE
 |Gather Leve | Exmachinas | 91064128-C39B-11EC-BAE0-52540012300A|Levequests
 |ScammersList | Exmachinas | 0B8AACB8-CCF0-11EB-B02D-52540012300A|Utility
 |HoldogCore | holdog | 2FCF24F0-7C28-11EC-A4F1-52540012300A|Library
@@ -325,7 +325,7 @@ Library, Advanced Combat Routine, Madao Combat Routine, PvE, PvP, Achievements, 
 |RikuRDM3 | Rikudou | 1DBA13C7-4854-11EF-B521-0242AC14000A|Advanced Combat Routine, PvE
 |TensorBinds | Rikudou | 0C158690-F57A-11E9-8DE4-52540012300A|Utility
 |TensorCore | Rikudou | 9EA6C9F3-CC7F-11E9-8DE4-52540012300A|Library, Advanced Combat Routine, PvE, Combat, Raids
-|TensorDrift | Rikudou | D6C9D355-5EB4-11EA-B871-52540012300A|Advanced Combat Routine, Raids, Utility
+|TensorDrift | Rikudou | D6C9D355-5EB4-11EA-B871-52540012300A|Raids, Utility
 |TensorLoader | Rikudou | CD84DF2D-BFAC-11EC-BAE0-52540012300A|Advanced Combat Routine, PvE, Combat, Raids, Utility
 |TensorMagnum3 | Rikudou | 291C2778-4854-11EF-B521-0242AC14000A|Advanced Combat Routine, PvE
 |TensorMagnum3 - Upgrade | Rikudou | 2E736F07-4854-11EF-B521-0242AC14000A|Advanced Combat Routine, PvE
@@ -349,7 +349,7 @@ Library, Advanced Combat Routine, Madao Combat Routine, PvE, PvP, Achievements, 
 |SebbsLib | sebbs | 874875D4-0487-11EA-8DE4-52540012300A|Library, Advanced Combat Routine, PvE, Crafting, Gathering, Quests, Utility
 |Taskmanager | sebbs | 63A5555A-AB39-11E8-99CD-ABC400123001|Utility
 |TF RPR Reactions | wheea | 274BC12F-D1DF-11EC-BAE0-52540012300A|Combat, Utility
-|WxlfeeCore | Wxlfee | 77CE85F1-E859-11EE-BE12-0242AC14000B|Library, Advanced Combat Routine, Utility
+|WxlfeeCore | Wxlfee | 77CE85F1-E859-11EE-BE12-0242AC14000B|Library, Advanced Combat Routine, PvE, Utility
 |SallyAST | xSalice | 08B18D27-77E2-11EA-B871-52540012300A|Advanced Combat Routine, PvE
 |SallyAST DT | xSalice | 370373BA-346E-11EF-BE12-0242AC14000B|Advanced Combat Routine, PvE
 |SallyBLM | xSalice | DD08C8E3-AA24-11EA-AAD1-52540012300A|Advanced Combat Routine, PvE
