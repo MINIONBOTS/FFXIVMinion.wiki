@@ -2,7 +2,7 @@ Add at least one category to each of your addons. Try to use a general category 
 
 Tags/Categories like:
 
-Library, Advanced Combat Routine, Madao Combat Routine, PvE, PvP, Achievements, Beast Tribes, Bozja, Challenge Log, Combat, Company Workshop, Crafting, Deep Dungeons, Dungeons, Duties, Eureka, FATEs, Fishing, Free Company, Frontlines, Gardening, Gathering, Glamour, Gold Saucer, Grand Company, Housing, Hunts, Hunt Marks, Inventory, Island Sanctuary, Levequests, Limited Jobs (BLU / BST), Market Board, Minions, Misc Content, Mounts, Quests, Raids, Relics, Retainers, Sightseeing Log, Squadron, Transportation, Treasure Maps, Trials, Utility, Ventures
+Library, Advanced Combat Routine, Madao Combat Routine, PvE, PvP, Achievements, Beast Tribes, Bozja, Challenge Log, Combat, Company Workshop, Crafting, Deep Dungeons, Dungeons, Duties, Eureka, FATEs, Fishing, Free Company, Frontlines, Gardening, Gathering, Glamour, Gold Saucer, Grand Company, Housing, Hunts, Hunt Marks, Inventory, Island Sanctuary, Levequests, Limited Jobs (BLU / BST), Market Board, Minions, Misc Content, Mounts, Quests, Raids, Relics, Retainers, Sightseeing Log, Squadron, Transportation, Treasure Maps, Trials, Trusts, Utility, Ventures
 
 ** Small edit: **ACRs/MCRs should not be put into the Raids category**, you start to step on toes on what ACR is raid worthy or not, and what are we realistically going to do to measure an ACR if it's raid worthy or not, send parses to Powder/Fx? Yea right. Just keep them out of the Raid category please. **
 
@@ -141,20 +141,20 @@ Library, Advanced Combat Routine, Madao Combat Routine, PvE, PvP, Achievements, 
 |Deep Dungeon Pack 1 | HusbandoMax | A50AC4F6-26EF-11EE-8BAD-0242AC140005|Deep Dungeons
 |Deep Dungeon Pack 2 | HusbandoMax | B6B592CC-26EF-11EE-8BAD-0242AC140005|Deep Dungeons
 |DeepDungeon | HusbandoMax | AAADABF5-BB36-11E8-BB55-265400123ADC|Deep Dungeons
-|Dungeon Master ARR Pack 1 | HusbandoMax | 7C113630-C17A-11EC-BAE0-52540012300A|Duties
-|Dungeon Master ARR Pack 2 | HusbandoMax | 2DD6AD0E-51DC-11ED-BFAC-52540012300A|Duties
-|Dungeon Master DT Pack 1 | HusbandoMax | F59A7638-3851-11EF-BE12-0242AC14000B|Duties
-|Dungeon Master EW Pack 1 | HusbandoMax | 4F57DDF0-5772-11EC-A6B1-52540012300A|Duties
-|Dungeon Master EW Pack 2 | HusbandoMax | 86C8C956-C17A-11EC-BAE0-52540012300A|Duties
-|Dungeon Master HW Pack 1 | HusbandoMax | 217720A4-51DC-11ED-BFAC-52540012300A|Duties
-|Dungeon Master HW Pack 2 | HusbandoMax | 9A1869E6-95A9-11ED-9DB6-52540012300A|Duties
-|Dungeon Master ShB Pack 1 | HusbandoMax | 57FFF582-10C8-1FE4-3D33-81FD89BEA699|Duties
+|Dungeon Master ARR Pack 1 | HusbandoMax | 7C113630-C17A-11EC-BAE0-52540012300A|Duties, Trusts
+|Dungeon Master ARR Pack 2 | HusbandoMax | 2DD6AD0E-51DC-11ED-BFAC-52540012300A|Duties, Trusts
+|Dungeon Master DT Pack 1 | HusbandoMax | F59A7638-3851-11EF-BE12-0242AC14000B|Duties, Trusts
+|Dungeon Master EW Pack 1 | HusbandoMax | 4F57DDF0-5772-11EC-A6B1-52540012300A|Duties, Trusts
+|Dungeon Master EW Pack 2 | HusbandoMax | 86C8C956-C17A-11EC-BAE0-52540012300A|Duties, Trusts
+|Dungeon Master HW Pack 1 | HusbandoMax | 217720A4-51DC-11ED-BFAC-52540012300A|Duties, Trusts
+|Dungeon Master HW Pack 2 | HusbandoMax | 9A1869E6-95A9-11ED-9DB6-52540012300A|Duties, Trusts
+|Dungeon Master ShB Pack 1 | HusbandoMax | 57FFF582-10C8-1FE4-3D33-81FD89BEA699|Duties, Trusts
 |Dungeon Master Squadron Pack 1 | HusbandoMax | AFA097DD-3B75-11EA-A345-52540012300A|Duties, Squadron
-|Dungeon Master StB Pack 1 | HusbandoMax | 39A0F6C3-02AE-11EE-8BAD-0242AC140005|Duties
-|Dungeon Master StB Pack 2 | HusbandoMax | A5021078-7E1E-11EE-8BAD-0242AC140005|Duties
-|Dungeon Master Variant Pack 1 | HusbandoMax | 6930A978-7B9D-11ED-9CA7-52540012300A|Duties
-|Dungeon Master Variant Pack 2 | HusbandoMax | 062B04A5-26CB-11EE-8BAD-0242AC140005|Duties
-|Dungeon Master Variant Pack 3 | HusbandoMax | CB87BED6-7BCC-11EE-8BAD-0242AC140005|Duties
+|Dungeon Master StB Pack 1 | HusbandoMax | 39A0F6C3-02AE-11EE-8BAD-0242AC140005|Duties, Trusts
+|Dungeon Master StB Pack 2 | HusbandoMax | A5021078-7E1E-11EE-8BAD-0242AC140005|Duties, Trusts
+|Dungeon Master Variant Pack 1 | HusbandoMax | 6930A978-7B9D-11ED-9CA7-52540012300A|Duties, Trusts
+|Dungeon Master Variant Pack 2 | HusbandoMax | 062B04A5-26CB-11EE-8BAD-0242AC140005|Duties, Trusts
+|Dungeon Master Variant Pack 3 | HusbandoMax | CB87BED6-7BCC-11EE-8BAD-0242AC140005|Duties, Trusts
 |Eureka | HusbandoMax | 516A0396-A5DD-45F9-BF62-3F6A1E7501F4|Eureka
 |EurekaHydatos | HusbandoMax | AAADABF5-BB36-11E8-BB55-265400123CCC|Eureka
 |EurekaPagos | HusbandoMax | B48DABF4-BB36-11E8-BB55-52540012300A|Eureka
@@ -163,8 +163,8 @@ Library, Advanced Combat Routine, Madao Combat Routine, PvE, PvP, Achievements, 
 |Fates | HusbandoMax | 06A8C4EB-51E1-11ED-BFAC-52540012300A|FATEs
 |Gardening | HusbandoMax | 57EA115B-6B24-4228-8560-80E28A964068|Gardening, Housing
 |GoldSaucer | HusbandoMax | 6270AD62-1CAE-11E8-A884-52540012300A|Gold Saucer
-|Husbandos Toolbox | HusbandoMax | 8D7F323D-2E87-4A48-8BE5-053C8EA42CFF|Library, Advanced Combat Routine, PvE, PvP, Deep Dungeons, Duties, Eureka, FATEs, Fishing, Gardening, Gathering, Gold Saucer, Housing, Island Sanctuary, Misc Content, Squadron, Utility
-|Husbandos Toolbox Plus | HusbandoMax | 57EA115B-6B24-4228-8560-80E28A964069|Library, Advanced Combat Routine, PvE, PvP, Deep Dungeons, Duties, Eureka, FATEs, Fishing, Gardening, Gathering, Gold Saucer, Housing, Island Sanctuary, Misc Content, Squadron, Utility
+|Husbandos Toolbox | HusbandoMax | 8D7F323D-2E87-4A48-8BE5-053C8EA42CFF|Library, Advanced Combat Routine, PvE, PvP, Deep Dungeons, Duties, Eureka, FATEs, Fishing, Gardening, Gathering, Gold Saucer, Housing, Island Sanctuary, Misc Content, Squadron, Trusts, Utility
+|Husbandos Toolbox Plus | HusbandoMax | 57EA115B-6B24-4228-8560-80E28A964069|Library, Advanced Combat Routine, PvE, PvP, Deep Dungeons, Duties, Eureka, FATEs, Fishing, Gardening, Gathering, Gold Saucer, Housing, Island Sanctuary, Misc Content, Squadron, Trusts, Utility
 |Island Sanctuary | HusbandoMax | 843A1106-25CA-11ED-BFAC-52540012300A|Island Sanctuary
 |Looting | HusbandoMax | 56C60B3C-DEA6-4182-8D23-A2DDB9866AD2|Misc Content
 |Ocean Fishing | HusbandoMax | F76D17E7-0CA5-11EC-BF7D-52540012300A|Fishing, Gathering
@@ -173,12 +173,12 @@ Library, Advanced Combat Routine, Madao Combat Routine, PvE, PvP, Achievements, 
 |Teleporter | HusbandoMax | B9732D93-9001-41CD-8745-E320EFD5C3BF|Utility
 |JadkayCore | Jadkay | C1ACA93D-7069-11EC-A4F1-52540012300A|Library, Madao Combat Routine
 |Moogle Telegraphs | Kali | 10CA27DB-76AF-11EC-A4F1-52540012300A|Combat, Raids
-|KDF Trust Quest Expansion 1 | kitanoi | CA46CDBF-9000-11ED-9DB6-52540012300A|Duties
-|KitanoiFuncs | kitanoi | 1AF76B61-B542-11EA-AAD1-52540012300A|Library, Combat, Duties, Inventory, Squadron, Utility
+|KDF Trust Quest Expansion 1 | kitanoi | CA46CDBF-9000-11ED-9DB6-52540012300A|Duties, Trusts
+|KitanoiFuncs | kitanoi | 1AF76B61-B542-11EA-AAD1-52540012300A|Library, Combat, Duties, Inventory, Squadron, Trusts, Utility
 |KitanoiInventoryManagement | kitanoi | 5220445D-BD1B-11EA-AAD1-52540012300A|Inventory
 |KitanoiPartyFollow | kitanoi | 1E122E01-11E0-11EB-A373-52540012300A|Combat, Utility
-|Kitanois Dungeon Framework | kitanoi | 369DC2A7-3305-11EB-BD6B-52540012300A|Duties, Squadron
-|Kitanois Dungeon Framework Dawntrail | kitanoi | 4CE04917-1D95-11EF-BE12-0242AC14000B|Duties
+|Kitanois Dungeon Framework | kitanoi | 369DC2A7-3305-11EB-BD6B-52540012300A|Duties, Squadron, Trusts
+|Kitanois Dungeon Framework Dawntrail | kitanoi | 4CE04917-1D95-11EF-BE12-0242AC14000B|Duties, Trusts
 |Advanced Fish Skill | Kumima | F151A623-FB3D-11EB-BF7D-52540012300A|Fishing, Gathering
 |Advanced Fish Skill DT | Kumima | 89DFF58F-3DC3-11EF-B521-0242AC14000A|Fishing, Gathering
 |KumimaCore | Kumima | F5B091F6-8661-11EB-B02D-52540012300A|Library, Fishing, Gathering, Gold Saucer
