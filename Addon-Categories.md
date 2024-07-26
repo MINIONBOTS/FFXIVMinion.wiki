@@ -184,7 +184,9 @@ Library, Advanced Combat Routine, Madao Combat Routine, PvE, PvP, Achievements, 
 |KumimaCore | Kumima | F5B091F6-8661-11EB-B02D-52540012300A|Library
 |TripleTriadNpc | Kumima | 5D4CC241-4B75-11EC-A6B1-52540012300A|Gold Saucer
 |TripleTriadNpc DT | Kumima | BAE399B9-3DC2-11EF-B521-0242AC14000A|Gold Saucer
+|Lattys 1-50 Questpack | Latty79 | 7B039EE4-393D-11E5-AD49-A2B0631DAC50|Quests
 |Lattys 1-70 Questpack | Latty79 | 10097B1D-6848-4E75-8F4D-54A227DCDD66|Quests
+|Lattys 50-60 Questpack | Latty79 | 91DBA9F0-61B9-11E5-B6DD-2AD1F2E18425|Quests
 |Lattys 60-70 Questpack | Latty79 | 7203D8CA-D004-406E-BF29-65527C007665|Quests
 |Lattys 70-80 Questpack | Latty79 | 2759A982-0B0C-80FF-F08D-8F0A2FD89BEA|Quests
 |Lattys 80-90 Questpack | Latty79 | 93EE4763-6188-11EC-A4F1-52540012300A|Quests
