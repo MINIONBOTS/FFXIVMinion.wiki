@@ -174,10 +174,10 @@ Library, Advanced Combat Routine, Madao Combat Routine, PvE, PvP, Achievements, 
 |JadkayCore | Jadkay | C1ACA93D-7069-11EC-A4F1-52540012300A|Library, Madao Combat Routine
 |Moogle Telegraphs | Kali | 10CA27DB-76AF-11EC-A4F1-52540012300A|Combat, Raids
 |KDF Trust Quest Expansion 1 | kitanoi | CA46CDBF-9000-11ED-9DB6-52540012300A|Duties
-|KitanoiFuncs | kitanoi | 1AF76B61-B542-11EA-AAD1-52540012300A|Library, Utility
+|KitanoiFuncs | kitanoi | 1AF76B61-B542-11EA-AAD1-52540012300A|Library, Combat, Duties, Inventory, Squadron, Utility
 |KitanoiInventoryManagement | kitanoi | 5220445D-BD1B-11EA-AAD1-52540012300A|Inventory
 |KitanoiPartyFollow | kitanoi | 1E122E01-11E0-11EB-A373-52540012300A|Combat, Utility
-|Kitanois Dungeon Framework | kitanoi | 369DC2A7-3305-11EB-BD6B-52540012300A|Duties
+|Kitanois Dungeon Framework | kitanoi | 369DC2A7-3305-11EB-BD6B-52540012300A|Duties, Squadron
 |Kitanois Dungeon Framework Dawntrail | kitanoi | 4CE04917-1D95-11EF-BE12-0242AC14000B|Duties
 |Advanced Fish Skill | Kumima | F151A623-FB3D-11EB-BF7D-52540012300A|Fishing, Gathering
 |Advanced Fish Skill DT | Kumima | 89DFF58F-3DC3-11EF-B521-0242AC14000A|Fishing, Gathering
