@@ -62,7 +62,7 @@ Library, Advanced Combat Routine, Madao Combat Routine, PvE, PvP, Achievements, 
 |Custom Delivery | Cypher | 323E552C-FE16-11EE-BE12-0242AC14000B|Misc Content
 |Cypher Craft | Cypher | A5FCFEBD-C321-11ED-9DB6-52540012300A|Crafting
 |Cypher Ocean Fishing | Cypher | FAA9488F-1E2B-11EE-8BAD-0242AC140005|Fishing, Gathering
-|CypherCore | Cypher | 114CA234-6E2F-11EC-A4F1-52540012300A|Library, Madao Combat Routine, PvE, PvP, Crafting, Fishing, Gathering, Misc Content, Utility
+|CypherCore | Cypher | 114CA234-6E2F-11EC-A4F1-52540012300A|Library,Advanced Combat Routine, Madao Combat Routine, PvE, PvP, Crafting, Fishing, Gathering, Misc Content, Utility
 |MCR_Cypher_AST PVP | Cypher | D3C866E6-6263-11ED-BFAC-52540012300A|Advanced Combat Routine, Madao Combat Routine, PvP
 |MCR_Cypher_BLM PVP | Cypher | 7FA53DFE-569F-11ED-BFAC-52540012300A|Advanced Combat Routine, Madao Combat Routine, PvP
 |MCR_Cypher_BRD PVP | Cypher | E1D35652-5390-11ED-BFAC-52540012300A|Advanced Combat Routine, Madao Combat Routine, PvP
@@ -171,7 +171,7 @@ Library, Advanced Combat Routine, Madao Combat Routine, PvE, PvP, Achievements, 
 |PVP-Astragalos | HusbandoMax | 5D1F1295-0C18-42A4-ADF9-490C6222796D|PvP
 |PVP-Shatter | HusbandoMax | C4F0D328-F797-4DBF-B00B-511C7891E165|PvP
 |Teleporter | HusbandoMax | B9732D93-9001-41CD-8745-E320EFD5C3BF|Utility
-|JadkayCore | Jadkay | C1ACA93D-7069-11EC-A4F1-52540012300A|Library, Madao Combat Routine
+|JadkayCore | Jadkay | C1ACA93D-7069-11EC-A4F1-52540012300A|Library, Advanced Combat Routine, Madao Combat Routine
 |Moogle Telegraphs | Kali | 10CA27DB-76AF-11EC-A4F1-52540012300A|Combat, Raids
 |KDF Trust Quest Expansion 1 | kitanoi | CA46CDBF-9000-11ED-9DB6-52540012300A|Duties, Trusts
 |KitanoiFuncs | kitanoi | 1AF76B61-B542-11EA-AAD1-52540012300A|Library, Combat, Duties, Inventory, Squadron, Trusts, Utility
