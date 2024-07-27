@@ -242,7 +242,7 @@ Library, Advanced Combat Routine, Madao Combat Routine, PvE, PvP, Achievements, 
 |JadKay WHM DT | Madao Mod | 65F2E328-37A5-11EF-BE12-0242AC14000B|Advanced Combat Routine, Madao Combat Routine, PvE
 |JadKay WHM DT upgrade | Madao Mod | 27245321-37A6-11EF-BE12-0242AC14000B|Advanced Combat Routine, Madao Combat Routine, PvE
 |MadaoCombat | Madao Mod | 467EB8CC-77B4-11E9-ACC9-525400123111|Library, Advanced Combat Routine, Madao Combat Routine, PvE, Combat
-|MadaoCompany | Madao Mod | 379C59C4-57A3-11EA-ACEC-52540012300A|Grand Company
+|MadaoCompany | Madao Mod | 379C59C4-57A3-11EA-ACEC-52540012300A|PvE, Crafting, Free Company, Utility
 |MadaoCore | Madao Mod | 9C2963E7-34B6-426E-BC05-4306A689FDF5|Library, Advanced Combat Routine, Madao Combat Routine, PvE, PvP, Combat, Crafting, FATEs, Fishing, Free Company, Gardening, Gathering, Gold Saucer, Grand Company, Housing, Hunt Marks, Island Sanctuary, Misc Content, Raids, Relics, Retainers, Sightseeing Log, Utility, Ventures
 |MadaoCorePlus | Madao Mod | A50781AB-05EC-11EA-8DE4-52540012300A|Library, PvE, Crafting, Fishing, Gathering, Misc Content, Utility
 |MadaoCorePlus2 | Madao Mod | 7A7ABB16-2741-11EC-A6B1-52540012300A|Library, PvE, Gold Saucer, Misc Content, Utility
