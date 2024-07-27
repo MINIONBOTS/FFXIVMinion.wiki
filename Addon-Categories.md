@@ -63,26 +63,26 @@ Library, Advanced Combat Routine, Madao Combat Routine, PvE, PvP, Achievements, 
 |Cypher Craft | Cypher | A5FCFEBD-C321-11ED-9DB6-52540012300A|Crafting
 |Cypher Ocean Fishing | Cypher | FAA9488F-1E2B-11EE-8BAD-0242AC140005|Fishing, Gathering
 |CypherCore | Cypher | 114CA234-6E2F-11EC-A4F1-52540012300A|Library, Madao Combat Routine, PvE, PvP, Crafting, Fishing, Gathering, Misc Content, Utility
-|MCR_Cypher_AST PVP | Cypher | D3C866E6-6263-11ED-BFAC-52540012300A|Madao Combat Routine, PvP
-|MCR_Cypher_BLM PVP | Cypher | 7FA53DFE-569F-11ED-BFAC-52540012300A|Madao Combat Routine, PvP
-|MCR_Cypher_BRD PVP | Cypher | E1D35652-5390-11ED-BFAC-52540012300A|Madao Combat Routine, PvP
-|MCR_Cypher_BundlePvP | Cypher | 36FE9E5E-67DF-11ED-BFAC-52540012300A|Madao Combat Routine, PvP
-|MCR_Cypher_DNC PVP | Cypher | 6D152EE7-5A83-11ED-BFAC-52540012300A|Madao Combat Routine, PvP
-|MCR_Cypher_DRG PVP | Cypher | AF464F86-61B8-11ED-BFAC-52540012300A|Madao Combat Routine, PvP
-|MCR_Cypher_DRK PVP | Cypher | DAACFD8A-6263-11ED-BFAC-52540012300A|Madao Combat Routine, PvP
-|MCR_Cypher_GNB PVP | Cypher | 7894B216-569F-11ED-BFAC-52540012300A|Madao Combat Routine, PvP
-|MCR_Cypher_MCH PVP | Cypher | F3B51830-5390-11ED-BFAC-52540012300A|Madao Combat Routine, PvP
-|MCR_Cypher_MNK PvP | Cypher | FAF730F1-5390-11ED-BFAC-52540012300A|Madao Combat Routine, PvP
-|MCR_Cypher_NIN PVP | Cypher | 0360C9B3-5391-11ED-BFAC-52540012300A|Madao Combat Routine, PvP
-|MCR_Cypher_PAL PVP | Cypher | E07ABD6D-6263-11ED-BFAC-52540012300A|Madao Combat Routine, PvP
-|MCR_Cypher_RDM PVP | Cypher | B5B61522-4FBC-11ED-BFAC-52540012300A|Madao Combat Routine, PvP
-|MCR_Cypher_RPR PVP | Cypher | 798017FD-5A83-11ED-BFAC-52540012300A|Madao Combat Routine, PvP
-|MCR_Cypher_SAM PVP | Cypher | 805B5FD9-5A83-11ED-BFAC-52540012300A|Madao Combat Routine, PvP
-|MCR_Cypher_SCH PVP | Cypher | BFEE6EE5-61B8-11ED-BFAC-52540012300A|Madao Combat Routine, PvP
-|MCR_Cypher_SGE PVP | Cypher | E80E597E-6263-11ED-BFAC-52540012300A|Madao Combat Routine, PvP
-|MCR_Cypher_SMN PVP | Cypher | ED1F32ED-6263-11ED-BFAC-52540012300A|Madao Combat Routine, PvP
-|MCR_Cypher_WAR PVP | Cypher | 6E5C8B09-569F-11ED-BFAC-52540012300A|Madao Combat Routine, PvP
-|MCR_Cypher_WHM PVP | Cypher | 881FBC80-5A83-11ED-BFAC-52540012300A|Madao Combat Routine, PvP
+|MCR_Cypher_AST PVP | Cypher | D3C866E6-6263-11ED-BFAC-52540012300A|Advanced Combat Routine, Madao Combat Routine, PvP
+|MCR_Cypher_BLM PVP | Cypher | 7FA53DFE-569F-11ED-BFAC-52540012300A|Advanced Combat Routine, Madao Combat Routine, PvP
+|MCR_Cypher_BRD PVP | Cypher | E1D35652-5390-11ED-BFAC-52540012300A|Advanced Combat Routine, Madao Combat Routine, PvP
+|MCR_Cypher_BundlePvP | Cypher | 36FE9E5E-67DF-11ED-BFAC-52540012300A|Advanced Combat Routine, Madao Combat Routine, PvP
+|MCR_Cypher_DNC PVP | Cypher | 6D152EE7-5A83-11ED-BFAC-52540012300A|Advanced Combat Routine, Madao Combat Routine, PvP
+|MCR_Cypher_DRG PVP | Cypher | AF464F86-61B8-11ED-BFAC-52540012300A|Advanced Combat Routine, Madao Combat Routine, PvP
+|MCR_Cypher_DRK PVP | Cypher | DAACFD8A-6263-11ED-BFAC-52540012300A|Advanced Combat Routine, Madao Combat Routine, PvP
+|MCR_Cypher_GNB PVP | Cypher | 7894B216-569F-11ED-BFAC-52540012300A|Advanced Combat Routine, Madao Combat Routine, PvP
+|MCR_Cypher_MCH PVP | Cypher | F3B51830-5390-11ED-BFAC-52540012300A|Advanced Combat Routine, Madao Combat Routine, PvP
+|MCR_Cypher_MNK PvP | Cypher | FAF730F1-5390-11ED-BFAC-52540012300A|Advanced Combat Routine, Madao Combat Routine, PvP
+|MCR_Cypher_NIN PVP | Cypher | 0360C9B3-5391-11ED-BFAC-52540012300A|Advanced Combat Routine, Madao Combat Routine, PvP
+|MCR_Cypher_PAL PVP | Cypher | E07ABD6D-6263-11ED-BFAC-52540012300A|Advanced Combat Routine, Madao Combat Routine, PvP
+|MCR_Cypher_RDM PVP | Cypher | B5B61522-4FBC-11ED-BFAC-52540012300A|Advanced Combat Routine, Madao Combat Routine, PvP
+|MCR_Cypher_RPR PVP | Cypher | 798017FD-5A83-11ED-BFAC-52540012300A|Advanced Combat Routine, Madao Combat Routine, PvP
+|MCR_Cypher_SAM PVP | Cypher | 805B5FD9-5A83-11ED-BFAC-52540012300A|Advanced Combat Routine, Madao Combat Routine, PvP
+|MCR_Cypher_SCH PVP | Cypher | BFEE6EE5-61B8-11ED-BFAC-52540012300A|Advanced Combat Routine, Madao Combat Routine, PvP
+|MCR_Cypher_SGE PVP | Cypher | E80E597E-6263-11ED-BFAC-52540012300A|Advanced Combat Routine, Madao Combat Routine, PvP
+|MCR_Cypher_SMN PVP | Cypher | ED1F32ED-6263-11ED-BFAC-52540012300A|Advanced Combat Routine, Madao Combat Routine, PvP
+|MCR_Cypher_WAR PVP | Cypher | 6E5C8B09-569F-11ED-BFAC-52540012300A|Advanced Combat Routine, Madao Combat Routine, PvP
+|MCR_Cypher_WHM PVP | Cypher | 881FBC80-5A83-11ED-BFAC-52540012300A|Advanced Combat Routine, Madao Combat Routine, PvP
 |DenvoCore | Denvo | B957FBFA-64C6-11ED-BFAC-52540012300A|Library
 |Battle Leve | Exmachinas | 48D40638-BFAE-11EC-BAE0-52540012300A|Levequests
 |BlueMagicLeving | Exmachinas | 7C8BD595-1D3E-11EC-A6B1-52540012300A|Limited Jobs (BLU / BST)
@@ -201,52 +201,52 @@ Library, Advanced Combat Routine, Madao Combat Routine, PvE, PvP, Achievements, 
 |MashLib | Madakai | B028AD98-5198-11EB-BD6B-52540012300A|Library, Crafting, Gathering, Hunts, Retainers
 |MashMacros | Madakai | 2ED7EA99-5FEC-11EB-BD6B-52540012300A|Utility
 |MashToolbox | Madakai | 48980096-933E-11ED-9DB6-52540012300A|Retainers, Utility
-|CypherBLM DT | Madao Mod | B461686E-37A2-11EF-BE12-0242AC14000B|Madao Combat Routine, PvE
-|CypherBLM DT upgrade | Madao Mod | 7AF70226-37A4-11EF-BE12-0242AC14000B|Madao Combat Routine, PvE
-|CypherBRD DT | Madao Mod | CB41054D-37A2-11EF-BE12-0242AC14000B|Madao Combat Routine, PvE
-|CypherBRD DT upgrade | Madao Mod | 835E14AC-37A4-11EF-BE12-0242AC14000B|Madao Combat Routine, PvE
-|CypherBundle DT | Madao Mod | 183A1A02-37A4-11EF-BE12-0242AC14000B|Madao Combat Routine, PvE
-|CypherBundle DT upgrade | Madao Mod | CA8B013E-37A4-11EF-BE12-0242AC14000B|Madao Combat Routine, PvE
-|CypherDNC DT | Madao Mod | D8ACA65D-37A2-11EF-BE12-0242AC14000B|Madao Combat Routine, PvE
-|CypherDNC DT upgrade | Madao Mod | 8B6E9D33-37A4-11EF-BE12-0242AC14000B|Madao Combat Routine, PvE
-|CypherMCH DT | Madao Mod | E5DB1015-37A3-11EF-BE12-0242AC14000B|Madao Combat Routine, PvE
-|CypherMCH DT upgrade | Madao Mod | 94A30272-37A4-11EF-BE12-0242AC14000B|Madao Combat Routine, PvE
-|CypherMNK DT | Madao Mod | EB96BFF9-37A3-11EF-BE12-0242AC14000B|Madao Combat Routine, PvE
-|CypherMNK DT upgrade | Madao Mod | 9EB196C4-37A4-11EF-BE12-0242AC14000B|Madao Combat Routine, PvE
-|CypherNIN DT | Madao Mod | F3225F5E-37A3-11EF-BE12-0242AC14000B|Madao Combat Routine, PvE
-|CypherNIN DT upgrade | Madao Mod | AACF0806-37A4-11EF-BE12-0242AC14000B|Madao Combat Routine, PvE
-|CypherPCT DT | Madao Mod | F9B1E24D-37A3-11EF-BE12-0242AC14000B|Madao Combat Routine, PvE
-|CypherRDM DT | Madao Mod | FE7FF46D-37A3-11EF-BE12-0242AC14000B|Madao Combat Routine, PvE
-|CypherRDM DT upgrade | Madao Mod | B2159EDD-37A4-11EF-BE12-0242AC14000B|Madao Combat Routine, PvE
-|CypherRPR DT | Madao Mod | 04A75560-37A4-11EF-BE12-0242AC14000B|Madao Combat Routine, PvE
-|CypherRPR DT upgrade | Madao Mod | BE076ED5-37A4-11EF-BE12-0242AC14000B|Madao Combat Routine, PvE
-|CypherSAM DT | Madao Mod | 0A2D334B-37A4-11EF-BE12-0242AC14000B|Madao Combat Routine, PvE
-|CypherSMN DT | Madao Mod | 0F738EE6-37A4-11EF-BE12-0242AC14000B|Madao Combat Routine, PvE
-|CypherSMN DT upgrade | Madao Mod | C3805F65-37A4-11EF-BE12-0242AC14000B|Madao Combat Routine, PvE
-|JadKay AST DT | Madao Mod | 4E339B79-37A5-11EF-BE12-0242AC14000B|Madao Combat Routine, PvE
-|JadKay AST DT upgrade | Madao Mod | 0FBDBDF7-37A6-11EF-BE12-0242AC14000B|Madao Combat Routine, PvE
-|JadKay Bundle DT | Madao Mod | 94D5F430-37A5-11EF-BE12-0242AC14000B|Madao Combat Routine, PvE
-|JadKay Bundle DT upgrade | Madao Mod | 3A2D5F7F-37A6-11EF-BE12-0242AC14000B|Madao Combat Routine, PvE
-|JadKay DRG DT | Madao Mod | 762B0E3F-37A5-11EF-BE12-0242AC14000B|Madao Combat Routine, PvE
-|JadKay DRK DT | Madao Mod | 7E7EEB3C-37A5-11EF-BE12-0242AC14000B|Madao Combat Routine, PvE
-|JadKay GNB DT | Madao Mod | 836DFCAF-37A5-11EF-BE12-0242AC14000B|Madao Combat Routine, PvE
-|JadKay HealerBundle DT | Madao Mod | 8DF56999-37A5-11EF-BE12-0242AC14000B|Madao Combat Routine, PvE
-|JadKay HealerBundle DT upgrade | Madao Mod | 34DAC183-37A6-11EF-BE12-0242AC14000B|Madao Combat Routine, PvE
-|JadKay SCH DT | Madao Mod | 54BC8890-37A5-11EF-BE12-0242AC14000B|Madao Combat Routine, PvE
-|JadKay SCH DT upgrade | Madao Mod | 17A20A7C-37A6-11EF-BE12-0242AC14000B|Madao Combat Routine, PvE
-|JadKay SGE DT | Madao Mod | 5F3C4B10-37A5-11EF-BE12-0242AC14000B|Madao Combat Routine, PvE
-|JadKay SGE DT upgrade | Madao Mod | 1EFDF373-37A6-11EF-BE12-0242AC14000B|Madao Combat Routine, PvE
-|JadKay VPR DT | Madao Mod | 70E008B3-37A5-11EF-BE12-0242AC14000B|Madao Combat Routine, PvE
-|JadKay WAR DT | Madao Mod | 6B7D098B-37A5-11EF-BE12-0242AC14000B|Madao Combat Routine, PvE
-|JadKay WAR DT upgrade | Madao Mod | 2E566AF7-37A6-11EF-BE12-0242AC14000B|Madao Combat Routine, PvE
-|JadKay WHM DT | Madao Mod | 65F2E328-37A5-11EF-BE12-0242AC14000B|Madao Combat Routine, PvE
-|JadKay WHM DT upgrade | Madao Mod | 27245321-37A6-11EF-BE12-0242AC14000B|Madao Combat Routine, PvE
-|MadaoCombat | Madao Mod | 467EB8CC-77B4-11E9-ACC9-525400123111|Madao Combat Routine, PvE, Combat
+|CypherBLM DT | Madao Mod | B461686E-37A2-11EF-BE12-0242AC14000B|Advanced Combat Routine, Madao Combat Routine, PvE
+|CypherBLM DT upgrade | Madao Mod | 7AF70226-37A4-11EF-BE12-0242AC14000B|Advanced Combat Routine, Madao Combat Routine, PvE
+|CypherBRD DT | Madao Mod | CB41054D-37A2-11EF-BE12-0242AC14000B|Advanced Combat Routine, Madao Combat Routine, PvE
+|CypherBRD DT upgrade | Madao Mod | 835E14AC-37A4-11EF-BE12-0242AC14000B|Advanced Combat Routine, Madao Combat Routine, PvE
+|CypherBundle DT | Madao Mod | 183A1A02-37A4-11EF-BE12-0242AC14000B|Advanced Combat Routine, Madao Combat Routine, PvE
+|CypherBundle DT upgrade | Madao Mod | CA8B013E-37A4-11EF-BE12-0242AC14000B|Advanced Combat Routine, Madao Combat Routine, PvE
+|CypherDNC DT | Madao Mod | D8ACA65D-37A2-11EF-BE12-0242AC14000B|Advanced Combat Routine, Madao Combat Routine, PvE
+|CypherDNC DT upgrade | Madao Mod | 8B6E9D33-37A4-11EF-BE12-0242AC14000B|Advanced Combat Routine, Madao Combat Routine, PvE
+|CypherMCH DT | Madao Mod | E5DB1015-37A3-11EF-BE12-0242AC14000B|Advanced Combat Routine, Madao Combat Routine, PvE
+|CypherMCH DT upgrade | Madao Mod | 94A30272-37A4-11EF-BE12-0242AC14000B|Advanced Combat Routine, Madao Combat Routine, PvE
+|CypherMNK DT | Madao Mod | EB96BFF9-37A3-11EF-BE12-0242AC14000B|Advanced Combat Routine, Madao Combat Routine, PvE
+|CypherMNK DT upgrade | Madao Mod | 9EB196C4-37A4-11EF-BE12-0242AC14000B|Advanced Combat Routine, Madao Combat Routine, PvE
+|CypherNIN DT | Madao Mod | F3225F5E-37A3-11EF-BE12-0242AC14000B|Advanced Combat Routine, Madao Combat Routine, PvE
+|CypherNIN DT upgrade | Madao Mod | AACF0806-37A4-11EF-BE12-0242AC14000B|Advanced Combat Routine, Madao Combat Routine, PvE
+|CypherPCT DT | Madao Mod | F9B1E24D-37A3-11EF-BE12-0242AC14000B|Advanced Combat Routine, Madao Combat Routine, PvE
+|CypherRDM DT | Madao Mod | FE7FF46D-37A3-11EF-BE12-0242AC14000B|Advanced Combat Routine, Madao Combat Routine, PvE
+|CypherRDM DT upgrade | Madao Mod | B2159EDD-37A4-11EF-BE12-0242AC14000B|Advanced Combat Routine, Madao Combat Routine, PvE
+|CypherRPR DT | Madao Mod | 04A75560-37A4-11EF-BE12-0242AC14000B|Advanced Combat Routine, Madao Combat Routine, PvE
+|CypherRPR DT upgrade | Madao Mod | BE076ED5-37A4-11EF-BE12-0242AC14000B|Advanced Combat Routine, Madao Combat Routine, PvE
+|CypherSAM DT | Madao Mod | 0A2D334B-37A4-11EF-BE12-0242AC14000B|Advanced Combat Routine, Madao Combat Routine, PvE
+|CypherSMN DT | Madao Mod | 0F738EE6-37A4-11EF-BE12-0242AC14000B|Advanced Combat Routine, Madao Combat Routine, PvE
+|CypherSMN DT upgrade | Madao Mod | C3805F65-37A4-11EF-BE12-0242AC14000B|Advanced Combat Routine, Madao Combat Routine, PvE
+|JadKay AST DT | Madao Mod | 4E339B79-37A5-11EF-BE12-0242AC14000B|Advanced Combat Routine, Madao Combat Routine, PvE
+|JadKay AST DT upgrade | Madao Mod | 0FBDBDF7-37A6-11EF-BE12-0242AC14000B|Advanced Combat Routine, Madao Combat Routine, PvE
+|JadKay Bundle DT | Madao Mod | 94D5F430-37A5-11EF-BE12-0242AC14000B|Advanced Combat Routine, Madao Combat Routine, PvE
+|JadKay Bundle DT upgrade | Madao Mod | 3A2D5F7F-37A6-11EF-BE12-0242AC14000B|Advanced Combat Routine, Madao Combat Routine, PvE
+|JadKay DRG DT | Madao Mod | 762B0E3F-37A5-11EF-BE12-0242AC14000B|Advanced Combat Routine, Madao Combat Routine, PvE
+|JadKay DRK DT | Madao Mod | 7E7EEB3C-37A5-11EF-BE12-0242AC14000B|Advanced Combat Routine, Madao Combat Routine, PvE
+|JadKay GNB DT | Madao Mod | 836DFCAF-37A5-11EF-BE12-0242AC14000B|Advanced Combat Routine, Madao Combat Routine, PvE
+|JadKay HealerBundle DT | Madao Mod | 8DF56999-37A5-11EF-BE12-0242AC14000B|Advanced Combat Routine, Madao Combat Routine, PvE
+|JadKay HealerBundle DT upgrade | Madao Mod | 34DAC183-37A6-11EF-BE12-0242AC14000B|Advanced Combat Routine, Madao Combat Routine, PvE
+|JadKay SCH DT | Madao Mod | 54BC8890-37A5-11EF-BE12-0242AC14000B|Advanced Combat Routine, Madao Combat Routine, PvE
+|JadKay SCH DT upgrade | Madao Mod | 17A20A7C-37A6-11EF-BE12-0242AC14000B|Advanced Combat Routine, Madao Combat Routine, PvE
+|JadKay SGE DT | Madao Mod | 5F3C4B10-37A5-11EF-BE12-0242AC14000B|Advanced Combat Routine, Madao Combat Routine, PvE
+|JadKay SGE DT upgrade | Madao Mod | 1EFDF373-37A6-11EF-BE12-0242AC14000B|Advanced Combat Routine, Madao Combat Routine, PvE
+|JadKay VPR DT | Madao Mod | 70E008B3-37A5-11EF-BE12-0242AC14000B|Advanced Combat Routine, Madao Combat Routine, PvE
+|JadKay WAR DT | Madao Mod | 6B7D098B-37A5-11EF-BE12-0242AC14000B|Advanced Combat Routine, Madao Combat Routine, PvE
+|JadKay WAR DT upgrade | Madao Mod | 2E566AF7-37A6-11EF-BE12-0242AC14000B|Advanced Combat Routine, Madao Combat Routine, PvE
+|JadKay WHM DT | Madao Mod | 65F2E328-37A5-11EF-BE12-0242AC14000B|Advanced Combat Routine, Madao Combat Routine, PvE
+|JadKay WHM DT upgrade | Madao Mod | 27245321-37A6-11EF-BE12-0242AC14000B|Advanced Combat Routine, Madao Combat Routine, PvE
+|MadaoCombat | Madao Mod | 467EB8CC-77B4-11E9-ACC9-525400123111|Advanced Combat Routine, Madao Combat Routine, PvE, Combat
 |MadaoCompany | Madao Mod | 379C59C4-57A3-11EA-ACEC-52540012300A|Grand Company
-|MadaoCore | Madao Mod | 9C2963E7-34B6-426E-BC05-4306A689FDF5|Library, Madao Combat Routine, PvE, PvP, Combat, Crafting, FATEs, Fishing, Free Company, Gardening, Gathering, Gold Saucer, Grand Company, Housing, Hunt Marks, Island Sanctuary, Misc Content, Raids, Relics, Retainers, Sightseeing Log, Utility, Ventures
-|MadaoCorePlus | Madao Mod | A50781AB-05EC-11EA-8DE4-52540012300A|Library, Madao Combat Routine, PvE, PvP, Combat, Crafting, FATEs, Fishing, Free Company, Gardening, Gathering, Gold Saucer, Grand Company, Housing, Hunt Marks, Island Sanctuary, Misc Content, Raids, Relics, Retainers, Sightseeing Log, Utility, Ventures
-|MadaoCorePlus2 | Madao Mod | 7A7ABB16-2741-11EC-A6B1-52540012300A|Library, Madao Combat Routine, PvE, PvP, Combat, Crafting, FATEs, Fishing, Free Company, Gardening, Gathering, Gold Saucer, Grand Company, Housing, Hunt Marks, Island Sanctuary, Misc Content, Raids, Relics, Retainers, Sightseeing Log, Utility, Ventures
-|MadaoCorePlus3 | Madao Mod | C87D9225-224A-11EF-BE12-0242AC14000B|Library, Madao Combat Routine, PvE, PvP, Combat, Crafting, FATEs, Fishing, Free Company, Gardening, Gathering, Gold Saucer, Grand Company, Housing, Hunt Marks, Island Sanctuary, Misc Content, Raids, Relics, Retainers, Sightseeing Log, Utility, Ventures
+|MadaoCore | Madao Mod | 9C2963E7-34B6-426E-BC05-4306A689FDF5|Library, Advanced Combat Routine, Madao Combat Routine, PvE, PvP, Combat, Crafting, FATEs, Fishing, Free Company, Gardening, Gathering, Gold Saucer, Grand Company, Housing, Hunt Marks, Island Sanctuary, Misc Content, Raids, Relics, Retainers, Sightseeing Log, Utility, Ventures
+|MadaoCorePlus | Madao Mod | A50781AB-05EC-11EA-8DE4-52540012300A|Library, PvE, Crafting, Fishing, Gathering, Island Sanctuary, Misc Content, Utility
+|MadaoCorePlus2 | Madao Mod | 7A7ABB16-2741-11EC-A6B1-52540012300A|Library, PvE, Combat, Crafting, FATEs, Fishing, Free Company, Gardening, Gathering, Gold Saucer, Grand Company, Housing, Hunt Marks, Island Sanctuary, Misc Content, Raids, Relics, Retainers, Sightseeing Log, Utility, Ventures
+|MadaoCorePlus3 | Madao Mod | C87D9225-224A-11EF-BE12-0242AC14000B|Library, PvE, Combat, Crafting, FATEs, Fishing, Free Company, Gardening, Gathering, Gold Saucer, Grand Company, Housing, Hunt Marks, Island Sanctuary, Misc Content, Raids, Relics, Retainers, Sightseeing Log, Utility, Ventures
 |MadaoCraft | Madao Mod | 75EE8368-60AF-4BA9-B49C-E28F1459EE25|Crafting
 |MadaoCraftLeveler | Madao Mod | 1EC7CCCC-D108-4CAD-970F-8175F12D920E|Crafting
 |MadaoCurrency | Madao Mod | 092DF0E0-784F-11EC-A4F1-52540012300A|Misc Content
@@ -267,10 +267,10 @@ Library, Advanced Combat Routine, Madao Combat Routine, PvE, PvP, Achievements, 
 |MadaoSkySteel | Madao Mod | 46BAF5BA-D231-11EE-BE12-0242AC14000B|Misc Content
 |MadaoSpear | Madao Mod | 194F6578-784F-11EC-A4F1-52540012300A|Fishing, Gathering
 |MadaoSplendorous | Madao Mod | 5F18158D-D231-11EE-BE12-0242AC14000B|Relics
-|MCR Madao PLD | Madao Mod | 4CB577F9-6EF6-11EC-A4F1-52540012300A|Madao Combat Routine, PvE
-|MCR_Cypher_BLU_DPS | Madao Mod | C60ED967-1C6D-11ED-BAE0-52540012300A|Madao Combat Routine, PvE, Limited Jobs (BLU / BST)
-|MCR_Cypher_BLU_HEAL | Madao Mod | A9EF1D5E-29F7-11ED-BFAC-52540012300A|Madao Combat Routine, PvE, Limited Jobs (BLU / BST)
-|MCR_Cypher_BLU_TANK | Madao Mod | 3981B2E6-425E-11ED-BFAC-52540012300A|Madao Combat Routine, PvE, Limited Jobs (BLU / BST)
+|MCR Madao PLD | Madao Mod | 4CB577F9-6EF6-11EC-A4F1-52540012300A|Advanced Combat Routine, Madao Combat Routine, PvE
+|MCR_Cypher_BLU_DPS | Madao Mod | C60ED967-1C6D-11ED-BAE0-52540012300A|Advanced Combat Routine, Madao Combat Routine, PvE, Limited Jobs (BLU / BST)
+|MCR_Cypher_BLU_HEAL | Madao Mod | A9EF1D5E-29F7-11ED-BFAC-52540012300A|Advanced Combat Routine, Madao Combat Routine, PvE, Limited Jobs (BLU / BST)
+|MCR_Cypher_BLU_TANK | Madao Mod | 3981B2E6-425E-11ED-BFAC-52540012300A|Advanced Combat Routine, Madao Combat Routine, PvE, Limited Jobs (BLU / BST)
 |MCR_Key_Simulator | Madao Mod | B0A7EE2A-F4AD-11E9-8DE4-52540012300A|Utility
 |mcr_PvP | Madao Mod | 2996F849-1FE7-11EA-A345-52540012300A|PvP
 |MCR_Reaction | Madao Mod | BCC8824C-F4AD-11E9-8DE4-52540012300A|Combat, Raids
@@ -398,5 +398,5 @@ Library, Advanced Combat Routine, Madao Combat Routine, PvE, PvP, Achievements, 
 |SallyWAR DT | xSalice | 34731EC3-3470-11EF-BE12-0242AC14000B|Advanced Combat Routine, PvE
 |SallyWHM | xSalice | B478EB4F-AD41-11EA-AAD1-52540012300A|Advanced Combat Routine, PvE
 |SallyWHM DT | xSalice | 40838ABA-3470-11EF-BE12-0242AC14000B|Advanced Combat Routine, PvE
-|AdvancedPVPSkill2 | Yukimura | CAF2AD94-95B5-11ED-9DB6-52540012300A|Madao Combat Routine, PvP
-|YukimuraCore | Yukimura | 4E89296E-E18A-11EC-BAE0-52540012300A|Library, Madao Combat Routine, PvP
+|AdvancedPVPSkill2 | Yukimura | CAF2AD94-95B5-11ED-9DB6-52540012300A|Advanced Combat Routine, Madao Combat Routine, PvP
+|YukimuraCore | Yukimura | 4E89296E-E18A-11EC-BAE0-52540012300A|Library, Advanced Combat Routine, Madao Combat Routine, PvP
