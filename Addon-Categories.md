@@ -241,32 +241,32 @@ Library, Advanced Combat Routine, Madao Combat Routine, PvE, PvP, Achievements, 
 |JadKay WAR DT upgrade | Madao Mod | 2E566AF7-37A6-11EF-BE12-0242AC14000B|Advanced Combat Routine, Madao Combat Routine, PvE
 |JadKay WHM DT | Madao Mod | 65F2E328-37A5-11EF-BE12-0242AC14000B|Advanced Combat Routine, Madao Combat Routine, PvE
 |JadKay WHM DT upgrade | Madao Mod | 27245321-37A6-11EF-BE12-0242AC14000B|Advanced Combat Routine, Madao Combat Routine, PvE
-|MadaoCombat | Madao Mod | 467EB8CC-77B4-11E9-ACC9-525400123111|Library, Advanced Combat Routine, Madao Combat Routine, PvE, Combat
+|MadaoCombat | Madao Mod | |Library, Advanced Combat Routine, Madao Combat Routine, PvE, Combat
 |MadaoCompany | Madao Mod | 379C59C4-57A3-11EA-ACEC-52540012300A|PvE, Crafting, Free Company, Utility
-|MadaoCore | Madao Mod | 9C2963E7-34B6-426E-BC05-4306A689FDF5|Library, Advanced Combat Routine, Madao Combat Routine, PvE, PvP, Combat, Crafting, FATEs, Fishing, Free Company, Gardening, Gathering, Gold Saucer, Grand Company, Housing, Hunt Marks, Island Sanctuary, Misc Content, Raids, Relics, Retainers, Sightseeing Log, Utility, Ventures
-|MadaoCorePlus | Madao Mod | A50781AB-05EC-11EA-8DE4-52540012300A|Library, PvE, Crafting, Fishing, Gathering, Misc Content, Utility
-|MadaoCorePlus2 | Madao Mod | 7A7ABB16-2741-11EC-A6B1-52540012300A|Library, PvE, Gold Saucer, Misc Content, Utility
-|MadaoCorePlus3 | Madao Mod | C87D9225-224A-11EF-BE12-0242AC14000B|Library, PvE, FATEs, Grand Company, Utility
-|MadaoCraft | Madao Mod | 75EE8368-60AF-4BA9-B49C-E28F1459EE25|PvE, Crafting
-|MadaoCraftLeveler | Madao Mod | 1EC7CCCC-D108-4CAD-970F-8175F12D920E|Crafting, Gathering, Fishing, PvE
-|MadaoCurrency | Madao Mod | 092DF0E0-784F-11EC-A4F1-52540012300A|PvE, Misc Content
-|Madaofate | Madao Mod | CBF6843A-19D2-48CC-BE43-18F6E1FF63CC|PvE, FATEs
-|MadaoFC | Madao Mod | 6A6D20DA-1759-11EE-8BAD-0242AC140005|PvE, Free Company
-|MadaoFisher | Madao Mod | 696D140E-5FEC-11EB-BD6B-52540012300A|PvE, Fishing, Gathering
-|MadaoGarden | Madao Mod | BB085D0A-9976-11EC-A5AB-52540012300A|PvE, Gardening, Housing
-|MadaoGather | Madao Mod | 9C2963E7-34B6-426E-BC05-4306A689FDF6|PvE, Gathering
-|MadaoGrind | Madao Mod | AA554F0C-3219-12E8-A884-885400144006|PvE, Gathering
-|MadaoMobHunt | Madao Mod | AA554F0C-3219-12E8-A884-885400144005|PvE, Hunt Marks
-|MadaoMultiBox | Madao Mod | D4EEED00-1CD1-11EF-BE12-0242AC14000B|PvE, Utility
-|MadaoPlanner | Madao Mod | 68E914B6-1D07-11EC-A6B1-52540012300A|PvE, Utility
-|MadaoProfileGenerator | Madao Mod | 8CBF1538-7485-4B57-BF6D-0D61615B8C2E|PvE, Crafting, Gathering, Utility
-|MadaoResplendent | Madao Mod | 159B7E44-F0D6-11EE-BE12-0242AC14000B|PvE, Relics
-|MadaoRetainerAdvance | Madao Mod | 96507C86-28EC-4E2E-937D-D86443A29AFC|PvE, Retainers, Ventures
-|MadaoRetainerLeveling | Madao Mod | 457EB80C-77B4-11E9-ACC9-52540012300A|PvE, Retainers
-|MadaoSightseeing | Madao Mod | FC95BD4D-E50F-11EE-BE12-0242AC14000B|PvE, Sightseeing Log
-|MadaoSkySteel | Madao Mod | 46BAF5BA-D231-11EE-BE12-0242AC14000B|PvE, Relics, Misc Content
-|MadaoSpear | Madao Mod | 194F6578-784F-11EC-A4F1-52540012300A|PvE, Fishing, Gathering
-|MadaoSplendorous | Madao Mod | 5F18158D-D231-11EE-BE12-0242AC14000B|PvE, Relics
+|MadaoCore | Madao Mod | |Library, Advanced Combat Routine, Madao Combat Routine, PvE, PvP, Combat, Crafting, FATEs, Fishing, Free Company, Gardening, Gathering, Gold Saucer, Grand Company, Housing, Hunt Marks, Island Sanctuary, Misc Content, Raids, Relics, Retainers, Sightseeing Log, Utility, Ventures
+|MadaoCorePlus | Madao Mod | |Library, PvE, Crafting, Fishing, Gathering, Misc Content, Utility
+|MadaoCorePlus2 | Madao Mod | |Library, PvE, Gold Saucer, Misc Content, Utility
+|MadaoCorePlus3 | Madao Mod | |Library, PvE, FATEs, Grand Company, Utility
+|MadaoCraft | Madao Mod | |PvE, Crafting
+|MadaoCraftLeveler | Madao Mod | |Crafting, Gathering, Fishing, PvE
+|MadaoCurrency | Madao Mod | |PvE, Misc Content
+|Madaofate | Madao Mod | |PvE, FATEs
+|MadaoFC | Madao Mod | |PvE, Free Company
+|MadaoFisher | Madao Mod | |PvE, Fishing, Gathering
+|MadaoGarden | Madao Mod | |PvE, Gardening, Housing
+|MadaoGather | Madao Mod | |PvE, Gathering
+|MadaoGrind | Madao Mod | |PvE, Gathering
+|MadaoMobHunt | Madao Mod | |PvE, Hunt Marks
+|MadaoMultiBox | Madao Mod | |PvE, Utility
+|MadaoPlanner | Madao Mod | |PvE, Utility
+|MadaoProfileGenerator | Madao Mod | |PvE, Crafting, Gathering, Utility
+|MadaoResplendent | Madao Mod | |PvE, Relics
+|MadaoRetainerAdvance | Madao Mod | |PvE, Retainers, Ventures
+|MadaoRetainerLeveling | Madao Mod | |PvE, Retainers
+|MadaoSightseeing | Madao Mod | |PvE, Sightseeing Log
+|MadaoSkySteel | Madao Mod | |PvE, Relics, Misc Content
+|MadaoSpear | Madao Mod | |PvE, Fishing, Gathering
+|MadaoSplendorous | Madao Mod | |PvE, Relics
 |MCR Madao PLD | Madao Mod | 4CB577F9-6EF6-11EC-A4F1-52540012300A|Advanced Combat Routine, Madao Combat Routine, PvE
 |MCR_Cypher_BLU_DPS | Madao Mod | C60ED967-1C6D-11ED-BAE0-52540012300A|Advanced Combat Routine, Madao Combat Routine, PvE, Limited Jobs (BLU / BST)
 |MCR_Cypher_BLU_HEAL | Madao Mod | A9EF1D5E-29F7-11ED-BFAC-52540012300A|Advanced Combat Routine, Madao Combat Routine, PvE, Limited Jobs (BLU / BST)
